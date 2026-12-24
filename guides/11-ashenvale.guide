@@ -279,14 +279,6 @@ step Sentinel Velene Starstrike
   zone map 1440
   turnin 1017
 
-step Mark of Honor
-  tip The reference data does not place this quest's objective: follow the quest text.
-  accept 8296
-  complete 8296 @61.9,83.9
-
-step Mark of Honor
-  turnin 8296
-
 step Balthule Shadowstrike
   zone map 1439
   turnin 1167

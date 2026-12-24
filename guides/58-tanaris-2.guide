@@ -164,20 +164,20 @@ step Wizzik Dustfizz
   turnin 96914
 
 step Wizzik Dustfizz
-  accept 96915
-  turnin 96915
+  accept 96915 "Field of Honor: Week 4"
+  turnin 96915 "Field of Honor: Week 4"
 
 step Wizzik Dustfizz
-  accept 96916
-  turnin 96916
+  accept 96916 "Field of Honor: Week 5"
+  turnin 96916 "Field of Honor: Week 5"
 
 step Wizzik Dustfizz
-  accept 96917
-  turnin 96917
+  accept 96917 "Field of Honor: Week 6"
+  turnin 96917 "Field of Honor: Week 6"
 
 step Wizzik Dustfizz
-  accept 96918
-  turnin 96918
+  accept 96918 "Field of Honor: Week 7"
+  turnin 96918 "Field of Honor: Week 7"
 
 step Gaeriyan
   complete 3912 @53.8,29.1 map 1446

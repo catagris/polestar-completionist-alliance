@@ -424,7 +424,7 @@ step Anthion's Parting Words
   only Shaman
   when turnedin 9015
   zone map 1423
-  accept 97449 optional
+  accept 97449 "Anthion's Parting Words" optional
 
 step Anthion's Parting Words
   only Priest
@@ -455,7 +455,7 @@ step Anthion's Parting Words
   when onquest 97449
   tip The objective is inside Blackrock Spire: the arrow leads to its entrance.
   zone map 1427
-  complete 97449 @34.8,85.3 optional
+  complete 97449 "Anthion's Parting Words" @34.8,85.3 optional
 
 step Anthion's Parting Words
   only Priest

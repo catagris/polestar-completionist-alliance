@@ -334,18 +334,18 @@ step Level 54
 
 step CLUCK! CLUCK!
   zone map 2482
-  accept 96601 optional
+  accept 96601 "CLUCK! CLUCK!" optional
 
 step CLUCK! CLUCK!
   when onquest 96601
   tip The arrow leads to one of the places where what this quest asks for is found.
   zone map 2482
-  complete 96601 @13.5,44.3 optional
+  complete 96601 "CLUCK! CLUCK!" @13.5,44.3 optional
 
 step CLUCK! CLUCK!
   when onquest 96601
   zone map 2482
-  turnin 96601 optional
+  turnin 96601 "CLUCK! CLUCK!" optional
 
 step Claiming Arathi Basin
   when turnedin 8374

@@ -813,50 +813,50 @@ step A Revenge Now Bitter
 
 step The Gods of the Summit
   tip Jereman stands inside Hyjal Summit, a raid: the arrow leads to its entrance. For a raid group; skip it without one.
-  accept 93314 @89.6,32.7 map 2482 optional
+  accept 93314 "The Gods of the Summit" @89.6,32.7 map 2482 optional
 
 step The Gods of the Summit
   when onquest 93314
   tip The reference data does not place this objective: it is inside Hyjal Summit, and the arrow leads to the entrance.
   zone map 2482
-  complete 93314 @89.6,32.7 optional
+  complete 93314 "The Gods of the Summit" @89.6,32.7 optional
 
 step The Gods of the Summit
   when onquest 93314
   zone map 2482
-  turnin 93314 @89.6,32.7 map 2482 optional
+  turnin 93314 "The Gods of the Summit" @89.6,32.7 map 2482 optional
 
 step The Darkness Below
   when turnedin 93314
   zone map 2482
-  accept 99600 @89.6,32.7 map 2482 optional
+  accept 99600 "The Darkness Below" @89.6,32.7 map 2482 optional
 
 step The Darkness Below
   when onquest 99600
   tip The reference data does not place this objective: it is inside Hyjal Summit, and the arrow leads to the entrance.
   zone map 2482
-  complete 99600 @89.6,32.7 optional
+  complete 99600 "The Darkness Below" @89.6,32.7 optional
 
 step The Darkness Below
   when onquest 99600
   zone map 2482
-  turnin 99600 @89.6,32.7 map 2482 optional
+  turnin 99600 "The Darkness Below" @89.6,32.7 map 2482 optional
 
 step The Wild King Must Die
   when turnedin 99600
   zone map 2482
-  accept 99602 @89.6,32.7 map 2482 optional
+  accept 99602 "The Wild King Must Die" @89.6,32.7 map 2482 optional
 
 step The Wild King Must Die
   when onquest 99602
   tip The reference data does not place this objective: it is inside Hyjal Summit, and the arrow leads to the entrance.
   zone map 2482
-  complete 99602 @89.6,32.7 optional
+  complete 99602 "The Wild King Must Die" @89.6,32.7 optional
 
 step The Wild King Must Die
   when onquest 99602
   zone map 2482
-  turnin 99602 @89.6,32.7 map 2482 optional
+  turnin 99602 "The Wild King Must Die" @89.6,32.7 map 2482 optional
 
 # Loose ends: quests taken in an earlier guide and handed in in this one, once more, for whoever skipped the step.
 

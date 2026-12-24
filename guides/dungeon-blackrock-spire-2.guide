@@ -57,7 +57,7 @@ step Anthion's Parting Words
   only Shaman
   when onquest 97449
   zone map 1455
-  turnin 97449 optional
+  turnin 97449 "Anthion's Parting Words" optional
 
 step Anthion's Parting Words
   only Priest
@@ -200,4 +200,4 @@ step Anthion's Parting Words
   when onquest 97449
   tip Still in your log from an earlier guide: hand it in now.
   zone map 1455
-  turnin 97449 optional
+  turnin 97449 "Anthion's Parting Words" optional

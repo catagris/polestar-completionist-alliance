@@ -401,7 +401,7 @@ step Libram of Binding
   collect 18335 x1 anywhere optional
   collect 14344 x2 anywhere optional
   collect 12363 x1 anywhere optional
-  turnin 98685 direct @62.3,25.5 map 1444 optional
+  turnin 98685 "Libram of Binding" direct @62.3,25.5 map 1444 optional
 
 step Dreadsteed of Xoroth
   only Warlock

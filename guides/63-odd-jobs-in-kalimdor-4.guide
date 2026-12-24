@@ -14,10 +14,10 @@ pitch On along the line: errands across Kalimdor, quests of level 58 to 60.
 step A Quick Craft
   tip The reference data does not place this quest's objective: follow the quest text.
   zone map 1455
-  complete 95818 @52.4,42.5
+  complete 95818 "A Quick Craft" @52.4,42.5
 
 step A Quick Craft
-  turnin 95818
+  turnin 95818 "A Quick Craft"
 
 step Veteran of the Third War
   zone map 1441
@@ -55,7 +55,6 @@ step Repelling Invaders
 
 step Ribbons of Sacrifice
   when available 8269
-  tip One of several exclusive quests; the route takes Ribbons of Sacrifice (8266). This one shows for a character the game offers it to instead.
   zone map 1440
   accept 8269 optional
 
@@ -217,20 +216,20 @@ step An Epic Ride
   when available 99366
   tip One of several exclusive quests; the route takes An Epic Ride (99213). This one shows for a character the game offers it to instead.
   zone map 1445
-  accept 99366 optional
+  accept 99366 "An Epic Ride" optional
 
 step An Epic Ride
   only Human
   when onquest 99366
   tip The arrow leads to one of the places where this can be done.
   zone map 1445
-  complete 99366 @65.2,51.8 optional
+  complete 99366 "An Epic Ride" @65.2,51.8 optional
 
 step An Epic Ride
   only Human
   when onquest 99366
   zone map 1445
-  turnin 99366 optional
+  turnin 99366 "An Epic Ride" optional
 
 # Loose ends: quests taken in an earlier guide and handed in in this one, once more, for whoever skipped the step.
 
@@ -238,4 +237,4 @@ step A Quick Craft
   when onquest 95818
   tip Still in your log from an earlier guide: hand it in now.
   zone map 1455
-  turnin 95818 optional
+  turnin 95818 "A Quick Craft" optional

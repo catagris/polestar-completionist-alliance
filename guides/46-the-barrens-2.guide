@@ -91,28 +91,28 @@ step Concerted Efforts
 
 step Conquering the Isles
   tip Needs Friendly standing (3000) with Theramore Expeditionary Force; without it the quest is not offered.
-  accept 98918 optional
+  accept 98918 "Conquering the Isles" optional
 
 step Conquering the Isles
   when onquest 98918
   zone map 1413
-  turnin 98918 optional
+  turnin 98918 "Conquering the Isles" optional
 
 step Darkspear Island Domination
   tip Needs Exalted standing (42000) with Theramore Expeditionary Force; without it the quest is not offered.
   zone map 1413
-  accept 98917 optional
+  accept 98917 "Darkspear Island Domination" optional
 
 step Darkspear Island Domination
   when onquest 98917
   tip The reference data does not place this quest's objective: follow the quest text.
   zone map 1413
-  complete 98917 @63.3,58.8 optional
+  complete 98917 "Darkspear Island Domination" @63.3,58.8 optional
 
 step Darkspear Island Domination
   when onquest 98917
   zone map 1413
-  turnin 98917 optional
+  turnin 98917 "Darkspear Island Domination" optional
 
 step Darkspear's Advanced Care Package
   when available 98915

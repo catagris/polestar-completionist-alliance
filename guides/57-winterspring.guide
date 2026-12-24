@@ -147,23 +147,23 @@ step Level 60
 
 step A Ring of Gems
   tip The reference data does not place this quest's objective: follow the quest text.
-  accept 97235
-  complete 97235 @53.0,40.3
+  accept 97235 "A Ring of Gems"
+  complete 97235 "A Ring of Gems" @53.0,40.3
 
 step A Ring of Gems
-  turnin 97235
+  turnin 97235 "A Ring of Gems"
 
 step Unsullied Owl Statuette
   when has 275985
   tip Unsullied Owl Statuette drops from Spectral Wildkin, Vor'danaar Wildkin, Crystal Revenant and others that stand with them; no arrow leads there.
   zone map 1452
-  accept 97267 item 275985
-  complete 97267 @53.0,40.4
+  accept 97267 "Unsullied Owl Statuette" item 275985
+  complete 97267 "Unsullied Owl Statuette" @53.0,40.4
 
 step Unsullied Owl Statuette
   when onquest 97267
   zone map 1452
-  turnin 97267
+  turnin 97267 "Unsullied Owl Statuette"
 
 step Ice Thistle Yeti
   zone map 1452

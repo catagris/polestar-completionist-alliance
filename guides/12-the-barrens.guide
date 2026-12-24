@@ -114,11 +114,6 @@ step Level 16
 step Sputtervalve
   accept 1483
 
-step WANTED
-  when group 92706
-  zone map 1413
-  accept 92706
-
 step Mebok Mizzyrix
   zone map 1413
   accept 1069
@@ -167,17 +162,6 @@ step Bainham
   when group 97005
   zone map 1442
   turnin 97005
-
-step Bruuz
-  when group 92706
-  tip WANTED: Bruuz is group work: elites. Grouping up is advised.
-  zone map 1413
-  collect 253710 x1 quest 92706.1
-
-step Gazlowe
-  when group 92706
-  zone map 1442
-  turnin 92706
 
 step Gazlowe
   zone map 1442

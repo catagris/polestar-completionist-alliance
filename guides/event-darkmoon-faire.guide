@@ -182,15 +182,6 @@ step The Darkmoon Faire
   zone map 1412
   turnin 7905 optional
 
-step The Darkmoon Faire
-  zone map 1454
-  accept 7926 optional
-
-step The Darkmoon Faire
-  when onquest 7926
-  zone map 1412
-  turnin 7926 optional
-
 step 10 Tickets - Last Month's Mutton
   tip A repeatable quest: hand it in once, with what it asks for.
   zone map 1412

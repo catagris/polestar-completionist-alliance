@@ -18,7 +18,7 @@ step Saving the Best for Last
   only Shaman
   when turnedin 8997
   zone map 1455
-  accept 97450 optional
+  accept 97450 "Saving the Best for Last" optional
 
 step Saving the Best for Last
   only Warrior
@@ -30,7 +30,7 @@ step Saving the Best for Last
   only Warlock
   when turnedin 8997
   zone map 1455
-  accept 84201 optional
+  accept 84201 "Saving the Best for Last" optional
 
 step Saving the Best for Last
   only Rogue
@@ -42,7 +42,7 @@ step Saving the Best for Last
   only Priest
   when turnedin 8997
   zone map 1455
-  accept 84199 optional
+  accept 84199 "Saving the Best for Last" optional
 
 step Saving the Best for Last
   only Paladin
@@ -54,7 +54,7 @@ step Saving the Best for Last
   only Mage
   when turnedin 8997
   zone map 1455
-  accept 84197 optional
+  accept 84197 "Saving the Best for Last" optional
 
 step Saving the Best for Last
   only Hunter
@@ -162,7 +162,7 @@ step Saving the Best for Last
   when onquest 97450
   tip The objective is inside Scholomance: the arrow leads to its entrance.
   zone map 1422
-  complete 97450 @69.9,74 optional
+  complete 97450 "Saving the Best for Last" @69.9,74 optional
 
 step Saving the Best for Last
   only Warrior
@@ -176,7 +176,7 @@ step Saving the Best for Last
   when onquest 84201
   tip The objective is inside Scholomance: the arrow leads to its entrance.
   zone map 1422
-  complete 84201 @69.9,74 optional
+  complete 84201 "Saving the Best for Last" @69.9,74 optional
 
 step Saving the Best for Last
   only Rogue
@@ -190,7 +190,7 @@ step Saving the Best for Last
   when onquest 84199
   tip The objective is inside Scholomance: the arrow leads to its entrance.
   zone map 1422
-  complete 84199 @69.9,74 optional
+  complete 84199 "Saving the Best for Last" @69.9,74 optional
 
 step Saving the Best for Last
   only Paladin
@@ -204,7 +204,7 @@ step Saving the Best for Last
   when onquest 84197
   tip The objective is inside Scholomance: the arrow leads to its entrance.
   zone map 1422
-  complete 84197 @69.9,74 optional
+  complete 84197 "Saving the Best for Last" @69.9,74 optional
 
 step Saving the Best for Last
   only Hunter
@@ -469,7 +469,7 @@ step Anthion's Parting Words
   only Warlock
   when turnedin 9015
   zone map 1423
-  accept 84185 optional
+  accept 84185 "Anthion's Parting Words" optional
 
 step Anthion's Parting Words
   only Rogue
@@ -488,7 +488,7 @@ step Anthion's Parting Words
   when onquest 84185
   tip The objective is inside Stratholme: the arrow leads to its entrance.
   zone map 1423
-  complete 84185 @26.6,10.6 optional
+  complete 84185 "Anthion's Parting Words" @26.6,10.6 optional
 
 step Anthion's Parting Words
   only Rogue

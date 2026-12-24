@@ -51,7 +51,7 @@ step Raedon Duskstriker
 step Merideth Carlson
   zone map 1424
   sethome "Southshore"
-  accept 99367 only Human
+  accept 99367 "An Epic Ride" only Human
 
 step Swift Brown Steed, Swift Palomino and Swift White Steed
   kill 276891 x1 quest 99367.1 only Human
@@ -59,7 +59,7 @@ step Swift Brown Steed, Swift Palomino and Swift White Steed
   kill 276892 x1 quest 99367.3 only Human
 
 step Merideth Carlson
-  turnin 99367 only Human
+  turnin 99367 "An Epic Ride" only Human
 
 step Belanaa Windveil
   accept 99191

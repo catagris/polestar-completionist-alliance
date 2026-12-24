@@ -158,22 +158,22 @@ step Level 60
 
 step Rhylin Stonethorn
   zone map 2482
-  accept 96351 only Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid
+  accept 96351 "Skill Issue" only Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid
 
 step Aisarra Nightmeadow
-  turnin 96351 only Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid
+  turnin 96351 "Skill Issue" only Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid
 
 step Aisarra Nightmeadow
   zone map 1457
-  accept 96414 only Warrior,Paladin,Hunter
-  turnin 96414 only Warrior,Paladin,Hunter
+  accept 96414 "Choice Ammunition" only Warrior,Paladin,Hunter
+  turnin 96414 "Choice Ammunition" only Warrior,Paladin,Hunter
 
 step Darnath Bladesinger
   accept 1698 npc 7315 only Warrior
 
 step Aisarra Nightmeadow
-  accept 96344 only Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid
-  turnin 96344 only Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid
+  accept 96344 "Friendly Advice" only Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid
+  turnin 96344 "Friendly Advice" only Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid
 
 step Big Will and Step on the grate to begin the Affray
   kill 6238 x1 quest 1719.1 only Warrior
@@ -505,24 +505,24 @@ step Lorax's Tale
 step Secret of the Barrow Deeps
   only Warrior,Paladin,Rogue,Shaman,Druid
   zone map 1452
-  accept 96265 optional
+  accept 96265 "Secret of the Barrow Deeps" optional
 
 step Secret of the Barrow Deeps
   only Warrior,Paladin,Rogue,Shaman,Druid
   zone map 1452
-  turnin 96265 optional
+  turnin 96265 "Secret of the Barrow Deeps" optional
 
 step Secret of the Barrow Deeps
   only Warrior,Paladin,Hunter,Rogue,Shaman,Druid
   zone map 1452
-  accept 96266 optional
+  accept 96266 "Secret of the Barrow Deeps" optional
   tip A class quest, done from the quest text: the reference data does not route it.
-  complete 96266 @53.0,40.4 optional
+  complete 96266 "Secret of the Barrow Deeps" @53.0,40.4 optional
 
 step Secret of the Barrow Deeps
   only Warrior,Paladin,Hunter,Rogue,Shaman,Druid
   zone map 1452
-  turnin 96266 optional
+  turnin 96266 "Secret of the Barrow Deeps" optional
 
 # Written in: quests the drafter could not route and the route does not pass. Each is taken once what it follows is handed in.
 

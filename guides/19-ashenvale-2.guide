@@ -229,11 +229,6 @@ step Raene's Cleansing
 step Raene's Cleansing
   turnin 1046
 
-step Ribbons of Sacrifice
-  tip The reference data does not place this quest's objective: follow the quest text.
-  accept 8266
-  complete 8266 @61.9,83.9
-
 step Level 35
   level 35
 
@@ -248,10 +243,6 @@ step Sentinel Standard Care Package
   when onquest 7864
   zone map 1440
   turnin 7864 optional
-
-step Ribbons of Sacrifice
-  zone map 1440
-  turnin 8266
 
 step Sentinel Basic Care Package
   when available 7863

@@ -28,12 +28,6 @@ step Braldir Ashmantle
 step Level 58
   level 58
 
-step Geologist Larksbane
-  when turnedin 8315
-  zone Silithus
-  accept 8380 only Shaman
-  turnin 8380 only Shaman
-
 step Odd Totem
   zone Tanaris
   accept 95753 only Shaman

@@ -15,14 +15,10 @@ step Helendis Riverhorn
   zone Burning Steppes
   accept 4182
 
-step Black Wyrmkin
-  kill 7041 x4 quest 4182.3
-
-step Black Dragonspawn and Black Drake
+step Dragonkin Menace
+  kill 7041 x4 quest 4182
   kill 7040 x10 quest 4182.2
-  kill 7044 x1 quest 4182.4
-
-step Black Broodling
+  kill 7044 x1 quest 4182
   kill 7047 x15 quest 4182.1
 
 step Helendis Riverhorn

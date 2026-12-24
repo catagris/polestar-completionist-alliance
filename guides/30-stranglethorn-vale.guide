@@ -504,7 +504,7 @@ step Partial Mystical Notes
 
 step Bloodsail Trunk
   zone map 1434
-  interact 639870 quest 95322.1
+  interact 639870 "Bloodsail Trunk" @29.85,71 map 1434 quest 95322.1
 
 step Caravaneer Ruzzgot
   turnin 95322

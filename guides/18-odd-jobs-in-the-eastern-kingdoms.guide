@@ -176,40 +176,6 @@ step Sentinel Thenysil
   zone map 1440
   turnin 1082
 
-step The Offering Stone
-  tip Note Scrap drops from Ravenclaw Guardian, Ravenclaw Drudger: it starts this quest. The data gives it a low drop rate: take it if it comes, and move on if it does not.
-  zone map 1421
-  collect 271343 x1 optional
-  accept 95884 item 271343 optional
-  complete 95884 @58.1,69.8
-
-step The Offering Stone
-  when onquest 95884
-  zone map 1421
-  turnin 95884
-
-step The Tortured Soul
-  when turnedin 95884
-  zone map 1421
-  accept 95883
-  complete 95883 @58.1,69.8
-
-step The Tortured Soul
-  when onquest 95883
-  zone map 1421
-  turnin 95883
-
-step The Offering of Blood
-  when turnedin 95883
-  zone map 1421
-  accept 95885
-  complete 95885 @58.1,69.8
-
-step The Offering of Blood
-  when onquest 95885
-  zone map 1421
-  turnin 95885
-
 # Loose ends: quests taken in an earlier guide and handed in in this one, once more, for whoever skipped the step.
 
 step Cleansing the Eye

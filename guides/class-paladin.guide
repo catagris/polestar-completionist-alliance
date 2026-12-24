@@ -121,10 +121,10 @@ step Broken Warhammer
 
 step Aisarra Nightmeadow
   zone Mount Hyjal
-  accept 96404 only Paladin,Shaman,Mage,Druid
-  accept 96422 only Paladin,Priest,Mage,Warlock
-  turnin 96404 only Paladin,Shaman,Mage,Druid
-  turnin 96422 only Paladin,Priest,Mage,Warlock
+  accept 96404 "A Useful Concoction" only Paladin,Shaman,Mage,Druid
+  accept 96422 "Dust to Dust" only Paladin,Priest,Mage,Warlock
+  turnin 96404 "A Useful Concoction" only Paladin,Shaman,Mage,Druid
+  turnin 96422 "Dust to Dust" only Paladin,Priest,Mage,Warlock
 
 step Strange Orb
   zone Darkshore

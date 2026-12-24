@@ -58,24 +58,24 @@ step Shipping Label
 step You're Hired!
   when turnedin 98247
   zone map 1433
-  accept 100360
-  complete 100360 @9.7,70.9
+  accept 100360 "You're Hired!"
+  complete 100360 "You're Hired!" @9.7,70.9
 
 step You're Hired!
   when onquest 100360
   zone map 1433
-  turnin 100360
+  turnin 100360 "You're Hired!"
 
 step Special Deliveries
   when turnedin 100360
   zone map 1433
-  accept 100362
-  complete 100362 @9.7,70.9
+  accept 100362 "Special Deliveries"
+  complete 100362 "Special Deliveries" @9.7,70.9
 
 step Special Deliveries
   when onquest 100362
   zone map 1433
-  turnin 100362
+  turnin 100362 "Special Deliveries"
 
 step Veteran of the Third War
   zone map 2482

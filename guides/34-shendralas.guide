@@ -97,7 +97,7 @@ step Rowdy Rose
 
 step Terrible Tulip
   kill 254567 x1 quest 93362.2
-  kill 254567 x1 quest 93362.3
+  complete 93362 @59.85,79.16 map 2652
 
 step Mithera
   turnin 93362

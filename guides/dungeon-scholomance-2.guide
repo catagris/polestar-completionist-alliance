@@ -18,7 +18,7 @@ step Saving the Best for Last
   only Shaman
   when onquest 97450
   zone map 1455
-  turnin 97450 optional
+  turnin 97450 "Saving the Best for Last" optional
 
 step Saving the Best for Last
   only Warrior
@@ -30,7 +30,7 @@ step Saving the Best for Last
   only Warlock
   when onquest 84201
   zone map 1455
-  turnin 84201 optional
+  turnin 84201 "Saving the Best for Last" optional
 
 step Saving the Best for Last
   only Rogue
@@ -42,7 +42,7 @@ step Saving the Best for Last
   only Priest
   when onquest 84199
   zone map 1455
-  turnin 84199 optional
+  turnin 84199 "Saving the Best for Last" optional
 
 step Saving the Best for Last
   only Paladin
@@ -54,7 +54,7 @@ step Saving the Best for Last
   only Mage
   when onquest 84197
   zone map 1455
-  turnin 84197 optional
+  turnin 84197 "Saving the Best for Last" optional
 
 step Saving the Best for Last
   only Hunter
@@ -101,7 +101,7 @@ step Anthion's Parting Words
   only Warlock
   when onquest 84185
   zone map 1455
-  turnin 84185 optional
+  turnin 84185 "Anthion's Parting Words" optional
 
 step Anthion's Parting Words
   only Rogue
@@ -222,7 +222,7 @@ step Anthion's Parting Words
   when onquest 84185
   tip Still in your log from an earlier guide: hand it in now.
   zone map 1455
-  turnin 84185 optional
+  turnin 84185 "Anthion's Parting Words" optional
 
 step Saving the Best for Last
   when onquest 84195
@@ -240,7 +240,7 @@ step Saving the Best for Last
   when onquest 84197
   tip Still in your log from an earlier guide: hand it in now.
   zone map 1455
-  turnin 84197 optional
+  turnin 84197 "Saving the Best for Last" optional
 
 step Saving the Best for Last
   when onquest 84198
@@ -252,7 +252,7 @@ step Saving the Best for Last
   when onquest 84199
   tip Still in your log from an earlier guide: hand it in now.
   zone map 1455
-  turnin 84199 optional
+  turnin 84199 "Saving the Best for Last" optional
 
 step Saving the Best for Last
   when onquest 84200
@@ -264,7 +264,7 @@ step Saving the Best for Last
   when onquest 84201
   tip Still in your log from an earlier guide: hand it in now.
   zone map 1455
-  turnin 84201 optional
+  turnin 84201 "Saving the Best for Last" optional
 
 step Saving the Best for Last
   when onquest 84202
@@ -282,4 +282,4 @@ step Saving the Best for Last
   when onquest 97450
   tip Still in your log from an earlier guide: hand it in now.
   zone map 1455
-  turnin 97450 optional
+  turnin 97450 "Saving the Best for Last" optional
