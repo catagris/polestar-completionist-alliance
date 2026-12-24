@@ -1,0 +1,208 @@
+guide completionist-alliance/10-dun-morogh-and-ironforge-2
+title 10 Dun Morogh and Ironforge, visit 2
+faction Alliance
+levels 4-30
+category Leveling
+folder Completionist 01-10
+zone Dun Morogh
+next completionist-alliance/dungeon-the-hall-of-thanes
+pitch On along the line: Dun Morogh and Ironforge, quests of level 4 to 30.
+# Generated from the reference data: change the planner, not this file.
+# Routed 14 quests; estimated level at the end 7.5 (heuristic XP, class quests not counted).
+# Skipped: 2 profession.
+
+step Osric Strang
+  when onquest 6261
+  zone map 1453
+  turnin 6281 only Human
+  accept 6261 only Human
+  turnin 6261 only Human
+  accept 6285 only Human
+
+step Baros Alexston
+  when onquest 399
+  zone map 1453
+  turnin 399
+
+step Sprite Jumpsprocket
+  when onquest 92748
+  zone map 1453
+  turnin 92748
+
+step Jemma Quikswitch
+  zone map 1455
+  accept 95041
+
+step Important Heirlooms
+  tip For The Hall of Thanes: taken here because the route passes its giver. Leave it if you will not run the dungeon.
+  accept 96403 optional
+
+step The Restless Dead
+  tip For The Hall of Thanes: taken here because the route passes its giver. Leave it if you will not run the dungeon.
+  accept 96394 optional
+
+step Gnoarn
+  accept 2041
+
+step Me Brother, Nipsy
+  tip Nipsy stands on the Stormwind platform of the Deeprun Tram: ride the tram across.
+  when turnedin 6661
+  zone map 1455
+  accept 6662 @78.0,51.4 map 1455
+
+step Camping 101: Alchemy
+  tip Vosur Brakthel gives it and takes it back once your Alchemy skill is 20: gather or craft until then, the guide carries on meanwhile.
+  when available 96045
+  tip One of several exclusive quests; the route takes Camping 101: Alchemy (97915). This one shows for a character the game offers it to instead.
+  when turnedin 95998
+  when skill Alchemy 1
+  zone map 1455
+  accept 96045 optional
+
+step Camping 101: Alchemy
+  when onquest 96045
+  tip The arrow leads to one of the places where this can be done.
+  zone map 1455
+  complete 96045 @66.3,55.7 optional
+
+step Camping 101: Alchemy
+  when onquest 96045
+  zone map 1455
+  turnin 96045 optional
+
+step Camping 101: Enchanting
+  tip Thonys Pillarstone gives it and takes it back once your Enchanting skill is 20: gather or craft until then, the guide carries on meanwhile.
+  when available 96059
+  tip One of several exclusive quests; the route takes Camping 101: Enchanting (97917). This one shows for a character the game offers it to instead.
+  when turnedin 95998
+  when skill Enchanting 1
+  zone map 1455
+  accept 96059 optional
+
+step Camping 101: Enchanting
+  when onquest 96059
+  tip The arrow leads to one of the places where this can be done.
+  zone map 1455
+  complete 96059 @60.3,45.4 optional
+
+step Camping 101: Enchanting
+  when onquest 96059
+  zone map 1455
+  turnin 96059 optional
+
+step Quartermaster Lewis
+  when onquest 109
+  zone map 1436
+  turnin 6285 only Human
+  turnin 109
+
+step Mountaineer Kadrell
+  zone map 1426
+  accept 1339
+  turnin 6387 only Dwarf,Gnome
+
+step Mountaineer Stormpike
+  turnin 1339
+
+step Snowdrift
+  collect 267413 x7 quest 95041.1
+
+step Ingrid Dunwald
+  only Shaman
+  zone map 1426
+  accept 96243 npc 258113 only Dwarf
+
+step Level 19
+  zone map 1426
+  level 19
+
+step Mountaineer Kadrell
+  accept 468
+
+step Mountaineer Rockgar
+  zone map 1432
+  turnin 468
+
+step Thorgrum Borrelson
+  zone map 1426
+  accept 6391 only Dwarf,Gnome
+
+step Level 25
+  zone map 1417
+  level 25
+
+step Waterlogged Letter
+  accept 637 item 4433 -- Found in Waterlogged Letter
+
+step Mountaineer Kadrell
+  zone map 1426
+  accept 467 npc 1340
+
+step Pilot Stonegear
+  sethome "Thunderbrew Distillery"
+  turnin 467
+
+step Pilot Stonegear
+  accept 466
+
+step Incendicite Mineral Vein
+  zone map 1437
+  collect 3340 x6 quest 466.1
+
+step Pilot Stonegear
+  zone map 1426
+  turnin 466
+
+step Teo Hammerstorm
+  only Shaman
+  zone map 1426
+  turnin 96243 only Dwarf
+
+step Underground Map
+  tip Dark Iron Map drops from Dark Iron Spy, Captain Beld: it starts this quest. The data gives it a low drop rate: take it if it comes, and move on if it does not.
+  zone map 1426
+  collect 274268 x1 optional
+  accept 96391 item 274268 optional
+
+step Underground Map
+  when onquest 96391
+  zone map 1426
+  turnin 96391
+
+step The Powers Below
+  tip Book: The Powers Below drops from Twilight Disciple, Twilight Thug: it starts this quest. The data gives it a low drop rate: take it if it comes, and move on if it does not.
+  zone map 1439
+  collect 5352 x1 optional
+  accept 968 item 5352 optional
+
+# Loose ends: quests taken in an earlier guide and handed in in this one, once more, for whoever skipped the step.
+
+step Report to Gryan Stoutmantle
+  when onquest 109
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1436
+  turnin 109 optional
+
+step Humble Beginnings
+  when onquest 399
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1453
+  turnin 399 optional
+
+step Continue to Stormwind
+  when onquest 6281
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1453
+  turnin 6281 optional
+
+step Honor Students
+  when onquest 6387
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1426
+  turnin 6387 optional
+
+step Explosive Consultation
+  when onquest 92748
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1453
+  turnin 92748 optional

@@ -5,7 +5,7 @@ category Dungeons
 folder Completionist dungeons and raids
 levels 50-60
 zone Swamp of Sorrows
-next completionist-alliance/dungeon-blackrock-spire
+next completionist-alliance/59-hillsbrad-foothills-and-alterac-mountains-3
 pitch Sunken Temple, in Swamp of Sorrows.
 why Every Alliance quest of Sunken Temple: the chains that lead to it, the pick-ups before the run and the hand-ins after it.
 
@@ -47,6 +47,7 @@ step The Nightmare Manifests
 
 step The Nightmare Manifests
   when onquest 8736
+  tip The arrow leads to one of the places where this can be done.
   zone map 1450
   complete 8736 @51.8,36.4
 

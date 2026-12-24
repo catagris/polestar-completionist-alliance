@@ -1,8 +1,8 @@
 guide completionist-alliance/event-love-is-in-the-air
 title Love is in the Air
 faction Alliance
-category Miscellaneous
-folder Completionist events and extras
+category Events
+folder Completionist: Love is in the Air
 levels 1-60
 zone Stormwind City
 pitch The quests of Love is in the Air, as far as the reference data places them.
@@ -49,9 +49,9 @@ step Dangerous Love
 
 step Dangerous Love
   when onquest 8903
-  tip The reference data does not place this objective: the arrow leads to where it is usually done.
+  tip The arrow leads to one of the places where what this quest asks for is found.
   zone map 1453
-  complete 8903 @60.4,75.3 optional
+  complete 8903 @66.0,77.7 optional
 
 step Dangerous Love
   when onquest 8903
@@ -65,9 +65,9 @@ step Aristan's Hunch
 
 step Aristan's Hunch
   when onquest 9024
-  tip The reference data does not place this quest's objective: follow the quest text.
+  tip The arrow leads to one of the places where what this quest asks for is found.
   zone map 1453
-  complete 9024 @61.9,75.0 optional
+  complete 9024 @60.4,75.3 optional
 
 step Aristan's Hunch
   when onquest 9024

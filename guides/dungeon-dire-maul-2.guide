@@ -1,0 +1,53 @@
+guide completionist-alliance/dungeon-dire-maul-2
+title Dire Maul, part 2 of 2
+faction Alliance
+category Dungeons
+folder Completionist dungeons and raids
+levels 56-60
+zone Feralas
+next completionist-alliance/dungeon-stratholme
+pitch Dire Maul, in Feralas.
+why Every Alliance quest of Dire Maul: the chains that lead to it, the pick-ups before the run and the hand-ins after it.
+
+step An Earnest Proposition
+  only Druid
+  zone map 1455
+  turnin 84147
+
+step An Earnest Proposition
+  only Hunter
+  zone map 1455
+  turnin 84148
+
+step An Earnest Proposition
+  only Mage
+  zone map 1455
+  turnin 84149
+
+step An Earnest Proposition
+  only Paladin
+  zone map 1455
+  turnin 84150
+
+step An Earnest Proposition
+  only Priest
+  zone map 1455
+  turnin 84151
+
+step An Earnest Proposition
+  only Warrior
+  zone map 1455
+  turnin 84154
+
+step An Earnest Proposition
+  only Shaman
+  zone map 1455
+  turnin 97447
+
+step A Supernatural Device
+  zone map 1455
+  accept 8922
+
+step A Supernatural Device
+  zone map 1446
+  turnin 8922

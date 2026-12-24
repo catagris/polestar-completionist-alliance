@@ -1,0 +1,179 @@
+guide completionist-alliance/45-odd-jobs-in-kalimdor-3
+title 45 Odd jobs in Kalimdor, visit 3
+faction Alliance
+levels 47-55
+category Leveling
+folder Completionist 41-50
+zone Dustwallow Marsh
+next completionist-alliance/46-the-barrens-2
+pitch On along the line: errands across Kalimdor, quests of level 47 to 55.
+# Generated from the reference data: change the planner, not this file.
+# Routed 4 quests; estimated level at the end 47.8 (heuristic XP, class quests not counted).
+# Skipped: 1 prerequisite N not in this route; 1 profession.
+
+step Gracina Spiritmight
+  when onquest 2972
+  zone map 1457
+  turnin 4267
+  turnin 2972
+
+step Master of the Wild Leather
+  when onquest 2853
+  when skill Leatherworking 1
+  zone map 1457
+  turnin 2853 optional
+
+step Level 48
+  zone map 1455
+  level 48
+
+step Laris Geardawdle
+  accept 4512
+
+step Our Man in Theramore
+  tip The reference data does not place this objective: the arrow leads to where it is usually done.
+  zone map 1453
+  accept 95194
+  complete 95194 @66.2,45.1
+
+step Kindal Moonweaver
+  zone map 1444
+  accept 3841
+
+step Quentin
+  when onquest 3841
+  zone map 1441
+  turnin 3841
+
+step A Short Incubation
+  tip The reference data does not place this quest's objective: follow the quest text.
+  zone map 1441
+  accept 3842
+  complete 3842 @78.3,74.7
+
+step A Short Incubation
+  when onquest 3842
+  zone map 1441
+  turnin 3842
+
+step Quentin
+  zone map 1441
+  accept 3843
+
+# Written in: quests the drafter could not route and the route does not pass. Each is taken once what it follows is handed in.
+
+step Agnar Beastamer
+  when onquest 3843
+  zone map 1424
+  turnin 3843
+
+step Agnar Beastamer
+  zone map 1424
+  accept 4297
+
+step Silvermane Stalker
+  zone map 1425
+  collect 11472 x5 quest 4297.1
+
+step Agnar Beastamer
+  when onquest 4297
+  zone map 1424
+  turnin 4297
+
+step Agnar Beastamer
+  when onquest 4298
+  zone map 1424
+  accept 4298
+  turnin 4298
+
+step Loh'atu
+  zone map 1440
+  accept 5535
+  accept 5536
+
+step Highborne Apparition
+  kill 6116 x6 quest 5535.1
+
+step Haldarr Satyr, Haldarr Trickster and Haldarr Felsworn
+  zone map 1447
+  kill 6125 x6 quest 5536.1
+  kill 6126 x2 quest 5536.2
+  kill 6127 x2 quest 5536.3
+
+step Highborne Lichling
+  kill 6117 x6 quest 5535.2
+
+step Loh'atu
+  zone map 1440
+  turnin 5535
+  turnin 5536
+
+step Cursed Ooze
+  tip Jaedenar is the ruined temple north of the glen, and Tainted Oozes slide around its fel pools. Careful: the Spirit of Trey Lightforge (53, elite) haunts the west end around 35,60.
+  zone map 1448
+  use 11912 @40.4,72.5 map 1448
+  use 11914 quest 4512.1 @40.4,72.5 map 1448
+  collect 11947 x6 quest 4512.1
+
+step Tainted Ooze
+  use 11948 quest 4512.2 @40.3,58.9 map 1448
+  collect 11949 x6 quest 4512.2
+
+step Our Man in Theramore
+  zone map 1453
+  turnin 95194
+
+step Watch Yer Back
+  tip The reference data does not place this objective: the arrow leads to where it is usually done.
+  zone map 1445
+  accept 95196
+  complete 95196 @63.5,42.3
+
+step Watch Yer Back
+  turnin 95196
+
+step Sully McCleary
+  accept 95198
+
+step Sully McCleary
+  complete 95198 @66.3,49 map 1445
+  turnin 95198
+
+step Tribal Leatherworking
+  when available 5143
+  tip One of several exclusive quests; the route takes Dragonscale Leatherworking (5141). This one shows for a character the game offers it to instead.
+  when turnedin 2853
+  when skill Leatherworking 225
+  zone map 1441
+  accept 5143 optional
+
+step Tribal Leatherworking
+  when onquest 5143
+  tip The reference data does not place this quest's objective: follow the quest text.
+  zone map 1441
+  complete 5143 @7.7,19 optional
+
+step Tribal Leatherworking
+  when onquest 5143
+  zone map 1441
+  turnin 5143 optional
+
+# Loose ends: quests taken in an earlier guide and handed in in this one, once more, for whoever skipped the step.
+
+step Master of the Wild Leather
+  when onquest 2853
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1457
+  turnin 2853 optional
+
+step Doling Justice
+  when onquest 2972
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1457
+  turnin 2972 optional
+
+step Rise of the Silithid
+  when onquest 4267
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1457
+  turnin 4267 optional

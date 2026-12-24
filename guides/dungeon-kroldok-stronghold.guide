@@ -5,12 +5,12 @@ category Dungeons
 folder Completionist dungeons and raids
 levels 39-45
 zone Riverglades
-next completionist-alliance/30-undercity-2
+next completionist-alliance/28-desolace
 pitch Krol'dok Stronghold, in Riverglades.
 why Every Alliance quest of Krol'dok Stronghold: the chains that lead to it, the pick-ups before the run and the hand-ins after it.
 
-step Getting there
-  note The entrance is in Riverglades: the arrow leads to it.
+step Without a group
+  note No group for this dungeon yet? Open "28 Desolace" from the guide menu: the route goes on there, and this guide keeps your place.
 
 step Ashe Amberhall
   zone Riverglades
@@ -24,11 +24,16 @@ step Ranath Nightstride
   zone Alterac Mountains
   accept 96771
 
+step Enter Krol'dok Stronghold
+  tip The entrance is in Riverglades: the arrow leads to it.
+  zone Riverglades
+  enter "Krol'dok Stronghold" @37.5,38.2
+
 step Inside Krol'dok Stronghold
   zone Riverglades
-  complete 94983 @36.9,44.1
-  complete 94984 @36.9,44.1
-  complete 96771 @36.9,44.1
+  complete 94983 @37.5,38.2
+  complete 94984 @37.5,38.2
+  complete 96771 @37.5,38.2
 
 step Ashe Amberhall
   zone Riverglades
@@ -47,11 +52,6 @@ step Lingering Essence
   zone map 2548
   turnin 94997
 
-step Curios of Curiosity
-  when turnedin 94997
-  zone map 2548
-  accept 94998
-
 step Level 40
   level 40
 
@@ -61,11 +61,16 @@ step Demar Brant
 
 step Inside Krol'dok Stronghold
   zone Riverglades
-  complete 94982 @36.9,44.1
+  complete 94982 @37.5,38.2
 
 step Demar Brant
   zone Riverglades
   turnin 94982
+
+step Curios of Curiosity
+  when turnedin 94997
+  zone map 2548
+  accept 94998
 
 step Curios of Curiosity
   when onquest 94998

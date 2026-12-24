@@ -6,10 +6,15 @@ category Leveling
 folder Completionist 41-50
 zone Feralas
 next completionist-alliance/dungeon-maraudon
-next completionist-alliance/45-burning-steppes
 pitch On along the line: Feralas, quests of level 42 to 52.
 # Generated from the reference data: change the planner, not this file.
-# Routed 48 quests; estimated level at the end 44.3 (heuristic XP, class quests not counted).
+# Routed 45 quests; estimated level at the end 45.3 (heuristic XP, class quests not counted).
+
+step Curator Thorius
+  when onquest 3566
+  when group 3566
+  zone map 1455
+  turnin 3566
 
 step Brohann Caskbelly
   when onquest 1469
@@ -46,6 +51,7 @@ step Feral Scar Yeti
   collect 8973 x10 quest 2821.1
 
 step Gordunni Warlock
+  tip Careful: the Gordunni Shaman are 44-45 and the Warlocks 43-44, casters a level or two over you here: pull them one at a time from the camp's edge, and take the Brutes (42-43) on the slopes first.
   kill 5240 x8 quest 2982.1
 
 step Gordunni Shaman
@@ -55,6 +61,7 @@ step Gordunni Brute
   kill 5232 x8 quest 2982.3
 
 step Kindal Moonweaver
+  tip From Thalanaar ride west along the road to the Grimtotem camp north of it. Kindal Moonweaver waits outside it; free the Sprite Darters from the pen in the middle and keep Kindal and at least six of them alive.
   accept 2969
 
 step Kindal Moonweaver
@@ -63,6 +70,7 @@ step Kindal Moonweaver
   accept 2970
 
 step Grimtotem Raider and Grimtotem Shaman
+  tip Careful: Namida Grimtotem, an elite of level 43, stands at the camp's north-east edge, around 67,39: pull the Naturalists, Raiders and Shamans away from her.
   kill 7725 x10 quest 2970.2
   kill 7727 x6 quest 2970.3
 
@@ -117,7 +125,7 @@ step Field Captain Arunnel
   accept 81867
 
 step Frenzied Whelp
-  collect 219517 x1 quest 81867.1
+  collect 219517 x10 quest 81867.1
 
 step Field Captain Arunnel
   when group 81868
@@ -148,24 +156,25 @@ step Field Captain Arunnel
   accept 81856
 
 step Field Captain Arunnel
+  tip Not seen on Forever yet: the data keeps this quest, but no player's recording or report shows it offered. Move on if nobody offers it.
   accept 81855
 
 step Land Walker
   collect 18956 x15 quest 7003.1
 
 step Vengeful Son and Mad Keeper's Notes
-  kill 221377 x1 quest 81855.2
+  kill 221377 x10 quest 81855.2
   collect 219519 x1 quest 81863.1
 
 step Lost Daughter
-  kill 221375 x1 quest 81855.1
+  kill 221375 x10 quest 81855.1
 
 step Harpy Screed
   collect 219518 x1 quest 81864.1
 
 step Dreamspring Roguefeather and Dreamspring Stormcaller
-  kill 221370 x1 quest 81856.1
-  kill 221371 x1 quest 81856.2
+  kill 221370 x10 quest 81856.1
+  kill 221371 x10 quest 81856.2
 
 step Shay Leafrunner
   turnin 2844
@@ -184,12 +193,6 @@ step Field Captain Arunnel
   turnin 81863
   turnin 81864
   turnin 81867
-  accept 81872
-  accept 81873
-  accept 81874
-  turnin 81872
-  turnin 81873
-  turnin 81874
 
 step Zorbin Fandazzle
   turnin 7003
@@ -210,6 +213,7 @@ step Angelas Moonbreeze
   accept 4124
 
 step Shandris Feathermoon
+  tip Feathermoon Stronghold stands on Sardor Isle, off the Forgotten Coast: the boat from the coast's dock crosses to it. Ginro Hearthkindle stands upstairs in his building: go up inside, the arrow cannot tell the floors apart.
   accept 2866
   turnin 4124
   accept 4125
@@ -222,7 +226,8 @@ step Pristine Yeti Hide
   tip A repeatable quest: hand it in once, with what it asks for.
   turnin 7735 direct optional
 
-step Lurking Feral Scar
+step Elder Rage Scar
+  tip Careful: the Rage Scar yetis are level 46-48, still one to three above you at 45: take them from the edge of the hills, one at a time.
   collect 18947 x10 quest 7733.1
 
 step Wrecked Row Boat
@@ -230,6 +235,7 @@ step Wrecked Row Boat
   accept 4127
 
 step Ginro Hearthkindle
+  tip Ginro Hearthkindle stands upstairs in his building: go up inside, the arrow cannot tell the floors apart.
   turnin 4127
   accept 4129
   turnin 4129
@@ -267,34 +273,6 @@ step Large Leather Backpacks
   turnin 4131
   accept 4135
 
-step Craftsman's Writ: Catseye Draught
-  tip A repeatable quest: hand it in once, with what it asks for.
-  collect 264060 x1 anywhere optional
-  collect 10592 x1 anywhere optional
-  turnin 94260 direct optional
-
-step Craftsman's Writ: Wild Leather Shoulders
-  tip A repeatable quest: hand it in once, with what it asks for.
-  collect 264096 x1 anywhere optional
-  collect 8210 x1 anywhere optional
-  turnin 94296 direct optional
-
-step Craftsman's Writ: Catseye Ultra Goggles
-  tip A repeatable quest: hand it in once, with what it asks for.
-  collect 264084 x1 anywhere optional
-  collect 10501 x1 anywhere optional
-  turnin 94284 direct optional
-
-step Craftsman's Writ: Blue Glittering Axe
-  tip A repeatable quest: hand it in once, with what it asks for.
-  collect 264072 x1 anywhere optional
-  collect 7942 x1 anywhere optional
-  turnin 94272 direct optional
-
-step The Old Key
-  tip The reference data has no giver for this quest: it is handed in here once the game offers it.
-  turnin 95599 direct @79.2,49.4 map 1444
-
 step Zukk'ash Pod
   turnin 4135
   accept 4265
@@ -311,15 +289,16 @@ step Marvon Rivetseeker
   turnin 3445
 
 step Daryn Lightwind
+  tip Daryn Lightwind stands upstairs, above Erelas Ambersky: go up inside, the arrow cannot tell the floors apart.
   zone map 1438
   turnin 2939
 
 step Wild Leather Armor
   when skill Leatherworking 1
-  tip The reference data does not place this quest's objective: follow the quest text.
+  tip The reference data does not place this objective: the arrow leads to one of the places where what it asks for is found.
   zone map 1444
   accept 2847 optional
-  complete 2847 @30.6,42.7 optional
+  complete 2847 @78.9,42 optional
 
 step Wild Leather Armor
   when skill Leatherworking 1
@@ -328,10 +307,10 @@ step Wild Leather Armor
 
 step Wild Leather Shoulders
   when skill Leatherworking 1
-  tip The reference data does not place this quest's objective: follow the quest text.
+  tip The reference data does not place this objective: the arrow leads to one of the places where what it asks for is found.
   zone map 1444
   accept 2848 optional
-  complete 2848 @30.6,42.7 optional
+  complete 2848 @38.4,12.9 optional
 
 step Wild Leather Shoulders
   when skill Leatherworking 1
@@ -376,7 +355,7 @@ step Wild Leather Boots
 
 step Wild Leather Leggings
   when skill Leatherworking 1
-  tip The reference data does not place this objective: the arrow leads to where it is usually done.
+  tip The reference data does not place this quest's objective: follow the quest text.
   zone map 1444
   accept 2852 optional
   complete 2852 @30.6,42.7 optional
@@ -433,6 +412,30 @@ step Feralas Mission X: Moonroot
   accept 81865
   complete 81865 @48.4,12.4
 
+step Feralas Mission X: Moonroot
+  turnin 81865
+
+step Feralas Mission XVI: Rescue Mellias Earthtender
+  tip The reference data does not place this objective: the arrow leads to one of the places where what it asks for is found.
+  accept 81872
+  complete 81872 @49.6,15.4
+
+step Feralas Mission XVI: Rescue Mellias Earthtender
+  turnin 81872
+
+step Feralas Mission XVII: Rescue Nerene Brooksinger
+  tip The reference data does not place this objective: the arrow leads to one of the places where what it asks for is found.
+  accept 81873
+  complete 81873 @45.8,16.4
+
+step Feralas Mission XVII: Rescue Nerene Brooksinger
+  turnin 81873
+
+step Feralas Mission XVIII: Rescue Jamniss Treemender
+  tip The reference data does not place this objective: the arrow leads to one of the places where what it asks for is found.
+  accept 81874
+  complete 81874 @49.4,12.2
+
 step Slirena
   when group 81871
   tip Feralas Mission XV: Defeat Slirena is group work: elites. Grouping up is advised.
@@ -459,13 +462,13 @@ step Frenzied Whelp
   when group 81857
   tip Feralas Mission III: Defeat Dragonkin is group work: elites. Grouping up is advised.
   zone map 1444
-  kill 221369 x1 quest 81857.1
+  kill 221369 x10 quest 81857.1
 
 step Wyrmkin Berserker
   when group 81857
   tip Feralas Mission III: Defeat Dragonkin is group work: elites. Grouping up is advised.
   zone map 1444
-  kill 221367 x1 quest 81857.2
+  kill 221367 x3 quest 81857.2
 
 step Field Captain Arunnel
   when group 81857
@@ -487,16 +490,16 @@ step The Giant
   when group 81866
   tip Feralas Mission XI: Greater Moonstone is group work: elites. Grouping up is advised.
   zone map 1444
-  collect 219515 x1 quest 81866.1
+  collect 219515 x10 quest 81866.1
 
 step Field Captain Arunnel
   when group 81866
   zone map 1444
   turnin 81866
 
-step Feralas Mission X: Moonroot
+step Feralas Mission XVIII: Rescue Jamniss Treemender
   zone map 1444
-  turnin 81865
+  turnin 81874
 
 step Find OOX-22/FE!
   tip OOX-22/FE Distress Beacon drops from Sprite Dragon, Coast Crawl Snapclaw, Coast Crawl Deepseer: it starts this quest. The data gives it a low drop rate: take it if it comes, and move on if it does not.
@@ -535,6 +538,17 @@ step Thalanaar Delivery
   zone map 1441
   turnin 4281
 
+step The Old Key
+  tip Old Key is looted from Old Crate: it starts this quest. The data gives it a low drop rate: take it if it comes, and move on if it does not.
+  zone map 1444
+  collect 221497 x1 optional
+  accept 95599 item 221497 optional
+
+step The Old Key
+  when onquest 95599
+  zone map 1444
+  turnin 95599
+
 # Loose ends: quests taken in an earlier guide and handed in in this one, once more, for whoever skipped the step.
 
 step Rhapsody's Tale
@@ -542,3 +556,9 @@ step Rhapsody's Tale
   tip Still in your log from an earlier guide: hand it in now.
   zone map 1453
   turnin 1469 optional
+
+step Rise, Obsidion!
+  when onquest 3566
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1455
+  turnin 3566 optional

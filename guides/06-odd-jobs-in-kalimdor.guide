@@ -16,6 +16,12 @@ step Rellian Greenspyre
   turnin 923
   accept 2498
 
+step Crown of the Earth
+  when onquest 934
+  tip The arrow leads to one of the places where what this quest asks for is found.
+  zone map 1457
+  complete 934 @39.2,85.6 optional
+
 step Priestess A'moora
   when onquest 2518
   zone map 1457
@@ -52,12 +58,17 @@ step Denalan
   zone map 1438
   turnin 2498
 
+# Written in: quests the drafter could not route and the route does not pass. Each is taken once what it follows is handed in.
+
+step Crown of the Earth
+  when onquest 934
+  zone map 1438
+  turnin 934 optional
+
 step Denalan
   when group 2499
   zone map 1438
   accept 2499
-
-# Written in: quests the drafter could not route and the route does not pass. Each is taken once what it follows is handed in.
 
 step Oakenscowl
   when group 2499
@@ -122,6 +133,12 @@ step Tumors
   tip Still in your log from an earlier guide: hand it in now.
   zone map 1457
   turnin 923 optional
+
+step Crown of the Earth
+  when onquest 934
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1438
+  turnin 934 optional
 
 step Tears of the Moon
   when onquest 2518

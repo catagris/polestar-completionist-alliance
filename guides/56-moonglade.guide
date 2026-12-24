@@ -1,0 +1,266 @@
+guide completionist-alliance/56-moonglade
+title 56 Moonglade
+faction Alliance
+levels 55-60
+category Leveling
+folder Completionist 51-60
+zone Moonglade
+next completionist-alliance/57-winterspring
+pitch On along the line: Moonglade, quests of level 55 to 60.
+# Generated from the reference data: change the planner, not this file.
+# Routed 36 quests; estimated level at the end 56.0 (heuristic XP, class quests not counted).
+
+step Mathrengyl Bearwalker
+  zone map 1457
+  accept 6762
+
+step Moonglade
+  zone map 1450
+  getfp "Moonglade"
+
+step Dendrite Starblaze
+  accept 96209
+
+step Orokai
+  turnin 96209
+
+step Stolen Power
+  tip The reference data does not place this objective: the arrow leads to where it is usually done.
+  accept 95006
+  complete 95006 @41.5,43.6
+
+step Stolen Power
+  turnin 95006
+
+step Dendrite Starblaze
+  zone map 1425
+  accept 93773
+
+step Ketharas
+  zone map 2482
+  turnin 93773
+
+step Ketharas
+  zone map 1450
+  accept 92171
+
+step Skylord Omnuron
+  turnin 92171
+
+step Skylord Omnuron
+  accept 92500
+
+step Ketharas
+  accept 96930
+
+step The Jewel of the Horizon
+  zone map 2482
+  collect 272974 quest 92500.1
+
+step Ketharas
+  zone map 1450
+  turnin 92500
+
+step Curious Crow
+  turnin 96930
+
+step Curious Crow
+  accept 96931
+
+step Jereman
+  turnin 96931
+
+step Jereman
+  accept 96939
+
+step Marrosis
+  turnin 96939
+
+step Marrosis
+  accept 92317
+
+step Marrosis
+  accept 96957
+
+step Sun-Bleached Bone
+  zone map 2482
+  collect 275927 x20 quest 96957.1
+
+step Marrosis
+  zone map 1450
+  turnin 96957
+
+step Jereman
+  accept 96964
+
+step Renalard
+  turnin 96964
+
+step Renalard
+  accept 92335
+
+step Azgalor's Ashes
+  zone map 2482
+  collect 253239 x1 quest 92335.1
+
+step Ketharas
+  turnin 92335
+
+step Drop of Stolen Life
+  collect 272973 x1 quest 92317.1
+
+step Ketharas
+  turnin 92317
+
+step Ketharas
+  zone map 1450
+  accept 90647
+
+step Tiala Whitemane
+  turnin 90647
+
+step Tiala Whitemane
+  accept 92169
+
+step Tiala Whitemane
+  complete 92169 @73.4,41.0 map 2482
+  turnin 92169
+
+step Tiala Whitemane
+  when group 92833
+  zone map 1450
+  accept 92833
+
+step Renalard
+  zone map 1450
+  accept 96971
+
+step Abandoned Supplies
+  zone map 2482
+  collect 275958 x8 quest 96971.1
+
+step Renalard
+  turnin 96971
+
+step Jereman
+  zone map 1450
+  accept 96978
+
+step Johun "Punchy" Dillas
+  zone map 2482
+  accept 96494
+
+step Johun "Punchy" Dillas
+  complete 96494 @84,33.5 map 2482
+  turnin 96494
+
+step Johun "Punchy" Dillas
+  zone map 1425
+  accept 96529
+
+step Kala'th
+  zone map 1450
+  turnin 96978
+
+step Kala'th
+  accept 93617
+
+step Kala'th
+  kill 256809 quest 93617.1
+  turnin 93617
+
+step Tiala Whitemane
+  when group 92833
+  zone map 1450
+  kill 267182 quest 92833.1
+  turnin 92833
+
+step Tiala Whitemane
+  zone map 1450
+  accept 99670
+
+step Tiala Whitemane
+  accept 93848
+
+step Ketharas
+  turnin 93848
+
+step Jereman
+  turnin 99670
+
+step Level 60
+  zone map 1425
+  level 60
+
+step Ysondre
+  accept 8446 item 20644 -- Drops from Ysondre
+
+step Keeper Remulos
+  zone map 1450
+  turnin 8446
+
+step Keeper Remulos
+  zone map 1425
+  accept 8447
+
+step Bookshelf
+  zone map 1450
+  accept 93521
+
+step Tiala Whitemane
+  turnin 93521
+
+step Rabine Saturna
+  accept 5527
+
+step Dusty Reliquary
+  zone map 1451
+  collect 22201 x1 quest 5527.1
+
+step Rabine Saturna
+  zone map 1450
+  turnin 5527
+
+step Keeper Remulos
+  complete 8447 @40,48.6 map 1450
+  turnin 8447
+
+step Rabine Saturna
+  turnin 6762
+  accept 1124
+
+step Layo Starstrike
+  zone map 1449
+  turnin 1124
+  accept 1125
+
+step Tortured Druid and Tortured Sentinel
+  zone map 1451
+  kill 12178 x8 quest 1125.1
+  kill 12179 x8 quest 1125.2
+
+step Layo Starstrike
+  zone map 1449
+  turnin 1125
+  accept 1126
+
+step Hive'Ashi Ambusher
+  zone map 1451
+  collect 17346 x1 quest 1126.1
+
+step Layo Starstrike
+  zone map 1449
+  turnin 1126
+  accept 6844
+
+step Umber
+  zone map 1450
+  turnin 6844
+  accept 6845
+
+step Rabine Saturna
+  turnin 6845
+
+step Umber
+  accept 1185
+  turnin 1185

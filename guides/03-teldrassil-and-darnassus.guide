@@ -12,7 +12,6 @@ next completionist-alliance/05-teldrassil-and-darnassus-2
 pitch Where Night Elves start. The other starting zones follow, then the route goes on by level.
 # Generated from the reference data: change the planner, not this file.
 # Routed 66 quests; estimated level at the end 14.5 (heuristic XP, class quests not counted).
-# Skipped: 1 profession.
 
 step Conservator Ilthalaine
   accept 456
@@ -49,6 +48,8 @@ step The Goddess Provides
   tip The reference data does not place this objective: the arrow leads to where it is usually done.
   zone map 1438
   accept 97979 only NightElf
+  cast 1259799 "Elune's Light"
+  cast 20580 "Shadowmeld"
   complete 97979 @59.2,40.4 only NightElf
 
 step Mangy Nightsaber
@@ -124,6 +125,7 @@ step Webwood Spider
   collect 5166 x10 quest 916.1
 
 step Gilshalan Windwalker
+  tip The trainers stand upstairs inside Aldrassil, along the ramp that winds up the tree: Alyissia and Frahun Shadewhisper on the first level, Shanda above them, Ayanna Everstride and Mardant Strongoak at the top. The arrow cannot tell the levels apart.
   turnin 916
 
 step Gilshalan Windwalker
@@ -207,51 +209,63 @@ step The Great Outdoors
   turnin 96606 only NightElf
 
 step Camping 101: Tailoring
+  tip Trianna takes it once your Tailoring skill is 20: gather or craft until then, the guide carries on meanwhile.
   when skill Tailoring 1
-  tip The reference data does not place this quest's objective: follow the quest text.
+  tip The arrow leads to one of the places where this can be done.
   zone map 1438
   accept 97950 optional only NightElf
-  complete 97950 @57.6,56.6 optional only NightElf
 
 step Camping 101: Skinning
+  tip Radnaal Maneweaver takes it once your Skinning skill is 20: gather or craft until then, the guide carries on meanwhile.
   when skill Skinning 1
-  tip The reference data does not place this quest's objective: follow the quest text.
+  tip The arrow leads to one of the places where this can be done.
   zone map 1438
   accept 97949 optional only NightElf
-  complete 97949 @57.6,56.6 optional only NightElf
+  complete 97949 @42.1,50.0 optional only NightElf
 
 step Camping 101: Mining
+  tip Kurdram Stonehammer takes it once your Mining skill is 20: gather or craft until then, the guide carries on meanwhile.
   when skill Mining 1
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1438
+  tip The arrow leads to one of the places where this can be done.
+  zone map 1439
   accept 97948 optional only NightElf
-  complete 97948 @57.6,56.6 optional only NightElf
+  complete 97948 @38.2,41.0 optional only NightElf
 
 step Camping 101: Mining
   when skill Mining 1
-  zone map 1438
+  zone map 1439
   turnin 97948 optional only NightElf
 
+step Camping 101: Leatherworking
+  tip Nadyia Maneweaver takes it once your Leatherworking skill is 20: gather or craft until then, the guide carries on meanwhile.
+  when skill Leatherworking 1
+  tip The arrow leads to one of the places where this can be done.
+  zone map 1438
+  accept 97946 optional only NightElf
+  complete 97946 @41.9,49.4 optional only NightElf
+
 step Camping 101: Herbalism
+  tip Malorne Bladeleaf takes it once your Herbalism skill is 20: gather or craft until then, the guide carries on meanwhile.
   when skill Herbalism 1
-  tip The reference data does not place this quest's objective: follow the quest text.
+  tip The arrow leads to one of the places where this can be done.
   zone map 1438
   accept 97944 optional only NightElf
-  complete 97944 @57.6,56.6 optional only NightElf
+  complete 97944 @57.7,60.6 optional only NightElf
 
 step Camping 101: Fishing
+  tip Astaia takes it once your Fishing skill is 20: gather or craft until then, the guide carries on meanwhile.
   when skill Fishing 1
-  tip The reference data does not place this quest's objective: follow the quest text.
+  tip The arrow leads to one of the places where this can be done.
   zone map 1438
   accept 97943 optional only NightElf
-  complete 97943 @57.6,56.6 optional only NightElf
 
 step Camping 101: First Aid
+  tip Byancie takes it once your First Aid skill is 20: gather or craft until then, the guide carries on meanwhile.
   when skill "First Aid" 1
-  tip The reference data does not place this quest's objective: follow the quest text.
+  tip The arrow leads to one of the places where this can be done.
   zone map 1438
   accept 97942 optional only NightElf
-  complete 97942 @57.6,56.6 optional only NightElf
+  complete 97942 @55.3,56.8 optional only NightElf
 
 step Camping 101: First Aid
   when skill "First Aid" 1
@@ -259,55 +273,52 @@ step Camping 101: First Aid
   turnin 97942 optional only NightElf
 
 step Camping 101: Engineering
+  tip Jenna Lemkenilli takes it once your Engineering skill is 20: gather or craft until then, the guide carries on meanwhile.
   when skill Engineering 1
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1438
+  tip The arrow leads to one of the places where this can be done.
+  zone map 1439
   accept 97941 optional only NightElf
-  complete 97941 @57.6,56.6 optional only NightElf
+  complete 97941 @38.3,41.1 optional only NightElf
 
 step Camping 101: Engineering
   when skill Engineering 1
-  zone map 1438
+  zone map 1439
   turnin 97941 optional only NightElf
 
 step Camping 101: Enchanting
+  tip Alanna Raveneye takes it once your Enchanting skill is 20: gather or craft until then, the guide carries on meanwhile.
   when skill Enchanting 1
-  tip The reference data does not place this quest's objective: follow the quest text.
+  tip The arrow leads to one of the places where this can be done.
   zone map 1438
   accept 97940 optional only NightElf
-  complete 97940 @57.6,56.6 optional only NightElf
+  complete 97940 @36.7,34.2 optional only NightElf
 
 step Camping 101: Blacksmithing
+  tip Elisa Steelhand takes it once your Blacksmithing skill is 20: gather or craft until then, the guide carries on meanwhile.
   when skill Blacksmithing 1
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1438
+  tip The arrow leads to one of the places where this can be done.
+  zone map 1439
   accept 97939 optional only NightElf
-  complete 97939 @57.6,56.6 optional only NightElf
+  complete 97939 @38.1,41.1 optional only NightElf
 
 step Camping 101: Blacksmithing
   when skill Blacksmithing 1
-  zone map 1438
+  zone map 1439
   turnin 97939 optional only NightElf
 
 step Camping 101: Alchemy
+  tip Cyndra Kindwhisper takes it once your Alchemy skill is 20: gather or craft until then, the guide carries on meanwhile.
   when skill Alchemy 1
-  tip The reference data does not place this quest's objective: follow the quest text.
+  tip The arrow leads to one of the places where this can be done.
   zone map 1438
   accept 97938 optional only NightElf
-  complete 97938 @57.6,56.6 optional only NightElf
+  complete 97938 @57.6,60.8 optional only NightElf
 
 step Camping 101: Cooking
   tip The reference data does not place this objective: the arrow leads to where it is usually done.
   zone map 1438
   accept 96634 only NightElf
   complete 96634 @57.1,61.3 only NightElf
-
-step Camping 101: Leatherworking
-  only Hunter,Rogue,Druid
-  tip A class quest, done from the quest text: the reference data does not route it.
-  zone map 1438
-  accept 97946 optional
-  complete 97946 @57.6,56.6 optional
 
 step Elixirs for the Bladeleafs
   when skill Alchemy 1
@@ -361,6 +372,7 @@ step Sentinel Shaya
   kill 12429 x1 quest 5621.1 only NightElf
 
 step Gaerolas Talvethren
+  tip Gaerolas Talvethren stands upstairs in a house in the village, east of the moonwell: go up inside, the arrow cannot tell the floors apart. Tallonkai's Dresser is in the house on the hill at the east end of the village.
   zone map 1438
   turnin 475
   accept 476
@@ -406,12 +418,13 @@ step Gnarlpine Ambusher
   kill 2152 x6 quest 487.1
 
 step Sentinel Shayla Nightbreeze
+  tip West along the road toward the city. Shayla walks this stretch of road, from the arrow south-west to the bend at about 38,54 and back: if she isn't at the arrow, follow the road south-west. Every Gnarlpine furbolg drops fangs: the ambushers on this road, the barrow's and Gnarlpine Hold's all count.
   accept 490
 
 step Camping 101: Leatherworking
-  only Hunter,Rogue,Druid
+  when skill Leatherworking 1
   zone map 1438
-  turnin 97946 optional
+  turnin 97946 optional only NightElf
 
 step Camping 101: Skinning
   when skill Skinning 1
@@ -423,15 +436,16 @@ step Gnarlpine Ambusher
   collect 5220 x15 quest 490.1
 
 step Sentinel Shayla Nightbreeze
+  tip South from the glade toward Ursal: Shayla walks the road west of Dolanaar, from where the path down from the glade meets it south-west to the bend at about 38,54 and back.
   turnin 490
 
 step Oben Rageclaw
   accept 2541
 
 step Escaping Ban'ethil
-  tip The reference data does not place this quest's objective: follow the quest text.
+  tip The arrow leads to one of the places where this can be done.
   accept 99053
-  complete 99053 @44.7,58.9
+  complete 99053 @43.1,51.6
 
 step Gnarlpine Shaman
   collect 8363 x1 quest 2541.1
@@ -483,47 +497,56 @@ step Aldia
 step Ferocitas the Dream Eater
   turnin 2459
 
-step Chest of the Raven Claw
-  collect 3405 x1 quest 483.1
-
-step Chest of the Black Feather, Chest of the Sky and Chest of Nesting
-  collect 3406 x1 quest 483.2
-  collect 3407 x1 quest 483.3
-  collect 3408 x1 quest 483.4
-
 step Buy Empty Vial
-  tip Sold in 49 places: the arrow leads to the nearest vendor.
-  zone map 1412
   buy 3371 x1 nearest -- for The Great Tree Provides
-
-step Water Barrel
-  collect 159 x1 quest 99050.3
 
 step Wrathvine
   collect 286017 x6 quest 99050.1
 
-step Corithras Moonrage
-  turnin 929
-  accept 933
+step Water Barrel
+  zone map 1412
+  collect 159 x1 quest 99050.3
 
-step Pools of Arlithrien Moonwell
-  collect 5645 x1 quest 933.1
+step Chest of the Sky and Chest of Nesting
+  tip Careful: the barrow's Gnarlpine Defenders, Augurs and Shamans (7-9) stand in threes in the narrow tunnels: pull each group back toward the entrance before you go deeper.
+  zone map 1438
+  collect 3407 x1 quest 483.3
+  collect 3408 x1 quest 483.4
 
-step Corithras Moonrage
-  turnin 933
-  accept 7383 only NightElf
+step Chest of the Black Feather
+  collect 3406 x1 quest 483.2
 
-step Sentinel Arynia Cloudsbreak
+step Chest of the Raven Claw
+  collect 3405 x1 quest 483.1
+
+step Iverron
+  turnin 3522
+
+step Byancie
+  tip Byancie takes a Refreshing Spring Water with the fronds and the vial: if you drank yours, buy another from Innkeeper Keldamyr in this inn before you hand in.
+  turnin 99050
+  accept 99073
+
+step Athridas Bearmantle
+  turnin 483
+  accept 486
+
+step Ursal the Mauler
+  kill 2039 x1 quest 486.1
+
+step Sentinel Eralya Leafshadow
+  turnin 99073
   accept 937
-
-step Oracle Glade Moonwell
-  collect 18151 x1 quest 7383.1 only NightElf
 
 step Bloodfeather Rogue
   collect 5204 x6 quest 937.1
 
 step Mist
   accept 938
+
+step Nessa Shadowsong
+  getfp "Rut'theran Village"
+  accept 6341 only NightElf
 
 step Sentinel Arynia Cloudsbreak
   turnin 937
@@ -547,28 +570,26 @@ step Sentinel Arynia Cloudsbreak
   turnin 98398
   accept 940 object 673378
 
-step Nessa Shadowsong
-  zone map 1438
-  getfp "Rut'theran Village"
-  accept 6341 only NightElf
-
-step Byancie
-  turnin 99050
-  accept 99073 only NightElf,Skyborne
-
 step Athridas Bearmantle
-  turnin 483
-  accept 486
+  turnin 486
 
-step Ursal the Mauler
-  kill 2039 x1 quest 486.1
+step Corithras Moonrage
+  turnin 929
+  accept 933
+
+step Pools of Arlithrien Moonwell
+  collect 5645 x1 quest 933.1
+
+step Corithras Moonrage
+  turnin 933
+  accept 7383 only NightElf
+
+step Oracle Glade Moonwell
+  collect 18151 x1 quest 7383.1 only NightElf
 
 step Corithras Moonrage
   turnin 7383 only NightElf
   accept 935
-
-step Athridas Bearmantle
-  turnin 486
 
 step Zenn Foulhoof
   turnin 488
@@ -578,30 +599,6 @@ step Syral Bladeleaf
 
 step Fel Cone
   collect 3418 x3 quest 489.1
-
-step Xethorr the Wicked
-  when group 98403
-  tip Twisted Hatred is group work: elites. Grouping up is advised.
-  zone map 1438
-  collect 281023 x1 quest 98403.2
-
-step Befouled Webwood
-  when group 98403
-  tip Twisted Hatred is group work: elites. Grouping up is advised.
-  zone map 1438
-  kill 272096 x8 quest 98403.1
-
-step Tallonkai Swiftroot
-  when group 98403
-  zone map 1438
-  turnin 98403
-
-step Sentinel Eralya Leafshadow
-  zone map 1438
-  turnin 99073 only NightElf,Skyborne
-
-step Iverron
-  turnin 3522
 
 step Zenn Foulhoof
   turnin 489
@@ -630,6 +627,7 @@ step Vesprystus
   accept 6342 only NightElf
 
 step Strange Fruited Plant
+  tip Careful: the Gnarlpine Avengers (9-10) and Augurs here stand close together and many players died at the Hold: pull them one at a time.
   accept 930
 
 step Denalan
@@ -647,19 +645,50 @@ step Laird
   zone map 1439
   turnin 6342 only NightElf
 
+step Befouled Webwood
+  when group 98403
+  tip Twisted Hatred is group work: elites. Grouping up is advised.
+  zone map 1438
+  kill 272096 x8 quest 98403.1
+
+step Xethorr the Wicked
+  when group 98403
+  tip Twisted Hatred is group work: elites. Grouping up is advised.
+  zone map 1438
+  collect 281023 x1 quest 98403.2
+
+step Tallonkai Swiftroot
+  when group 98403
+  zone map 1438
+  turnin 98403
+
+step Camping 101: Tailoring
+  tip Trianna takes it once your Tailoring skill is 20: gather or craft until then, the guide carries on meanwhile.
+  when skill Tailoring 1
+  tip The arrow leads to one of the places where this can be done.
+  zone map 1457
+  complete 97950 @63.5,21.2 optional only NightElf
+
 step Camping 101: Tailoring
   when skill Tailoring 1
   zone map 1457
   turnin 97950 optional only NightElf
 
 step Camping 101: Fishing
+  tip Astaia takes it once your Fishing skill is 20: gather or craft until then, the guide carries on meanwhile.
+  when skill Fishing 1
+  tip The arrow leads to one of the places where this can be done.
+  zone map 1457
+  complete 97943 @47.9,56.6 optional only NightElf
+
+step Camping 101: Fishing
   when skill Fishing 1
   zone map 1457
   turnin 97943 optional only NightElf
 
-step Arch Druid Fandral Staghelm
+step Sentinel Dalia Sunblade
   zone map 1457
-  turnin 940
+  accept 98067
 
 step Sister Aquinne
   turnin 98391 only NightElf
@@ -667,11 +696,11 @@ step Sister Aquinne
 
 step Priestess A'moora
   turnin 2519
-  accept 98067
-
-step Sentinel Dalia Sunblade
   complete 98067 @33.4,16.8 map 1457
   turnin 98067
+
+step Arch Druid Fandral Staghelm
+  turnin 940
 
 step Arch Druid Fandral Staghelm
   turnin 935

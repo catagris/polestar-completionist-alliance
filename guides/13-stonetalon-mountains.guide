@@ -1,0 +1,178 @@
+guide completionist-alliance/13-stonetalon-mountains
+title 13 Stonetalon Mountains
+faction Alliance
+levels 18-33
+category Leveling
+folder Completionist 11-20
+zone Stonetalon Mountains
+next completionist-alliance/14-elwynn-forest-and-stormwind-2
+pitch On along the line: Stonetalon Mountains, quests of level 18 to 33.
+# Generated from the reference data: change the planner, not this file.
+# Routed 22 quests; estimated level at the end 20.6 (heuristic XP, class quests not counted).
+
+step In Nightmares
+  when onquest 3370
+  zone map 1457
+  turnin 3370
+
+step Keeper Albagorm
+  zone map 1442
+  sethome "Stonetalon Peak"
+  getfp "Stonetalon Peak"
+  turnin 1056
+
+step Pocket Litter
+  turnin 79192
+  accept 79980
+  turnin 79980
+  accept 79974
+
+step Level 20
+  level 20
+
+step Keeper Albagorm
+  accept 1057
+
+step Bloodfury Harpy
+  kill 4022 x6 quest 1057.1
+
+step Bloodfury Ambusher
+  kill 4025 x6 quest 1057.2
+
+step Bloodfury Roguefeather
+  kill 4023 x6 quest 1057.4
+
+step Bloodfury Slayer
+  kill 4024 x6 quest 1057.3
+
+step Level 30
+  level 30
+
+step Corporal Melkins
+  accept 1387
+
+step Gelkis Windchaser
+  tip North-east from Smeed's camp to Kolkar Village, on the way back to Nijel's Point: every Kolkar drops Centaur Ears for Corporal Melkins and Carved Centaur Totems for Captain Pentigast. The Magram south-east of Smeed's camp drop them too, but their village holds Necromancers (42-43) and Guardians (39-41): stay with the Kolkar (30-35).
+  zone map 1443
+  collect 6067 x15 quest 1387.1
+
+step Corporal Melkins
+  zone map 1442
+  turnin 1387
+
+step Vahlarriel Demonslayer
+  accept 1437
+
+step Malem Chest
+  turnin 1437
+
+step Night Elf Courier
+  accept 86574
+
+step Pridewing Skyhunter
+  collect 277917 x1 quest 86574.1
+
+step Ziz Fizziks
+  turnin 1483
+  accept 1093
+
+step Venture Co. Operator
+  collect 5734 x1 quest 1093.1
+
+step Kaela Shadowspear
+  turnin 1070
+  accept 1085
+  turnin 1085
+  accept 1071
+
+step Ziz Fizziks
+  turnin 1093
+  accept 1094
+
+step Venture Co. Logger
+  kill 3989 x10 quest 1071.1
+
+step Venture Co. Deforester
+  kill 3991 x10 quest 1071.2
+
+step Gaxim Rustfizzle
+  turnin 1071
+  accept 1072
+  accept 1075
+
+step Keeper Albagorm
+  turnin 1057
+  accept 1059
+  turnin 86574
+
+step Sputtervalve
+  zone map 1413
+  turnin 1094
+  accept 1095
+
+step Ziz Fizziks
+  zone map 1442
+  turnin 1095
+  accept 1096
+
+step Gerenzo Wrenchwhistle
+  collect 5736 x1 quest 1096.1
+
+step Ziz Fizziks
+  turnin 1096
+
+step Falfindel Waywarder
+  zone map 1441
+  turnin 1059
+
+step Carved Figurine
+  zone map 1432
+  turnin 79974
+
+step Gerenzo's Orders
+  tip Piznik's defence is hard alone at this level: grouping up is encouraged, look for people to do it with. Skip it if you are alone. Piznik mines at the bottom of the Windshear Mine, past its kobolds (levels 19-23). Talk to him, then keep him alive for five minutes while he mines: a dozen or more kobolds come at him in waves, melee fighters first, then casters, and the mine's own kobolds respawn into the fight. If he dies, the quest fails.
+  tip The arrow leads to one of the places where this can be done.
+  zone map 1442
+  accept 1090
+  complete 1090 @71.9,60
+
+step Gerenzo's Orders
+  turnin 1090
+
+step Piznik
+  accept 1092
+
+step Ziz Fizziks
+  turnin 1092
+
+# Loose ends: quests taken in an earlier guide and handed in in this one, once more, for whoever skipped the step.
+
+step Journey to Stonetalon Peak
+  when onquest 1056
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1442
+  turnin 1056 optional
+
+step On Guard in Stonetalon
+  when onquest 1070
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1442
+  turnin 1070 optional
+
+step Ziz Fizziks
+  when onquest 1483
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1442
+  turnin 1483 optional
+
+step In Nightmares
+  when onquest 3370
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1457
+  turnin 3370 optional
+
+step Stepping Stones
+  when onquest 79192
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1442
+  turnin 79192 optional

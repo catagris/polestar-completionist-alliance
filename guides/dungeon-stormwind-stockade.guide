@@ -12,8 +12,8 @@ why Every Alliance quest of Stormwind Stockade: the chains that lead to it, the 
 step Nikova Raskol
   accept 388
 
-step Getting there
-  note The entrance is in Stormwind City: the arrow leads to it.
+step Without a group
+  note No group for this dungeon yet? Open "18 Odd jobs in the Eastern Kingdoms" from the guide menu: the route goes on there, and this guide keeps your place.
 
 step The Unsent Letter
   tip This quest starts from an item: use it to take the quest.
@@ -31,3 +31,8 @@ step Guard Berton
 step Motley Garmason
   zone map 1437
   accept 378
+
+step Enter Stormwind Stockade
+  tip The entrance is in Stormwind City: the arrow leads to it.
+  zone map 1453
+  enter "The Stockade" @50.8,67

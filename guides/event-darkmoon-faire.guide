@@ -1,8 +1,8 @@
 guide completionist-alliance/event-darkmoon-faire
 title Darkmoon Faire
 faction Alliance
-category Miscellaneous
-folder Completionist events and extras
+category Events
+folder Completionist: Darkmoon Faire
 levels 1-60
 zone Stormwind City
 pitch The quests of Darkmoon Faire, as far as the reference data places them.
@@ -170,6 +170,27 @@ step 50 Tickets - Darkmoon Storage Box
   collect 19182 x50 anywhere optional
   turnin 7934 direct optional
 
+step Level 6
+  level 6
+
+step The Darkmoon Faire
+  zone map 1455
+  accept 7905 optional
+
+step The Darkmoon Faire
+  when onquest 7905
+  zone map 1412
+  turnin 7905 optional
+
+step The Darkmoon Faire
+  zone map 1454
+  accept 7926 optional
+
+step The Darkmoon Faire
+  when onquest 7926
+  zone map 1412
+  turnin 7926 optional
+
 step 10 Tickets - Last Month's Mutton
   tip A repeatable quest: hand it in once, with what it asks for.
   zone map 1412
@@ -211,18 +232,6 @@ step More Bat Eyes
   zone map 1412
   collect 11404 x10 anywhere optional
   turnin 7943 direct optional
-
-step Level 6
-  level 6
-
-step The Darkmoon Faire
-  zone map 1455
-  accept 7905 optional
-
-step The Darkmoon Faire
-  when onquest 7905
-  zone map 1412
-  turnin 7905 optional
 
 step Spawn of Jubjub
   tip A repeatable quest: hand it in once, with what it asks for.

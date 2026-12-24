@@ -54,7 +54,7 @@ step Sten Stoutarm
   accept 3114 only Mage,Gnome
   accept 3115 only Warlock,Gnome
   accept 98574 only Priest,Gnome
-  accept 98581 only Shaman,Dwarf
+  accept 98581 only Shaman
 
 step Welcome!
   when onquest 5841
@@ -139,8 +139,8 @@ step Durnan Furcutter
 step Teo Hammerstorm
   only Shaman
   zone map 1426
-  turnin 98581 only Dwarf
-  accept 94373 only Dwarf
+  turnin 98581
+  accept 94373 only Dwarf,Gnome
 
 step Alamar Grimm
   only Warlock
@@ -165,7 +165,7 @@ step Felix's Bucket of Bolts
 step Frostmane Troll Whelp
   only Shaman
   zone map 1426
-  collect 264356 x1 quest 94373.1 only Dwarf
+  collect 264356 x1 quest 94373.1 only Dwarf,Gnome
 
 step Frostmane Novice
   only Warlock
@@ -193,8 +193,8 @@ step Alamar Grimm
 step Teo Hammerstorm
   only Shaman
   zone map 1426
-  turnin 94373 only Dwarf
-  accept 94374
+  turnin 94373 only Dwarf,Gnome
+  accept 94374 only Dwarf,Gnome
 
 step Earth Sapta
   only Shaman
@@ -205,7 +205,7 @@ step Earth Sapta
 step Minor Manifestation of Earth
   only Shaman
   zone map 1426
-  turnin 94374
+  turnin 94374 only Dwarf,Gnome
 
 step Mountaineer Thalos
   zone map 1426
@@ -230,6 +230,8 @@ step Frostmane Hold
   accept 287
 
 step Frostmane Hold
+  tip Frostmane Hold is the troll cave in the hills south-west of Brewnall Village. Kill Headhunters at its mouth, then walk through the cave to its far end: Fully explore Frostmane Hold ticks only in there, not on the hill above it.
+  tip Careful: the Frostmane Hideskinners inside the Hold are level 9-10 and stand in pairs: pull them one at a time back to the mouth.
   when onquest 287
   zone map 1426
   complete 287 @21.1,51.6
@@ -270,34 +272,135 @@ step Father Gavin
 step Fallen Log
   collect 286339 x14 quest 99159.1
 
-step Father Gavin
-  turnin 99159
-  accept 99160
-  accept 99162
-
-step Sunhammer's Rifle
-  collect 286359 x1 quest 99162.2
-
-step Stoneanvil's Rifle
-  collect 286360 x1 quest 99162.1
-
 step Loslor Rudge
   accept 5541
   accept 313
   accept 317
 
-step Coalbeard's Rifle
-  collect 286358 x1 quest 99162.3
+step Maxan Anvol
+  only Priest
+  zone map 1426
+  turnin 5625 only Dwarf,Gnome
 
-step Minor Ice Elemental
-  kill 276003 x10 quest 99160.1
+step The Great Outdoors
+  zone map 1426
+  turnin 96608 only Dwarf,Gnome
 
-step Dire Mottled Boar
-  zone map 1411
-  collect 769 x4 quest 317.1
+step Camping 101: Engineering
+  tip Bronk Guzzlegear takes it once your Engineering skill is 20: gather or craft until then, the guide carries on meanwhile.
+  when skill Engineering 1
+  tip The reference data does not place this quest's objective: follow the quest text.
+  zone map 1426
+  accept 96058 optional only Dwarf,Gnome
+  complete 96058 @46.7,53.9 optional only Dwarf,Gnome
+
+step Camping 101: Engineering
+  when skill Engineering 1
+  zone map 1426
+  turnin 96058 optional only Dwarf,Gnome
+
+step Camping 101: Tailoring
+  tip Uthrar Threx takes it once your Tailoring skill is 20: gather or craft until then, the guide carries on meanwhile.
+  when skill Tailoring 1
+  tip The arrow leads to one of the places where this can be done.
+  zone map 1426
+  accept 96057 optional only Dwarf,Gnome
+
+step Camping 101: Skinning
+  tip Balthus Stoneflayer takes it once your Skinning skill is 20: gather or craft until then, the guide carries on meanwhile.
+  when skill Skinning 1
+  tip The reference data does not place this objective: the arrow leads to where it is usually done.
+  zone map 1426
+  accept 96056 optional only Dwarf,Gnome
+  complete 96056 @41.4,59.2 optional only Dwarf,Gnome
+
+step Camping 101: Herbalism
+  tip Reyna Stonebranch takes it once your Herbalism skill is 20: gather or craft until then, the guide carries on meanwhile.
+  when skill Herbalism 1
+  tip The arrow leads to one of the places where this can be done.
+  zone map 1426
+  accept 96055 optional only Dwarf,Gnome
+
+step Camping 101: Fishing
+  tip Paxton Ganter takes it once your Fishing skill is 20: gather or craft until then, the guide carries on meanwhile.
+  when skill Fishing 1
+  tip The reference data does not place this quest's objective: follow the quest text.
+  zone map 1426
+  accept 96050 optional only Dwarf,Gnome
+  complete 96050 @46.7,53.9 optional only Dwarf,Gnome
+
+step Camping 101: Fishing
+  when skill Fishing 1
+  zone map 1426
+  turnin 96050 optional only Dwarf,Gnome
+
+step Camping 101: First Aid
+  tip Thamner Pol takes it once your First Aid skill is 20: gather or craft until then, the guide carries on meanwhile.
+  when skill "First Aid" 1
+  tip The reference data does not place this quest's objective: follow the quest text.
+  zone map 1426
+  accept 96047 optional only Dwarf,Gnome
+  complete 96047 @46.7,53.9 optional only Dwarf,Gnome
+
+step Camping 101: First Aid
+  when skill "First Aid" 1
+  zone map 1426
+  turnin 96047 optional only Dwarf,Gnome
+
+step Camping 101: Mining
+  tip Yarr Hammerstone takes it once your Mining skill is 20: gather or craft until then, the guide carries on meanwhile.
+  when skill Mining 1
+  tip The reference data does not place this quest's objective: follow the quest text.
+  zone map 1426
+  accept 96046 optional only Dwarf,Gnome
+  complete 96046 @46.7,53.9 optional only Dwarf,Gnome
+
+step Camping 101: Mining
+  when skill Mining 1
+  zone map 1426
+  turnin 96046 optional only Dwarf,Gnome
+
+step Camping 101: Blacksmithing
+  tip Tognus Flintfire takes it once your Blacksmithing skill is 20: gather or craft until then, the guide carries on meanwhile.
+  when skill Blacksmithing 1
+  tip The reference data does not place this quest's objective: follow the quest text.
+  zone map 1426
+  accept 96044 optional only Dwarf,Gnome
+  complete 96044 @46.7,53.9 optional only Dwarf,Gnome
+
+step Camping 101: Blacksmithing
+  when skill Blacksmithing 1
+  zone map 1426
+  turnin 96044 optional only Dwarf,Gnome
+
+step Camping 101: Leatherworking
+  tip Gretta Finespindle takes it once your Leatherworking skill is 20: gather or craft until then, the guide carries on meanwhile.
+  when skill Leatherworking 1
+  tip The arrow leads to one of the places where this can be done.
+  zone map 1426
+  accept 96031 optional only Dwarf,Gnome
+
+step Camping 101: Cooking
+  tip The reference data does not place this objective: the arrow leads to where it is usually done.
+  zone map 1426
+  accept 96629 only Dwarf,Gnome
+  complete 96629 @47.7,52.3 only Dwarf,Gnome
+
+step Camping 101: Cooking
+  turnin 96629 only Dwarf,Gnome
+
+step Ragnar Thunderbrew
+  turnin 384
+  accept 400
+  accept 98321
+
+step Flintfire's Shipment
+  collect 280413 x1 quest 98321.1
+
+step Young Wendigo
+  collect 2671 x8 quest 313.1
 
 step Ammo Crate
-  zone map 1426
   collect 13850 x1 quest 5541.1
 
 step Mountaineer Gretchen
@@ -317,13 +420,14 @@ step Mountaineer Gretchen
 step Young Black Bear
   collect 6952 x2 quest 317.2
 
-step Young Wendigo
-  collect 2671 x8 quest 313.1
+step Dire Mottled Boar
+  zone map 1411
+  collect 769 x4 quest 317.1
 
 step Tognus Flintfire
-  accept 98321
-  accept 400
-  turnin 384
+  zone map 1426
+  turnin 98321
+  accept 412
 
 step Senir Whitebeard
   turnin 98323
@@ -333,120 +437,9 @@ step The Reports
   zone map 1426
   accept 291
 
-step The Great Outdoors
-  zone map 1455
-  turnin 96608 only Dwarf,Gnome
-
-step Camping 101: Engineering
-  when skill Engineering 1
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1426
-  accept 96058 optional only Dwarf,Gnome
-  complete 96058 @46.6,53.9 optional only Dwarf,Gnome
-
-step Camping 101: Engineering
-  when skill Engineering 1
-  zone map 1426
-  turnin 96058 optional only Dwarf,Gnome
-
-step Camping 101: Tailoring
-  when skill Tailoring 1
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1426
-  accept 96057 optional only Dwarf,Gnome
-  complete 96057 @46.6,53.9 optional only Dwarf,Gnome
-
-step Camping 101: Skinning
-  when skill Skinning 1
-  tip The reference data does not place this objective: the arrow leads to where it is usually done.
-  zone map 1426
-  accept 96056 optional only Dwarf,Gnome
-  complete 96056 @41.4,59.2 optional only Dwarf,Gnome
-
-step Camping 101: Herbalism
-  when skill Herbalism 1
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1426
-  accept 96055 optional only Dwarf,Gnome
-  complete 96055 @46.6,53.9 optional only Dwarf,Gnome
-
-step Camping 101: Fishing
-  when skill Fishing 1
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1426
-  accept 96050 optional only Dwarf,Gnome
-  complete 96050 @46.6,53.9 optional only Dwarf,Gnome
-
-step Camping 101: Fishing
-  when skill Fishing 1
-  zone map 1426
-  turnin 96050 optional only Dwarf,Gnome
-
-step Camping 101: First Aid
-  when skill "First Aid" 1
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1426
-  accept 96047 optional only Dwarf,Gnome
-  complete 96047 @46.6,53.9 optional only Dwarf,Gnome
-
-step Camping 101: First Aid
-  when skill "First Aid" 1
-  zone map 1426
-  turnin 96047 optional only Dwarf,Gnome
-
-step Camping 101: Mining
-  when skill Mining 1
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1426
-  accept 96046 optional only Dwarf,Gnome
-  complete 96046 @46.6,53.9 optional only Dwarf,Gnome
-
-step Camping 101: Mining
-  when skill Mining 1
-  zone map 1426
-  turnin 96046 optional only Dwarf,Gnome
-
-step Camping 101: Blacksmithing
-  when skill Blacksmithing 1
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1426
-  accept 96044 optional only Dwarf,Gnome
-  complete 96044 @46.6,53.9 optional only Dwarf,Gnome
-
-step Camping 101: Blacksmithing
-  when skill Blacksmithing 1
-  zone map 1426
-  turnin 96044 optional only Dwarf,Gnome
-
-step Camping 101: Leatherworking
-  when skill Leatherworking 1
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1426
-  accept 96031 optional only Dwarf,Gnome
-  complete 96031 @46.6,53.9 optional only Dwarf,Gnome
-
-step Camping 101: Cooking
-  tip The reference data does not place this objective: the arrow leads to where it is usually done.
-  zone map 1426
-  accept 96629 only Dwarf,Gnome
-  complete 96629 @47.7,52.3 only Dwarf,Gnome
-
-step Camping 101: Cooking
-  turnin 96629 only Dwarf,Gnome
-
-step Maxan Anvol
-  only Priest
-  zone map 1426
-  turnin 5625 only Dwarf,Gnome
-
-step Razzle Sprysprocket
-  zone map 1426
-  accept 412
-
-step Flintfire's Shipment
-  collect 280413 x1 quest 98321.1
-
 step Leper Gnome
+  tip Careful: the Leper Gnomes (8-10) walk the road in twos and threes, and many players died here: pull them one at a time.
+  zone map 1455
   collect 3083 x8 quest 412.1
   collect 3084 x8 quest 412.2
 
@@ -474,11 +467,12 @@ step Frosthowl
   collect 280426 x1 quest 98326.1
 
 step Shimmerweed Basket
+  tip The Shimmerweed grows in baskets up on Shimmer Ridge, the snowy slope north of the road between Kharanos and Brewnall: climb from the road west of Kharanos. The Frostmane Seers camped on the ridge drop it too.
   collect 2676 x6 quest 315.1
 
 step Razzle Sprysprocket
+  tip Back east through Kharanos: Senir by Eric's campfire takes the Frostmane Hold report, and Razzle Sprysprocket the cogs and gears. The Shaman quest here waits for level 10: a Shaman still short of it finishes on the Ice Claw Bears (7-8), Snow Leopards and Large Crag Boars in the fields just south of Kharanos.
   turnin 412
-  turnin 98321
 
 step Unguarded Thunder Ale Barrel
   turnin 310
@@ -489,6 +483,23 @@ step Pilot Stonegear
   turnin 317
   accept 318
   turnin 400
+
+step Father Gavin
+  turnin 99159
+  accept 99160
+  accept 99162
+
+step Sunhammer's Rifle
+  collect 286359 x1 quest 99162.2
+
+step Stoneanvil's Rifle
+  collect 286360 x1 quest 99162.1
+
+step Coalbeard's Rifle
+  collect 286358 x1 quest 99162.3
+
+step Minor Ice Elemental
+  kill 276003 x10 quest 99160.1
 
 step Father Gavin
   turnin 99160
@@ -508,6 +519,7 @@ step Elder Snow Leopard
   collect 267414 x6 quest 95212.1
 
 step Vagash
+  tip These are elite mobs: grouping up is encouraged, look for people to do it with. Vagash is a level 12 elite: take him on with a group. Alone, skip it: the Loch Modan quests ahead make up the experience.
   when group 314
   tip Protecting the Herd is group work: elites. Grouping up is advised.
   zone map 1426
@@ -551,17 +563,7 @@ step Rudra Amberstill
 step Beldin Steelgrill
   accept 96408
 
-step Your Reward has Arrived!
-  zone map 1455
-  accept 60860 optional
-
-step Your Reward has Arrived!
-  when onquest 60860
-  zone map 1455
-  turnin 60860 optional
-
 step Earthseer Farsen
-  zone map 1426
   turnin 96408
 
 step Stolen Blasting Powder
@@ -674,14 +676,12 @@ step Mountaineer Barleybrew
 step Mountaineer Kadrell
   turnin 414
 
-step The Reports
-  when onquest 291
+step Camping 101: Tailoring
+  tip Uthrar Threx takes it once your Tailoring skill is 20: gather or craft until then, the guide carries on meanwhile.
+  when skill Tailoring 1
+  tip The arrow leads to one of the places where this can be done.
   zone map 1455
-  turnin 291
-
-step Ironforge
-  zone map 1455
-  getfp "Ironforge"
+  complete 96057 @43.8,27.9 optional only Dwarf,Gnome
 
 step Camping 101: Tailoring
   when skill Tailoring 1
@@ -694,17 +694,39 @@ step Camping 101: Skinning
   turnin 96056 optional only Dwarf,Gnome
 
 step Camping 101: Herbalism
+  tip Reyna Stonebranch takes it once your Herbalism skill is 20: gather or craft until then, the guide carries on meanwhile.
+  when skill Herbalism 1
+  tip The arrow leads to one of the places where this can be done.
+  zone map 1455
+  complete 96055 @55.9,59.1 optional only Dwarf,Gnome
+
+step Camping 101: Herbalism
   when skill Herbalism 1
   zone map 1455
   turnin 96055 optional only Dwarf,Gnome
+
+step Camping 101: Leatherworking
+  tip Gretta Finespindle takes it once your Leatherworking skill is 20: gather or craft until then, the guide carries on meanwhile.
+  when skill Leatherworking 1
+  tip The arrow leads to one of the places where this can be done.
+  zone map 1455
+  complete 96031 @38.8,32.9 optional only Dwarf,Gnome
 
 step Camping 101: Leatherworking
   when skill Leatherworking 1
   zone map 1455
   turnin 96031 optional only Dwarf,Gnome
 
-step Misplaced Packages
+step The Reports
+  when onquest 291
   zone map 1455
+  turnin 291
+
+step Ironforge
+  zone map 1455
+  getfp "Ironforge"
+
+step Misplaced Packages
   accept 97263
 
 step Deeprun Rat Roundup
@@ -714,6 +736,7 @@ step Deeprun Rat Roundup
 step Deeprun Rat Roundup
   when onquest 6661
   zone map 1455
+  use 17117 quest 6661.1 @78.0,51.4 map 1455
   complete 6661 @78.0,51.4
 
 step Deeprun Rat Roundup

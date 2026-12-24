@@ -5,8 +5,7 @@ category Dungeons
 folder Completionist dungeons and raids
 levels 15-22
 zone Westfall
-next completionist-alliance/dungeon-shadowfang-keep
-next completionist-alliance/16-ashenvale
+next completionist-alliance/16-duskwood
 pitch Deadmines, in Westfall.
 why Every Alliance quest of Deadmines: the chains that lead to it, the pick-ups before the run and the hand-ins after it.
 
@@ -28,60 +27,49 @@ step The Test of Righteousness
   zone map 1426
   accept 1654 optional
 
-step The Test of Righteousness
-  only Paladin,Human,Dwarf
-  when onquest 1654
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1455
-  complete 1654 @52.5,36.9 optional
-
-step The Test of Righteousness
-  only Paladin,Human,Dwarf
-  when onquest 1654
-  zone map 1426
-  turnin 1654 optional
-
-step The Test of Righteousness
-  only Paladin,Human,Dwarf
-  when turnedin 1654
-  zone map 1426
-  accept 1806 optional
-
-step The Test of Righteousness
-  only Paladin,Human,Dwarf
-  when onquest 1806
-  zone map 1426
-  turnin 1806 optional
-
-step Getting there
+step Without a group
   zone map 1436
-  note The entrance is in Westfall: the arrow leads to it.
+  note No group for this dungeon yet? Open "16 Duskwood" from the guide menu: the route goes on there, and this guide keeps your place.
 
 step Alba Fairmoon
   accept 92753
 
 step Gryan Stoutmantle
+  when turnedin 155
   accept 166
 
 step Scout Riell
+  when turnedin 155
   accept 214
+
+step Enter Deadmines
+  tip The entrance is in Westfall: the arrow leads to it.
+  enter "The Deadmines" @41.9,72.8
 
 step Inside Deadmines
   collect 2874 @41.9,72.8
-  complete 214 @41.9,72.8
   complete 168 @41.9,72.8
   complete 92753 @41.9,72.8
   complete 167 @41.9,72.8
   complete 2040 @41.9,72.8
+
+step Inside Deadmines
+  when turnedin 155
   complete 166 @41.9,72.8
+
+step Inside Deadmines
+  when turnedin 155
+  complete 214 @41.9,72.8
 
 step Alba Fairmoon
   turnin 92753
 
 step Gryan Stoutmantle
+  when turnedin 155
   turnin 166
 
 step Scout Riell
+  when turnedin 155
   turnin 214
 
 step Destruction in Deadmines
@@ -89,14 +77,13 @@ step Destruction in Deadmines
 
 step Destruction in Deadmines
   when onquest 92819
+  tip The arrow leads to one of the places where this can be done.
   zone map 1436
   complete 92819 @38.7,83.6
 
 step Inside Deadmines
   zone map 1436
   accept 373 item 2874
-
-# Written in: quests the drafter could not route. Each is taken once what it follows is handed in.
 
 step Destruction in Deadmines
   when onquest 92819
@@ -118,6 +105,13 @@ step Bailor's Ore Shipment
   zone map 1432
   collect 6992 x1 anywhere optional
   turnin 1655 direct optional
+
+step The Test of Righteousness
+  only Paladin,Human,Dwarf
+  when onquest 1654
+  tip The arrow leads to one of the places where what this quest asks for is found.
+  zone map 1432
+  complete 1654 @36.0,44.9 optional
 
 # Loose ends: quests taken in an earlier guide and handed in in this one, once more, for whoever skipped the step.
 

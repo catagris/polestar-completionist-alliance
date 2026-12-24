@@ -5,36 +5,95 @@ levels 55-60
 category Leveling
 folder Completionist 51-60
 zone Silithus
-next completionist-alliance/56-dun-morogh-and-ironforge-4
+next completionist-alliance/56-moonglade
 pitch On along the line: Silithus, quests of level 55 to 60.
 # Generated from the reference data: change the planner, not this file.
 # Routed 20 quests; estimated level at the end 56.2 (heuristic XP, class quests not counted).
 
-step High Sorcerer Andromath
-  when complete 92489
-  zone map 1453
-  turnin 92489
+step Laris Geardawdle
+  when onquest 4513
+  zone map 1455
+  turnin 4513
 
-step Shylamiir
-  when complete 92456
-  zone map 1453
-  turnin 92456
+step Curator Thorius
+  when complete 95924
+  zone map 1455
+  turnin 95924
+  turnin 95925
 
 step Cenarion Emissary Jademoon
   zone map 1455
   accept 8275
+
+step An Earnest Proposition
+  only Priest
+  tip For Scholomance: taken here because the route passes its giver. Leave it if you will not run the dungeon.
+  zone map 1455
+  accept 84151 optional
+
+step An Earnest Proposition
+  only Paladin
+  tip For Scholomance: taken here because the route passes its giver. Leave it if you will not run the dungeon.
+  zone map 1455
+  accept 84150 optional
+
+step An Earnest Proposition
+  only Mage
+  tip For Scholomance: taken here because the route passes its giver. Leave it if you will not run the dungeon.
+  zone map 1455
+  accept 84149 optional
+
+step An Earnest Proposition
+  only Hunter
+  tip For Scholomance: taken here because the route passes its giver. Leave it if you will not run the dungeon.
+  zone map 1455
+  accept 84148 optional
+
+step An Earnest Proposition
+  only Shaman
+  tip For Scholomance: taken here because the route passes its giver. Leave it if you will not run the dungeon.
+  zone map 1455
+  accept 97447 optional
+
+step An Earnest Proposition
+  only Druid
+  tip For Scholomance: taken here because the route passes its giver. Leave it if you will not run the dungeon.
+  zone map 1455
+  accept 84147 optional
+
+step An Earnest Proposition
+  only Warrior
+  tip For Scholomance: taken here because the route passes its giver. Leave it if you will not run the dungeon.
+  zone map 1455
+  accept 84154 optional
+
+step Shaw Needs To Know
+  when onquest 95264
+  zone map 1453
+  turnin 95264
+
+step State Secrets
+  when available 96377
+  tip One of several exclusive quests; the route takes State Secrets (96379). This one shows for a character the game offers it to instead.
+  zone map 1453
+  accept 96377 optional
+
+step State Secrets
+  when onquest 96377
+  tip The reference data does not place this quest's objective: follow the quest text.
+  zone map 1453
+  complete 96377 @78.3,71.1 optional
+
+step State Secrets
+  when onquest 96377
+  zone map 1453
+  turnin 96377 optional
 
 step Geologist Larksbane
   zone map 1451
   sethome "Cenarion Hold"
   getfp "Cenarion Hold"
   accept 8284
-
-step Craftsman's Writ: Truesilver Transformer
-  tip A repeatable quest: hand it in once, with what it asks for.
-  collect 264140 x1 anywhere optional
-  collect 18631 x1 anywhere optional
-  turnin 94340 direct optional
 
 step Allegiance to Cenarion Circle
   tip A repeatable quest: hand it in once, with what it asks for.
@@ -155,9 +214,9 @@ step Lords of the Council
 
 step Lords of the Council
   when onquest 8341
-  tip The reference data does not place this quest's objective: follow the quest text.
+  tip The arrow leads to one of the places where this can be done.
   zone map 1451
-  complete 8341 @52.0,38.2 optional
+  complete 8341 @17.2,84.8 optional
 
 step Lords of the Council
   when onquest 8341
@@ -233,9 +292,9 @@ step Twilight Battle Orders
 
 step Scepter of the Council
   when onquest 8352
-  tip The reference data does not place this quest's objective: follow the quest text.
+  tip The arrow leads to one of the places where what this quest asks for is found.
   zone map 1451
-  complete 8352 @48.6,37.8 optional
+  complete 8352 @18.6,83.5 optional
 
 step Scepter of the Council
   when onquest 8352
@@ -243,10 +302,10 @@ step Scepter of the Council
   turnin 8352 optional
 
 step Dearest Natalia
-  tip The reference data does not place this objective: the arrow leads to where it is usually done.
+  tip The arrow leads to one of the places where this can be done.
   zone map 1451
   accept 8304
-  complete 8304 @40.8,88.8
+  complete 8304 @40.8,88.9
 
 step Desert Recipe
   when skill Cooking 1
@@ -292,9 +351,9 @@ step Twilight Ring of Lordship
 
 step Dukes of the Council
   when onquest 8332
-  tip The reference data does not place this quest's objective: follow the quest text.
+  tip The arrow leads to one of the places where this can be done.
   zone map 1451
-  complete 8332 @52.0,38.2 optional
+  complete 8332 @38.3,46.5 optional
 
 step Dukes of the Council
   when onquest 8332
@@ -326,9 +385,9 @@ step Dearest Natalia
   turnin 8304
 
 step Into The Maw of Madness
-  tip The reference data does not place this quest's objective: follow the quest text.
+  tip The reference data does not place this objective: the arrow leads to one of the places where what it asks for is found.
   accept 8306
-  complete 8306 @49.2,34.2
+  complete 8306 @53.4,93.8
 
 step Wanted Poster: Deathclasp
   when group 8283
@@ -336,6 +395,7 @@ step Wanted Poster: Deathclasp
   accept 8283
 
 step Beetix Ficklespragg
+  tip Ride out of the crater's north-western pass into Silithus and on to Cenarion Hold. Beetix Ficklespragg stands upstairs in his building: go up inside, the arrow cannot tell the floors apart.
   zone map 1444
   accept 8277
 
@@ -368,9 +428,9 @@ step Bor Wildmane
 
 step Signet of the Dukes
   when onquest 8348
-  tip The reference data does not place this quest's objective: follow the quest text.
+  tip The arrow leads to one of the places where what this quest asks for is found.
   zone map 1451
-  complete 8348 @48.6,37.8 optional
+  complete 8348 @17.2,84.8 optional
 
 step Signet of the Dukes
   when onquest 8348
@@ -378,6 +438,7 @@ step Signet of the Dukes
   turnin 8348 optional
 
 step Twilight Prophet
+  tip Careful: take the texts from the Twilight Avengers and Geolords; leave the Twilight Flamereavers (60) and stay out of the hive's mouth, where the Hive'Ashi elites (59-60) wait.
   zone map 1451
   collect 20404 x10 quest 8318.1
 
@@ -445,13 +506,8 @@ step Hermit Ortell
   turnin 8285
   accept 8279
 
-step Craftsman's Writ: Shadoweave Mask
-  tip A repeatable quest: hand it in once, with what it asks for.
-  collect 264158 x1 anywhere optional
-  collect 10025 x1 anywhere optional
-  turnin 94358 direct optional
-
 step Twilight Keeper Havunth
+  tip Careful: the Twilight Keepers are level 60, a level or two over you: clear the cultists around each one first and fight the keeper at full health.
   zone map 1451
   collect 20396 x1 quest 8279.3
 
@@ -478,6 +534,7 @@ step Into The Maw of Madness
   turnin 8306
 
 step Beetix Ficklespragg
+  tip Follow the road south-west out of the pass to Cenarion Hold. Beetix Ficklespragg stands upstairs in his building: go up inside, the arrow cannot tell the floors apart.
   turnin 8277
   accept 8278
 
@@ -496,10 +553,13 @@ step Rock Stalker
   collect 20377 x3 quest 8278.3
 
 step Beetix Ficklespragg
+  tip Noggle Ficklespragg stands upstairs in his building: go up inside, the arrow cannot tell the floors apart.
+  tip Beetix Ficklespragg stands upstairs in his building: go up inside, the arrow cannot tell the floors apart.
   turnin 8278
   accept 8282
 
 step Noggle's Satchel
+  tip Ride south-west to the dwarves' camp near the southern mountains and question Frankal Stonebridge and Rutgar Glyphshaper. Noggle's satchel lies in the sand south-east of the camp, where Deathclasp, an elite scorpid, patrols: grab it while he is away.
   collect 20379 x1 quest 8282.1
 
 step Noggle Ficklespragg
@@ -512,12 +572,6 @@ step Windcaller Proudhorn
 step Dredge Striker
   zone map 1449
   kill 11740 x15 quest 8280.1
-
-step Craftsman's Writ: Limited Invulnerability Potion
-  tip A repeatable quest: hand it in once, with what it asks for.
-  collect 264122 x1 anywhere optional
-  collect 3387 x1 anywhere optional
-  turnin 94322 direct optional
 
 step Windcaller Proudhorn
   zone map 1451
@@ -582,6 +636,8 @@ step The Ironforge Brigade Needs Explosives!
   collect 15992 x10 anywhere optional
   turnin 8778 direct optional
 
+# Written in: quests the drafter could not route and the route does not pass. Each is taken once what it follows is handed in.
+
 step Arms for the Field
   tip A repeatable quest: hand it in once, with what it asks for.
   collect 3853 x2 anywhere optional
@@ -644,7 +700,7 @@ step Aurel Goldleaf
 
 step Deathclasp
   when group 8283
-  tip Wanted - Deathclasp, Terror of the Sands is group work: elites. Grouping up is advised.
+  tip WANTED: Deathclasp, Terror of the Sands is group work: elites. Grouping up is advised.
   zone map 1451
   collect 20385 x1 quest 8283.1
 
@@ -675,16 +731,38 @@ step Kitchen Assistance
   zone map 1451
   turnin 8317 optional
 
+step Your Fortune Awaits You...
+  tip A repeatable quest: hand it in once, with what it asks for.
+  zone map 1413
+  turnin 7944 direct @46.6,35.7 map 1413 optional
+
+step Your Fortune Awaits You...
+  tip A repeatable quest: hand it in once, with what it asks for.
+  zone map 1412
+  turnin 7945 direct optional
+
 # Loose ends: quests taken in an earlier guide and handed in in this one, once more, for whoever skipped the step.
 
-step A Green Sample
-  when onquest 92456
+step A Little Slime Goes a Long Way
+  when onquest 4513
   tip Still in your log from an earlier guide: hand it in now.
-  zone map 1453
-  turnin 92456 optional
+  zone map 1455
+  turnin 4513 optional
 
-step Power Overwhelming
-  when onquest 92489
+step Shaw Needs To Know
+  when onquest 95264
   tip Still in your log from an earlier guide: hand it in now.
   zone map 1453
-  turnin 92489 optional
+  turnin 95264 optional
+
+step Panic at the Digsite
+  when onquest 95924
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1455
+  turnin 95924 optional
+
+step Mapping the Way Forward
+  when onquest 95925
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1455
+  turnin 95925 optional

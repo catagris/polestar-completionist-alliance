@@ -28,12 +28,12 @@ step Dark Iron Legacy
 
 step Dark Iron Legacy
   when onquest 3802
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1428
-  complete 3802 @29.0,28.9
+  tip The reference data does not place this objective: it is inside Blackrock Depths, and the arrow leads to the entrance.
+  zone map 1427
+  complete 3802 @26.8,72.6
 
 step Dark Iron Legacy
   when onquest 3802
   tip The hand-in is inside the instance: the arrow leads to its entrance.
   zone map 1427
-  turnin 3802 @34.8,85.3
+  turnin 3802 @26.8,72.6

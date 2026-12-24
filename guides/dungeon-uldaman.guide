@@ -16,9 +16,9 @@ step Krom Stoutarm
 step Prospector Stormpike
   accept 2398
 
-step Getting there
+step Without a group
   zone map 1418
-  note The entrance is in Badlands: the arrow leads to it.
+  note No group for this dungeon yet? Open "41 Tanaris" from the guide menu: the route goes on there, and this guide keeps your place.
 
 step Prospector Ryedol
   accept 721
@@ -27,6 +27,7 @@ step Rigglefuzz
   accept 2418
 
 step Theldurin the Lost
+  tip Theldurin sits by the ruined camp south of the trogg camp. His tablet lies just inside Uldaman's cave mouth, beside level 38 elites: a quest for a group.
   accept 709
 
 step Prospector Ironband
@@ -37,8 +38,13 @@ step Pozzik
   zone map 1441
   accept 1192
 
-step Inside Uldaman
+step Enter Uldaman
+  tip The entrance is in Badlands: the arrow leads to it.
   zone map 1418
+  enter "Uldaman" @67.8,44.4
+
+step Inside Uldaman
+  tip Head north to Uldaman's entrance, in the north of the Badlands: the chest lies just inside the cave mouth. Magregan Deepshadow and the Obsidian Golems (38) stand beside it and Shadowforge Diggers (35-36) work the tunnel, all elite: keep your group together.
   collect 7666
   complete 2418 @67.8,44.4
   complete 704 @67.8,44.4
@@ -117,9 +123,9 @@ step Badlands Reagent Run II
 
 step Badlands Reagent Run II
   when onquest 2501
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1432
-  complete 2501 @37.1,49.4 optional
+  tip The arrow leads to one of the places where what this quest asks for is found.
+  zone map 1418
+  complete 2501 @80.3,50.0 optional
 
 step Badlands Reagent Run II
   when onquest 2501
@@ -145,9 +151,9 @@ step Power in Uldaman
 step Power in Uldaman
   only Mage
   when onquest 1956
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1445
-  complete 1956 @46.1,57.1 optional
+  tip The reference data does not place this objective: it is inside Uldaman, and the arrow leads to the entrance.
+  zone map 1418
+  complete 1956 @67.8,44.4 optional
 
 step Power in Uldaman
   only Mage
@@ -157,25 +163,7 @@ step Power in Uldaman
 
 # Loose ends: quests taken in an earlier guide and handed in in this one, once more, for whoever skipped the step.
 
-step Agmond's Fate
-  when onquest 704
-  tip Still in your log from an earlier guide: hand it in now.
-  zone map 1432
-  turnin 704 optional
-
-step Solution to Doom
-  when onquest 709
-  tip Still in your log from an earlier guide: hand it in now.
-  zone map 1418
-  turnin 709 optional
-
 step The Lost Dwarves
   when onquest 2398
   tip Still in your log from an earlier guide: hand it in now.
   turnin 2398 @67.8,44.4 optional
-
-step Power Stones
-  when onquest 2418
-  tip Still in your log from an earlier guide: hand it in now.
-  zone map 1418
-  turnin 2418 optional

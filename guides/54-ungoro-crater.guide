@@ -1,0 +1,299 @@
+guide completionist-alliance/54-ungoro-crater
+title 54 Un'Goro Crater
+faction Alliance
+levels 50-55
+category Leveling
+folder Completionist 51-60
+zone Un'Goro Crater
+next completionist-alliance/dungeon-alcaz-prison
+pitch On along the line: Un'Goro Crater, quests of level 50 to 55.
+# Generated from the reference data: change the planner, not this file.
+# Routed 23 quests; estimated level at the end 51.3 (heuristic XP, class quests not counted).
+# Skipped: 1 prerequisite N not in this route.
+
+step Royal Factor Bathrilor
+  when onquest 5022
+  zone map 1453
+  turnin 5022
+  accept 5048
+  turnin 5048
+
+step Mathrengyl Bearwalker
+  when onquest 4986
+  zone map 1457
+  turnin 4986
+
+step Laris Geardawdle
+  zone map 1455
+  accept 4513
+
+step Mapping the Way Forward
+  tip For The Shaper's Terrace: taken here because the route passes its giver. Leave it if you will not run the dungeon.
+  accept 95925 optional
+
+step Panic at the Digsite
+  tip For The Shaper's Terrace: taken here because the route passes its giver. Leave it if you will not run the dungeon.
+  accept 95924 optional
+
+step Royal Factor Bathrilor
+  zone map 1453
+  accept 5050
+
+step Janice Felstone
+  when onquest 5050
+  zone map 1422
+  turnin 5050
+
+step Two Halves Become One
+  tip The reference data does not place this objective: the arrow leads to where it is usually done.
+  zone map 1422
+  accept 5051
+  complete 5051 @37.8,57.6
+
+step Two Halves Become One
+  when onquest 5051
+  zone map 1422
+  turnin 5051
+
+step Williden Marshal
+  zone map 1449
+  getfp "Marshal's Refuge"
+  accept 3881
+  accept 3883
+  accept 3882
+  accept 4501
+  accept 4492
+
+step Dadanga is Hungry!
+  tip A repeatable quest: hand it in once, with what it asks for.
+  collect 11315 x15 anywhere optional
+  turnin 5150 direct optional
+
+step Pterrordax
+  kill 9166 x10 quest 4501.1
+
+step Crate of Foodstuffs
+  collect 11113 x1 quest 3881.1
+
+step Gorishi Hive Hatchery
+  collect 11131 x1 quest 3883.1
+
+step Dinosaur Bone
+  tip West across the south of the crater: Dinosaur Bones lie on the ground in the south-west, among the stegodons: those are elite, pick the bones up around them and take the rest from the Diemetradons. The expedition's Research Equipment lies in the south-west jungle.
+  collect 11114 x8 quest 3882.1
+
+step Research Equipment
+  collect 11112 x1 quest 3881.2
+
+step Frenzied Pterrordax
+  zone map 1451
+  kill 9167 x15 quest 4501.2
+
+step Ringo
+  turnin 4492
+  accept 4491
+
+step Karna Remtravel
+  accept 4243
+  accept 4503
+
+step Muigin
+  accept 4141
+  turnin 4501
+
+step Spraggle Frock
+  turnin 4491
+  turnin 3882
+  turnin 3883
+  turnin 3881
+
+step Bloodpetal Lasher
+  collect 11316 x15 quest 4141.1
+
+step Fledgling Pterrordax
+  tip Shizzle's scales: the Fledgling Pterrordax (48-50) glide over the north-east of the jungle and the Young Diemetradons (49-50) graze beside them. There are only ten of those: the Diemetradons (51) on the jungle's western edge, a short way west of the Threshers, drop the scales too. They are a level over you: take them one at a time.
+  zone map 1446
+  collect 11831 x8 quest 4503.2
+
+step Young Diemetradon
+  zone map 1449
+  collect 11830 x8 quest 4503.1
+
+step A-Me 01
+  turnin 4243
+  accept 4244
+
+step Clunk
+  zone map 1427
+  collect 10561 x1 quest 4244.1
+
+step Level 55
+  zone map 1449
+  level 55
+
+step Hol'anyee Marshal
+  accept 92020
+
+step Krakle
+  accept 974
+
+step Fire Plume Ridge Hot Spot
+  use 12472 quest 974.1 @49.7,45.6 map 1449
+  interact 148503 quest 974.1
+
+step Primal Ooze
+  collect 11954 x10 quest 4513.1
+
+step Krakle
+  turnin 974
+  accept 980
+
+step Shizzle
+  turnin 4503
+  turnin 4141
+  accept 4142
+
+step J.D. Collie
+  accept 4284
+
+step Red Power Crystal, Yellow Power Crystal, Green Power Crystal and Blue Power Crystal
+  zone map 1446
+  collect 11186 x7 quest 4284.1
+  collect 11188 x7 quest 4284.2
+  collect 11185 x7 quest 4284.3
+  collect 11184 x7 quest 4284.4
+
+step A Wrecked Raft
+  zone map 1449
+  accept 3844
+  turnin 3844
+
+step Microcrystal Contamination
+  tip Any ravasaur may drop a Crystal Infused Scale: right-click it, Torwa takes it.
+  tip Crystal Infused Scale drops from Ravasaur, Ravasaur Runner, Ravasaur Hunter: it starts this quest. The data gives it a low drop rate: take it if it comes, and move on if it does not.
+  collect 280459 x1 optional
+  accept 87494 item 280459 optional
+  complete 87494 @27.5,42.7
+
+step Microcrystal Contamination
+  when onquest 87494
+  zone map 1446
+  turnin 87494
+
+step It's a Secret to Everybody
+  tip The reference data does not place this quest's objective: follow the quest text.
+  zone map 1449
+  accept 3845
+  use 11107 quest 3845.1 @63.1,69.1
+  complete 3845 @63.1,69.1
+
+step It's a Secret to Everybody
+  turnin 3845
+
+step Linken
+  accept 3908
+
+step A-Me 01
+  turnin 4244
+  accept 4245
+
+step Karna Remtravel
+  turnin 4245
+
+step J.D. Collie
+  turnin 4284
+  accept 4285
+  accept 4287
+  accept 4288
+
+step Northern Crystal Pylon
+  tip The pylon stands on the slope east of the refuge. Pterrordax circle the slopes around it: they count for Spraggle.
+  interact 164955 quest 4285.1
+
+step Eastern Crystal Pylon
+  interact 164957 quest 4287.1
+
+step Western Crystal Pylon
+  interact 164956 quest 4288.1
+
+step J.D. Collie
+  turnin 4285
+  turnin 4287
+  turnin 4288
+  accept 4321
+  turnin 4321
+
+step Williden's Journal
+  tip A Mangled Journal drops from Ravasaur Runner, Ravasaur, Thunderstomp Stegodon: it starts this quest. The data gives it a low drop rate: take it if it comes, and move on if it does not.
+  collect 11116 x1 optional
+  accept 3884 item 11116 optional
+
+step Crystal Restore
+  tip A repeatable quest: hand it in once, with what it asks for.
+  collect 11188 x10 anywhere optional
+  collect 11185 x10 anywhere optional
+  turnin 4381 direct optional
+
+step Crystal Charge
+  tip A repeatable quest: hand it in once, with what it asks for.
+  collect 11186 x10 anywhere optional
+  collect 11188 x10 anywhere optional
+  turnin 4385 direct optional
+
+step Crystal Force
+  tip A repeatable quest: hand it in once, with what it asks for.
+  collect 11185 x10 anywhere optional
+  collect 11184 x10 anywhere optional
+  turnin 4382 direct optional
+
+step Crystal Spire
+  tip A repeatable quest: hand it in once, with what it asks for.
+  collect 11184 x10 anywhere optional
+  collect 11188 x10 anywhere optional
+  turnin 4386 direct optional
+
+step Crystal Ward
+  tip A repeatable quest: hand it in once, with what it asks for.
+  collect 11186 x10 anywhere optional
+  collect 11185 x10 anywhere optional
+  turnin 4383 direct optional
+
+step Crystal Yield
+  tip A repeatable quest: hand it in once, with what it asks for.
+  collect 11186 x10 anywhere optional
+  collect 11184 x10 anywhere optional
+  turnin 4384 direct optional
+
+step Still Believing
+  when turnedin 8323
+  tip A repeatable quest: hand it in once, with what it asks for.
+  zone map 1449
+  collect 20404 x10 anywhere optional
+  turnin 8324 direct optional
+
+step Williden's Journal
+  when onquest 3884
+  zone map 1449
+  turnin 3884
+
+step Gregan Brewspewer
+  zone map 1444
+  turnin 4142
+
+step Tiala Whitemane
+  zone map 2482
+  turnin 92020
+
+# Loose ends: quests taken in an earlier guide and handed in in this one, once more, for whoever skipped the step.
+
+step Glyphed Oaken Branch
+  when onquest 4986
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1457
+  turnin 4986 optional
+
+step Better Late Than Never
+  when onquest 5022
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1453
+  turnin 5022 optional

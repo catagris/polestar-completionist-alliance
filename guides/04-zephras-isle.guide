@@ -11,7 +11,7 @@ next completionist-alliance/03-teldrassil-and-darnassus when !turnedin 941
 next completionist-alliance/05-teldrassil-and-darnassus-2
 pitch Where Skyborne start. The other starting zones follow, then the route goes on by level.
 # Generated from the reference data: change the planner, not this file.
-# Routed 76 quests; estimated level at the end 17.1 (heuristic XP, class quests not counted).
+# Routed 76 quests; estimated level at the end 17.4 (heuristic XP, class quests not counted).
 # Skipped: 1 exclusive with N.
 
 step Shen'dar Village
@@ -22,12 +22,10 @@ step Ailee Farheart
   accept 92460
   turnin 92460
   accept 92461
+  accept 92462
 
 step Juvenile Vuldren
   kill 250873 x8 quest 92461.1
-
-step Elatrell Featherlight
-  accept 92462
 
 step Pesky Cirrusfly
   kill 251169 x8 quest 92462.1
@@ -39,18 +37,6 @@ step Elatrell Featherlight
 step Cirrusfly Queen
   kill 251404 x1 quest 92463.1
 
-step Yala Windwatcher
-  accept 92465
-
-step Al'Aketh Convert
-  kill 251160 x7 quest 92465.1
-
-step Roiling Winds
-  kill 251143 x6 quest 92465.2
-
-step Yala Windwatcher
-  turnin 92465
-
 step Elatrell Featherlight
   turnin 92463
   turnin 92461
@@ -61,23 +47,39 @@ step Elatrell Featherlight
   accept 92485 only Druid
   accept 92532 only Warrior
 
-step Myriaal Mistwake
+step Xyton Silverwind
+  only Druid
+  zone map 2665
+  turnin 92485
+
+step Dorii Brightwhisper
+  only Mage
+  zone map 2665
+  turnin 92481
+
+step Yala Windwatcher
   zone map 2521
+  accept 92465
+
+step Al'Aketh Convert and Roiling Winds
+  kill 251160 x7 quest 92465.1
+  kill 251143 x6 quest 92465.2
+
+step Yala Windwatcher
+  turnin 92465
+
+step Myriaal Mistwake
   accept 92474 only Skyborne
 
 step Rorian the Dayseeker
   complete 92474 @43.7,24.1 map 2521 only Skyborne
   turnin 92474 only Skyborne
 
-step Xyton Silverwind
-  only Druid
-  zone map 2521
-  turnin 92485
+step Yala Windwatcher
+  accept 92469
 
-step Dorii Brightwhisper
-  only Mage
-  zone map 2521
-  turnin 92481
+step Rorian the Dayseeker
+  turnin 92469
 
 step Tai'ree Farsight
   only Hunter
@@ -98,12 +100,8 @@ step Akeri Duskblade
   zone map 2521
   turnin 92483
 
-step Yala Windwatcher
+step Falorne Fallwind
   zone map 2521
-  accept 92469
-
-step Rorian the Dayseeker
-  turnin 92469
   accept 92597 only Skyborne
 
 step Ley Line
@@ -115,11 +113,9 @@ step Raw Windstone
 step Hanaa Nightwind
   accept 92544
 
-step Al'Aketh Brute and Al'Aketh Neophyte
+step Al'Aketh Brute, Al'Aketh Neophyte and Malduko Cloudcrush
   kill 251145 x6 quest 92544.1
   kill 251448 x4 quest 92544.2
-
-step Malduko Cloudcrush
   kill 256935 x1 quest 92544.3
 
 step Hanaa Nightwind
@@ -133,14 +129,12 @@ step Rorian the Dayseeker
   turnin 92597 only Skyborne
   accept 92473
 
-step Ursera Scavenger
-  kill 250937 x8 quest 92470.1
-
-step Urs'anah
-  collect 252665 x1 quest 92470.2
-
 step Scrawny Ursera
   collect 251918 x6 quest 92473.1
+
+step Ursera Scavenger and Urs'anah
+  kill 250937 x8 quest 92470.1
+  collect 252665 x1 quest 92470.2
 
 step Valreaa Valewind
   turnin 92473
@@ -174,6 +168,7 @@ step Ealaane Nimbuswalker
   turnin 97029
 
 step Fendaal Windstone
+  tip Careful: the Al'Aketh Assassins (9-10) stand close together: pull them one at a time.
   accept 98512
 
 step Al'Aketh Assassin
@@ -210,19 +205,14 @@ step Al'Aketh Footsoldier
   zone map 2521
   collect 265141 x1 quest 94487.1
 
-step Vayn Moongaze
-  accept 93165
+step Elegael Thornpaw
+  turnin 94487
 
-step Al'Aketh Footsoldier
-  collect 258771 x5 quest 93165.1
+step Elegael Thornpaw
+  accept 94486
 
-step Vayn Moongaze
-  turnin 93165
-
-step More Al'Aketh Ears
-  tip A repeatable quest: hand it in once, with what it asks for.
-  collect 258771 x1 anywhere optional
-  turnin 93459 direct optional
+step Elegael Thornpaw
+  accept 94485
 
 step Ealaane Nimbuswalker
   accept 94896
@@ -236,22 +226,23 @@ step Ealaane Nimbuswalker
 step Resaan Nimbuswalker
   collect 266434 x1 quest 94897.1
 
-step Elegael Thornpaw
-  accept 94486
+step Vayn Moongaze
+  accept 93165
+
+step Al'Aketh Footsoldier
+  collect 258771 x5 quest 93165.1
+
+step Lady's Tear Moss
+  collect 265105 x8 quest 94485.1
 
 step Shadowgale Shriekling
   collect 265140 x20 quest 94486.1
 
 step Elegael Thornpaw
-  accept 94485
-
-step Lady's Tear Moss
-  collect 265105 x8 quest 94485.1
-
-step Elegael Thornpaw
   turnin 94485
   turnin 94486
-  turnin 94487
+
+step Elegael Thornpaw
   accept 94488
 
 step Commander Haalien
@@ -259,6 +250,14 @@ step Commander Haalien
 
 step Elegael Thornpaw
   turnin 94488
+
+step Vayn Moongaze
+  turnin 93165
+
+step More Al'Aketh Ears
+  tip A repeatable quest: hand it in once, with what it asks for.
+  collect 258771 x1 anywhere optional
+  turnin 93459 direct optional
 
 step Constable Aonda
   turnin 92472
@@ -301,7 +300,7 @@ step Blood Tithe
 step Aamelia Windfield
   accept 92684
 
-step Ornery Galestrider
+step Hungry Bandit and Ornery Galestrider
   collect 253597 x7 quest 92684.1
 
 step Aamelia Windfield
@@ -319,7 +318,7 @@ step Aamelia Windfield
 step Aamelia Windfield
   accept 92682
 
-step Hungry Bandit
+step Hungry Bandit and Ornery Galestrider
   kill 252802 x5 quest 92682.2
 
 step Ripe Stormapple
@@ -448,14 +447,14 @@ step Teeri Wellwind
   zone map 2521
   accept 92516
 
-step Hippogryph Matriarch
-  kill 251261 x1 quest 92516.3
-
 step Hippogryph Protector
   kill 251284 x6 quest 92516.2
 
 step Hippogryph Youth
   kill 251291 x8 quest 92516.1
+
+step Hippogryph Matriarch
+  kill 251261 x1 quest 92516.3
 
 step Teeri Wellwind
   zone map 1432
@@ -466,6 +465,7 @@ step Constable Aonda
   accept 92517
 
 step "Badwind" Bennic
+  tip Careful: the bandits stand in close groups and players often died in this camp: pull them one at a time from the edge.
   kill 255534 x1 quest 92517.2
 
 step Highlands Bandit
@@ -498,7 +498,7 @@ step Constable Aonda
 step Danarii Bellowveil
   accept 92551
 
-step Galemender Delanea
+step Tel'daeor the Stormspeaker
   collect 252760 x10 quest 92551.1
 
 step Danarii Bellowveil
@@ -596,13 +596,13 @@ step The Missing Scholar
   turnin 92849
 
 step Fillion Flamebreeze
-  accept 92850 only Skyborne
+  accept 92850
 
 step Shriekling Matriarch
-  collect 257107 x1 quest 92850.1 only Skyborne
+  collect 257107 x1 quest 92850.1
 
 step Fillion Flamebreeze
-  turnin 92850 only Skyborne
+  turnin 92850
 
 step Fillion Flamebreeze
   accept 99260
@@ -634,8 +634,8 @@ step Yorana Windyreed
 step Yorana Windyreed
   accept 92645
 
-step Commander Belguilos
-  kill 252666 x1 quest 92645.1
+step Al'Aketh Brawler
+  kill 270201 x1 quest 92645.1
 
 step Yorana Windyreed
   turnin 92645
@@ -643,11 +643,11 @@ step Yorana Windyreed
 step Yorana Windyreed
   accept 92642
 
-step Al'Aketh Healer
-  kill 254596 x4 quest 92642.1
-
 step Al'Aketh Brawler
   kill 270201 x8 quest 92642.2
+
+step Al'Aketh Healer
+  kill 254596 x4 quest 92642.1
 
 step Yorana Windyreed
   turnin 92642
@@ -686,7 +686,7 @@ step Elaadrin Evengale
   turnin 92834
 
 step A Grand Adventure
-  tip The reference data does not place this quest's objective: follow the quest text.
+  tip The arrow leads to one of the places where this can be done.
   accept 92709
   complete 92709 @66.6,79.9
 
@@ -718,6 +718,7 @@ step The Cult's True Plans
   turnin 94568
 
 step Desperate Times
+  tip Valennia asks you to hear out both leaders: Elaadrin Evengale of the Alliance and Ayessa Dawnsinger of the Horde. Ayessa's name shows red to you, but she talks to you all the same, and the quest needs both.
   tip The place is where players were recorded finishing it.
   accept 92640
   complete 92640 @59.15,79.73
@@ -734,9 +735,9 @@ step Prepare for Battle
   turnin 93065
 
 step Making Our Move
-  tip The reference data does not place this quest's objective: follow the quest text.
+  tip The reference data does not place this objective: the arrow leads to one of the places where what it asks for is found.
   accept 92947
-  complete 92947 @61.1,70.9
+  complete 92947 @62.9,49.1
 
 step Making Our Move
   turnin 92947
@@ -748,6 +749,7 @@ step Valennia Stormfist
   turnin 93958
 
 step Valennia Stormfist
+  tip Lorthuna waits up on the Rohashi Spires, east of the shrine: take the Portal to Rohashi Spires in the inner sanctum, beside Valennia, and cross the heights east to Elaadrin. When she falls, the Portal to Valanaar beside her takes you back to town.
   accept 93835 only Skyborne
 
 step Elaadrin Evengale
@@ -755,9 +757,9 @@ step Elaadrin Evengale
   turnin 93835 only Skyborne
 
 step The Fate of Zephras
-  tip The reference data does not place this quest's objective: follow the quest text.
+  tip The reference data does not place this objective: the arrow leads to one of the places where what it asks for is found.
   accept 94369
-  complete 94369 @66.6,79.9
+  complete 94369 @66.2,76.4
 
 step The Fate of Zephras
   turnin 94369
@@ -769,9 +771,11 @@ step Elaadrin Evengale
   turnin 93089
 
 step Elaadrin Evengale
+  tip Elaadrin Evengale sends you on to Dalaran. Once you have trained, take the skycutter from the dock tower just south of Valanaar: it lands by the Kirin Tor camp west of Dalaran, beside Denaaris Stargale and the Skyborne Portal.
   accept 94946
 
 step Denaaris Stargale
+  tip Denaaris Stargale stands beside the Skyborne Portal, where the skycutter lands by the Kirin Tor camp west of Dalaran. The portal takes you to Stormwind.
   zone map 1416
   turnin 94946
 
@@ -786,11 +790,12 @@ step The Great Outdoors
   turnin 96101 only Skyborne
 
 step Camping 101: Enchanting
+  tip Nasalanna Windsinger takes it once your Enchanting skill is 20: gather or craft until then, the guide carries on meanwhile.
   when skill Enchanting 1
-  tip The reference data does not place this quest's objective: follow the quest text.
+  tip The arrow leads to one of the places where this can be done.
   zone map 2521
   accept 98286 optional only Skyborne
-  complete 98286 @41.7,44.8 optional only Skyborne
+  complete 98286 @43.2,43.1 optional only Skyborne
 
 step Camping 101: Enchanting
   when skill Enchanting 1
@@ -798,8 +803,9 @@ step Camping 101: Enchanting
   turnin 98286 optional only Skyborne
 
 step Camping 101: Engineering
+  tip The Strange Hermit has a Camping 101 for engineers too, and takes it back once your Engineering skill is 20: gather or craft until then, the guide carries on meanwhile.
   when skill Engineering 1
-  tip The reference data does not place this quest's objective: follow the quest text.
+  tip The arrow leads to one of the places where this can be done.
   zone map 2521
   accept 98285 optional only Skyborne
   complete 98285 @54.0,38.9 optional only Skyborne
@@ -810,11 +816,12 @@ step Camping 101: Engineering
   turnin 98285 optional only Skyborne
 
 step Camping 101: Tailoring
+  tip Taleen Shimmerthread takes it once your Tailoring skill is 20: gather or craft until then, the guide carries on meanwhile.
   when skill Tailoring 1
-  tip The reference data does not place this quest's objective: follow the quest text.
+  tip The arrow leads to one of the places where this can be done.
   zone map 2521
   accept 97973 optional only Skyborne
-  complete 97973 @41.7,44.8 optional only Skyborne
+  complete 97973 @44.9,44.2 optional only Skyborne
 
 step Camping 101: Tailoring
   when skill Tailoring 1
@@ -822,11 +829,12 @@ step Camping 101: Tailoring
   turnin 97973 optional only Skyborne
 
 step Camping 101: Skinning
+  tip Mendalass Tattermend takes it once your Skinning skill is 20: gather or craft until then, the guide carries on meanwhile.
   when skill Skinning 1
-  tip The reference data does not place this objective: the arrow leads to where it is usually done.
+  tip The arrow leads to one of the places where this can be done.
   zone map 2521
   accept 97971 optional only Skyborne
-  complete 97971 @41.3,38.8 optional only Skyborne
+  complete 97971 @43.3,43.4 optional only Skyborne
 
 step Camping 101: Skinning
   when skill Skinning 1
@@ -834,11 +842,12 @@ step Camping 101: Skinning
   turnin 97971 optional only Skyborne
 
 step Camping 101: Mining
+  tip Messana Crestwind takes it once your Mining skill is 20: gather or craft until then, the guide carries on meanwhile.
   when skill Mining 1
-  tip The reference data does not place this quest's objective: follow the quest text.
+  tip The arrow leads to one of the places where this can be done.
   zone map 2521
   accept 97970 optional only Skyborne
-  complete 97970 @41.7,44.8 optional only Skyborne
+  complete 97970 @44.8,44.6 optional only Skyborne
 
 step Camping 101: Mining
   when skill Mining 1
@@ -846,11 +855,12 @@ step Camping 101: Mining
   turnin 97970 optional only Skyborne
 
 step Camping 101: Leatherworking
+  tip Indari Sunseam takes it once your Leatherworking skill is 20: gather or craft until then, the guide carries on meanwhile.
   when skill Leatherworking 1
-  tip The reference data does not place this quest's objective: follow the quest text.
+  tip The arrow leads to one of the places where this can be done.
   zone map 2521
   accept 97969 optional only Skyborne
-  complete 97969 @41.7,44.8 optional only Skyborne
+  complete 97969 @44.7,44.5 optional only Skyborne
 
 step Camping 101: Leatherworking
   when skill Leatherworking 1
@@ -858,11 +868,12 @@ step Camping 101: Leatherworking
   turnin 97969 optional only Skyborne
 
 step Camping 101: Herbalism
+  tip Halassa Fernbreeze takes it once your Herbalism skill is 20: gather or craft until then, the guide carries on meanwhile.
   when skill Herbalism 1
-  tip The reference data does not place this quest's objective: follow the quest text.
+  tip The arrow leads to one of the places where this can be done.
   zone map 2521
   accept 97968 optional only Skyborne
-  complete 97968 @41.7,44.8 optional only Skyborne
+  complete 97968 @57.9,75.5 optional only Skyborne
 
 step Camping 101: Herbalism
   when skill Herbalism 1
@@ -870,11 +881,12 @@ step Camping 101: Herbalism
   turnin 97968 optional only Skyborne
 
 step Camping 101: Fishing
+  tip Fenn Fairweather takes it once your Fishing skill is 20: gather or craft until then, the guide carries on meanwhile.
   when skill Fishing 1
-  tip The reference data does not place this quest's objective: follow the quest text.
+  tip The arrow leads to one of the places where this can be done.
   zone map 2521
   accept 97967 optional only Skyborne
-  complete 97967 @41.7,44.8 optional only Skyborne
+  complete 97967 @45.0,48.4 optional only Skyborne
 
 step Camping 101: Fishing
   when skill Fishing 1
@@ -882,11 +894,12 @@ step Camping 101: Fishing
   turnin 97967 optional only Skyborne
 
 step Camping 101: First Aid
+  tip Naleeia Tattermend takes it once your First Aid skill is 20: gather or craft until then, the guide carries on meanwhile.
   when skill "First Aid" 1
-  tip The reference data does not place this quest's objective: follow the quest text.
+  tip The arrow leads to one of the places where this can be done.
   zone map 2521
   accept 97965 optional only Skyborne
-  complete 97965 @41.7,44.8 optional only Skyborne
+  complete 97965 @43.1,46.3 optional only Skyborne
 
 step Camping 101: First Aid
   when skill "First Aid" 1
@@ -894,11 +907,12 @@ step Camping 101: First Aid
   turnin 97965 optional only Skyborne
 
 step Camping 101: Blacksmithing
+  tip Aedi Thriceforged takes it once your Blacksmithing skill is 20: gather or craft until then, the guide carries on meanwhile.
   when skill Blacksmithing 1
-  tip The reference data does not place this quest's objective: follow the quest text.
+  tip The arrow leads to one of the places where this can be done.
   zone map 2521
   accept 97964 optional only Skyborne
-  complete 97964 @41.7,44.8 optional only Skyborne
+  complete 97964 @44.9,44.4 optional only Skyborne
 
 step Camping 101: Blacksmithing
   when skill Blacksmithing 1
@@ -906,11 +920,12 @@ step Camping 101: Blacksmithing
   turnin 97964 optional only Skyborne
 
 step Camping 101: Alchemy
+  tip Nyassa Swiftdraught takes it once your Alchemy skill is 20: gather or craft until then, the guide carries on meanwhile.
   when skill Alchemy 1
-  tip The reference data does not place this quest's objective: follow the quest text.
+  tip The arrow leads to one of the places where this can be done.
   zone map 2521
   accept 97963 optional only Skyborne
-  complete 97963 @41.7,44.8 optional only Skyborne
+  complete 97963 @43.7,43.4 optional only Skyborne
 
 step Camping 101: Alchemy
   when skill Alchemy 1

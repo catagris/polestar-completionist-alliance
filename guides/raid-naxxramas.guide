@@ -8,8 +8,10 @@ zone Eastern Plaguelands
 pitch Naxxramas, in Eastern Plaguelands. A raid.
 why Every Alliance quest of Naxxramas: the chains that lead to it, the pick-ups before the run and the hand-ins after it.
 
-step Getting there
-  note The entrance is in Eastern Plaguelands: the arrow leads to it. This is a raid: it needs a raid group.
+step Enter Naxxramas
+  tip The entrance is in Eastern Plaguelands: the arrow leads to it. This is a raid: it needs a raid group.
+  zone Eastern Plaguelands
+  enter "Naxxramas" @34.3,19.5
 
 step Inside Naxxramas
   zone Eastern Plaguelands
@@ -28,9 +30,9 @@ step Echoes of War
 
 step Echoes of War
   when onquest 9033
-  tip The reference data does not place this quest's objective: follow the quest text.
+  tip The reference data does not place this objective: it is inside Naxxramas, and the arrow leads to the entrance.
   zone map 1423
-  complete 9033 @71.7,48.6
+  complete 9033 @34.3,19.5
 
 step Echoes of War
   when onquest 9033
@@ -904,7 +906,7 @@ step Level 60
 step The Fall of Kel'Thuzad
   when turnedin 9121
   when has 22520
-  tip Started by an item you may have found on the way; the reference data does not say where it comes from.
+  tip The Phylactery of Kel'Thuzad drops from Kel'Thuzad; no arrow leads there.
   zone map 1423
   accept 9120 item 22520
 
@@ -923,9 +925,9 @@ step The Fate of Ramaladni
 
 step The Fate of Ramaladni
   when onquest 9229
-  tip The reference data does not place this quest's objective: follow the quest text.
+  tip The reference data does not place this objective: it is inside Naxxramas, and the arrow leads to the entrance.
   zone map 1423
-  complete 9229 @72.0,48.5
+  complete 9229 @34.3,19.5
 
 step The Fate of Ramaladni
   when onquest 9229
@@ -961,9 +963,9 @@ step The Only Song I Know...
 
 step The Only Song I Know...
   when onquest 9232
-  tip The reference data does not place this quest's objective: follow the quest text.
+  tip The arrow leads to one of the places where what this quest asks for is found.
   zone map 1423
-  complete 9232 @71.2,49.9
+  complete 9232 @53.1,68.6
 
 step The Only Song I Know...
   when onquest 9232
@@ -977,7 +979,7 @@ step Omarion's Handbook
   when turnedin 9121
   tip Needs Revered standing (21000) with Argent Dawn; without it the quest is not offered.
   when has 22719
-  tip Started by an item you may have found on the way; the reference data does not say where it comes from.
+  tip Omarion's Handbook comes from Master Craftsman Omarion in Naxxramas; no arrow leads there.
   zone map 1423
   accept 9233 item 22719 optional
 
@@ -1062,9 +1064,9 @@ step Glacial Cloak
 
 step Glacial Cloak
   when onquest 9237
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1423
-  complete 9237 @71.2,49.9
+  tip The objective is inside Blackrock Spire: the arrow leads to its entrance.
+  zone map 1427
+  complete 9237 @34.8,85.3
 
 step Glacial Cloak
   when onquest 9237
@@ -1083,9 +1085,9 @@ step Glacial Wrists
 step Glacial Wrists
   only Priest,Mage,Warlock
   when onquest 9238
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1423
-  complete 9238 @71.2,49.9 optional
+  tip The objective is inside Blackrock Spire: the arrow leads to its entrance.
+  zone map 1427
+  complete 9238 @34.8,85.3 optional
 
 step Glacial Wrists
   only Priest,Mage,Warlock
@@ -1105,9 +1107,9 @@ step Glacial Gloves
 step Glacial Gloves
   only Priest,Mage,Warlock
   when onquest 9239
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1423
-  complete 9239 @71.2,49.9 optional
+  tip The objective is inside Blackrock Spire: the arrow leads to its entrance.
+  zone map 1427
+  complete 9239 @34.8,85.3 optional
 
 step Glacial Gloves
   only Priest,Mage,Warlock
@@ -1127,9 +1129,9 @@ step Glacial Vest
 step Glacial Vest
   only Priest,Mage,Warlock
   when onquest 9240
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1423
-  complete 9240 @71.2,49.9 optional
+  tip The objective is inside Blackrock Spire: the arrow leads to its entrance.
+  zone map 1427
+  complete 9240 @34.8,85.3 optional
 
 step Glacial Vest
   only Priest,Mage,Warlock
@@ -1215,9 +1217,9 @@ step Icy Scale Bracers
 step Icy Scale Bracers
   only Hunter,Shaman
   when onquest 9244
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1423
-  complete 9244 @71.2,49.9 optional
+  tip The objective is inside Dire Maul: the arrow leads to its entrance.
+  zone map 1444
+  complete 9244 @62.3,25.5 optional
 
 step Icy Scale Bracers
   only Hunter,Shaman
@@ -1237,9 +1239,9 @@ step Icy Scale Gauntlets
 step Icy Scale Gauntlets
   only Hunter,Shaman
   when onquest 9245
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1423
-  complete 9245 @71.2,49.9 optional
+  tip The objective is inside Dire Maul: the arrow leads to its entrance.
+  zone map 1444
+  complete 9245 @62.3,25.5 optional
 
 step Icy Scale Gauntlets
   only Hunter,Shaman
@@ -1259,9 +1261,9 @@ step Icy Scale Breastplate
 step Icy Scale Breastplate
   only Hunter,Shaman
   when onquest 9246
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1423
-  complete 9246 @71.2,49.9 optional
+  tip The objective is inside Dire Maul: the arrow leads to its entrance.
+  zone map 1444
+  complete 9246 @62.3,25.5 optional
 
 step Icy Scale Breastplate
   only Hunter,Shaman

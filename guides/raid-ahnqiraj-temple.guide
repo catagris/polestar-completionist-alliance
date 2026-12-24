@@ -8,9 +8,6 @@ zone Silithus
 pitch Ahn'Qiraj Temple, in Silithus. A raid.
 why Every Alliance quest of Ahn'Qiraj Temple: the chains that lead to it, the pick-ups before the run and the hand-ins after it.
 
-step Getting there
-  note The entrance is in Silithus: the arrow leads to it. This is a raid: it needs a raid group.
-
 step Level 60
   level 60
 
@@ -202,6 +199,11 @@ step Windcaller Yessendra
   only Hunter
   zone Silithus
   accept 8704
+
+step Enter Ahn'Qiraj Temple
+  tip The entrance is in Silithus: the arrow leads to it. This is a raid: it needs a raid group.
+  zone Silithus
+  enter "Temple of Ahn'Qiraj" @28.6,92.3
 
 step Level 60
   level 60
@@ -583,9 +585,9 @@ step Atiesh, the Befouled Greatstaff
 step Atiesh, the Befouled Greatstaff
   only Priest,Mage,Warlock,Druid
   when onquest 9251
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1446
-  complete 9251 @65.3,50.0 optional
+  tip The objective is inside Naxxramas: the arrow leads to its entrance.
+  zone map 1423
+  complete 9251 @34.3,19.5 optional
 
 step Atiesh, the Befouled Greatstaff
   only Priest,Mage,Warlock,Druid

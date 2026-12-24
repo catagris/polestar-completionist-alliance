@@ -6,17 +6,28 @@ category Leveling
 folder Completionist 41-50
 zone Tanaris
 next completionist-alliance/dungeon-zulfarrak
-next completionist-alliance/42-dun-morogh-and-ironforge-3
 pitch On along the line: Tanaris, quests of level 38 to 54.
 # Generated from the reference data: change the planner, not this file.
-# Routed 39 quests; estimated level at the end 40.7 (heuristic XP, class quests not counted).
-# Skipped: 1 prerequisite N not in this route; 1 profession.
+# Routed 43 quests; estimated level at the end 40.8 (heuristic XP, class quests not counted).
+# Skipped: 4 profession; 1 prerequisite N not in this route.
 
-step Curator Thorius
-  when onquest 3566
-  when group 3566
+step Talvash del Kissel
+  when complete 2204
   zone map 1455
-  turnin 3566
+  turnin 2204
+
+step Talvash del Kissel
+  zone map 1455
+  accept 2361
+
+step Talvash del Kissel
+  when onquest 2361
+  zone map 1455
+  turnin 2361
+
+step Historian Karnik
+  zone map 1455
+  accept 2946
 
 step I Know A Guy...
   when skill Cooking 1
@@ -25,8 +36,9 @@ step I Know A Guy...
   accept 6612 optional
 
 step Goblin Engineering
-  when skill Engineering 1
-  tip The reference data does not place this quest's objective: follow the quest text.
+  when available 3629
+  tip One of several exclusive quests; the route takes Gnome Engineering (3630). This one shows for a character the game offers it to instead.
+  when skill Engineering 200
   zone map 1455
   accept 3629 optional
 
@@ -46,6 +58,7 @@ step Innkeeper Fizzgrimble
   sethome "Gadgetzan"
   getfp "Gadgetzan"
   accept 95144
+  turnin 1188
   accept 1189
   accept 992
 
@@ -64,14 +77,8 @@ step The Super Egg-O-Matic
   collect 8564 x1 anywhere optional
   turnin 8893 direct optional
 
-step A Bad Egg
-  when turnedin 2741
-  tip A repeatable quest: hand it in once, with what it asks for.
-  zone map 1446
-  collect 8646 x1 anywhere optional
-  turnin 2750 direct optional
-
 step Sandsorrow Watch Water Hole
+  tip Careful: tapping the pool brings Scarabs (level 44-47) out of the sand to attack you: tap it, then step away from the trolls and fight the Scarabs one by one.
   zone map 1446
   collect 8585 x1 quest 992.1
 
@@ -91,6 +98,7 @@ step Spigot Operator Luglunket
   accept 1707
 
 step Tooga
+  tip The little turtle Tooga wanders the west edge of the Thistleshrub Valley, most often where the arrow leads: take him from the edge and leave the Thistleshrubs (48-50) alone. Lead him home to his wife Torta, by the water just east of Steamwheedle Port: he walks slowly and the desert's beasts go for him, so keep him alive.
   accept 1560
 
 step Andi Lynn
@@ -116,6 +124,7 @@ step Wanted Poster
   accept 2781 object 150075
 
 step Dunemaul Brute and Dunemaul Enforcer
+  tip Why the grind to 47: Tooga waits at the edge of the Thistleshrub Valley (mobs of 48-50) and the Gaping Chasm's silithids (47-50) come next. Grind it on the Dunemaul Ogres (45-46) at the compound's south end, the safer camp, not on the Brutes and Enforcers (46-48) inside.
   kill 5474 x10 quest 5863.1
   kill 5472 x10 quest 5863.2
 
@@ -146,6 +155,8 @@ step Marvon Rivetseeker
   accept 3161
 
 step Gahz'ridian
+  tip The dig camp is at the Broken Pillar, to the south. Marvon's detector helm reveals the Gahz'ridian mounds around the camp and south-west toward the ogres: when one mound is dug, the next appears nearby.
+  equip 9978
   collect 8443 x30 quest 3161.1
 
 step Marvon Rivetseeker
@@ -253,6 +264,9 @@ step Alchemist Pestlezugg
 step Scrimshank's Surveying Gear
   collect 8593 x1 quest 10.1
 
+step Uldum Pedestal
+  turnin 2946
+
 step Senior Surveyor Fizzledowser
   turnin 10
   accept 110
@@ -328,44 +342,15 @@ step I Know A Guy...
 
 step Clamlette Surprise
   when skill Cooking 1
-  tip The reference data does not place this objective: the arrow leads to where it is usually done.
+  tip The arrow leads to one of the places where what this quest asks for is found.
   zone map 1446
   accept 6610 optional
-  complete 6610 @67.8,23.0 optional
+  complete 6610 @45.8,37.2 optional
 
 step Clamlette Surprise
   when skill Cooking 1
   zone map 1446
   turnin 6610 optional
-
-step Goblin Engineering
-  when skill Engineering 1
-  zone map 1455
-  turnin 3629 optional
-
-step The Pledge of Secrecy
-  when skill Engineering 1
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1446
-  accept 3638 optional
-  complete 3638 @52.5,27.3 optional
-
-step The Pledge of Secrecy
-  when skill Engineering 1
-  zone map 1446
-  turnin 3638 optional
-
-step Show Your Work
-  when skill Engineering 1
-  tip The reference data does not place this objective: the arrow leads to where it is usually done.
-  zone map 1446
-  accept 3639 optional
-  complete 3639 @51.4,28.7 optional
-
-step Show Your Work
-  when skill Engineering 1
-  zone map 1446
-  turnin 3639 optional
 
 step Did You Lose This?
   when skill Blacksmithing 1
@@ -379,17 +364,27 @@ step Did You Lose This?
   zone map 1446
   turnin 3321 optional
 
+step The Stone Watcher
+  tip The arrow leads to one of the places where this can be done.
+  zone map 1446
+  accept 2954
+  complete 2954 @37.6,81.4
+
+step The Stone Watcher
+  turnin 2954
+
+step Uldum Pedestal
+  accept 2977
+
 step Tazzik's Dues
   tip The reference data does not place this objective: the arrow leads to where it is usually done.
-  zone map 1446
   accept 95321
   complete 95321 @67.4,24.0
 
-step Membership Card Renewal
-  when skill Engineering 200
-  tip A repeatable quest: hand it in once, with what it asks for.
+step Goblin Engineering
+  when onquest 3629
   zone map 1446
-  turnin 3644 direct optional
+  turnin 3629 optional
 
 step Tazzik's Dues
   zone map 1446
@@ -408,11 +403,32 @@ step Gnomish Garbage
   accept 97536
   complete 97536 @50.9,24.7
 
+step The Pledge of Secrecy
+  when available 3638
+  tip One of several exclusive quests; the route takes The Pledge of Secrecy (3640). This one shows for a character the game offers it to instead.
+  when turnedin 3629
+  when skill Engineering 200
+  zone map 1446
+  accept 3638 optional
+
 step Gnomish Garbage
+  zone map 1446
   turnin 97536
+
+step The Pledge of Secrecy
+  when onquest 3638
+  tip The reference data does not place this quest's objective: follow the quest text.
+  zone map 1446
+  complete 3638 @52.5,27.3 optional
+
+step The Pledge of Secrecy
+  when onquest 3638
+  zone map 1446
+  turnin 3638 optional
 
 step Ship Schedules
   tip Ship Schedule is pickpocketed from Southsea Pirate and is in the Pirate's Footlocker: it starts this quest. Take it if it comes, and move on if it does not.
+  zone map 1446
   collect 9250 x1 optional
   accept 2876 item 9250 optional
 
@@ -420,6 +436,32 @@ step Cuergo's Gold
   tip A repeatable quest: hand it in once, with what it asks for.
   collect 9275 x1 anywhere optional
   turnin 2882 direct optional
+
+step Show Your Work
+  when available 3639
+  tip One of several exclusive quests; the route takes The Pledge of Secrecy (3640). This one shows for a character the game offers it to instead.
+  when turnedin 3638
+  when skill Engineering 200
+  zone map 1446
+  accept 3639 optional
+
+step Show Your Work
+  when onquest 3639
+  tip The reference data does not place this objective: the arrow leads to where it is usually done.
+  zone map 1446
+  complete 3639 @51.4,28.7 optional
+
+step Show Your Work
+  when onquest 3639
+  zone map 1446
+  turnin 3639 optional
+
+step Membership Card Renewal
+  when turnedin 3639
+  when skill Engineering 200
+  tip A repeatable quest: hand it in once, with what it asks for.
+  zone map 1446
+  turnin 3644 direct optional
 
 step Ship Schedules
   when onquest 2876
@@ -433,14 +475,20 @@ step Goblin Engineering
 
 # Loose ends: quests taken in an earlier guide and handed in in this one, once more, for whoever skipped the step.
 
+step Safety First
+  when onquest 1188
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1446
+  turnin 1188 optional
+
+step Restoring the Necklace
+  when onquest 2204
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1455
+  turnin 2204 optional
+
 step Stoley's Debt
   when onquest 2872
   tip Still in your log from an earlier guide: hand it in now.
   zone map 1446
   turnin 2872 optional
-
-step Rise, Obsidion!
-  when onquest 3566
-  tip Still in your log from an earlier guide: hand it in now.
-  zone map 1455
-  turnin 3566 optional

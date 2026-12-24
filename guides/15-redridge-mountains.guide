@@ -1,0 +1,577 @@
+guide completionist-alliance/15-redridge-mountains
+title 15 Redridge Mountains
+faction Alliance
+levels 14-27
+category Leveling
+folder Completionist 11-20
+zone Redridge Mountains
+next completionist-alliance/dungeon-deadmines
+pitch On along the line: Redridge Mountains, quests of level 14 to 27.
+# Generated from the reference data: change the planner, not this file.
+# Routed 46 quests; estimated level at the end 19.9 (heuristic XP, class quests not counted).
+
+step Collin Mauren
+  when onquest 1076
+  zone map 1453
+  turnin 1076
+  accept 1077
+
+step Gilbert Gray
+  when onquest 95065
+  zone map 1453
+  turnin 95065
+
+step An Old History Book
+  when onquest 337
+  zone map 1453
+  turnin 337
+
+step Buy Cask of Merlot
+  zone map 1453
+  buy 1941 x1 nearest -- for Dry Times
+
+step Oh Brother...
+  tip For Deadmines: taken here because the route passes its giver. Leave it if you will not run the dungeon.
+  accept 167 optional
+
+step Collecting Memories
+  tip For Deadmines: taken here because the route passes its giver. Leave it if you will not run the dungeon.
+  accept 168 optional
+
+step Underground Assault
+  tip For Deadmines: taken here because the route passes its giver. Leave it if you will not run the dungeon.
+  accept 2040 optional
+
+step Library Book
+  zone map 1455
+  collect 203754 x1 quest 79091.1
+
+step Gearing Redridge
+  when skill Blacksmithing 1
+  tip The reference data does not place this quest's objective: follow the quest text.
+  zone map 1455
+  accept 1618 optional
+  complete 1618 @48.6,42.5 optional
+
+step Gaxim Rustfizzle
+  when onquest 1077
+  zone map 1442
+  turnin 1077
+
+step Garion Wendell
+  when onquest 78124
+  zone map 1453
+  turnin 78124
+  turnin 78127
+  turnin 78142
+  turnin 78143
+  turnin 78145
+  turnin 78146
+  turnin 78147
+  turnin 78148
+  turnin 78149
+  turnin 79091
+  turnin 79092
+  turnin 79093
+  turnin 79094
+  turnin 79095
+  turnin 79096
+  turnin 79097
+
+step Shawn
+  zone map 1433
+  accept 3741
+
+step Foreman Oslow
+  sethome "Lakeshire"
+  turnin 345
+  accept 118
+  accept 1097 npc 415
+
+step Glinting Mud
+  collect 10958 x1 quest 3741.1
+
+step Wiley the Black
+  accept 132
+  accept 129
+  accept 116
+
+step Magistrate Solomon
+  accept 120
+
+step Level 20
+  level 20
+
+step Guard Howe
+  getfp "Lakeshire"
+  accept 128
+
+step Wanted: Incinerator Gar'im
+  when group 95999
+  zone map 1433
+  accept 95999
+
+step Foreman Oslow
+  zone map 1433
+  accept 347
+
+step Foreman Oslow
+  accept 125
+
+step Marshal Marris
+  accept 98387
+
+step Marshal Marris
+  accept 20
+
+step Wanted: Lieutenant Fangore
+  accept 180
+
+step Wanted: Gath'Ilzogg
+  when group 169
+  zone map 1433
+  accept 169
+
+step Dockmaster Baren
+  zone map 1433
+  accept 127
+
+step Bailiff Conacher
+  accept 91
+
+step Dockmaster Baren
+  accept 150
+
+step Guard Parker
+  turnin 129
+  accept 130
+  accept 244
+
+step Sign Me Up!
+  tip Needs Honored standing (9000) with Azeroth Commerce Authority; without it the quest is not offered.
+  tip Advertising License Application is sold by Tamelyn Aldridge: it starts this quest.
+  buy 270888 x1 npc 256389 optional
+  accept 95816 item 270888 optional
+
+step Crate Return
+  tip A repeatable quest: hand it in once, with what it asks for.
+  collect 262917 x1 anywhere optional
+  turnin 93862 direct optional
+
+step Sign Me Up!
+  when onquest 95816
+  tip The reference data does not place this quest's objective: follow the quest text.
+  zone map 1433
+  complete 95816 @10.3,71.0 optional
+
+step Sign Me Up!
+  when onquest 95816
+  zone map 1433
+  turnin 95816 optional
+
+step A Sealed Crate
+  tip A repeatable quest: hand it in once, with what it asks for.
+  zone map 1433
+  collect 248773 x1 anywhere optional
+  turnin 91907 direct optional
+
+step A Sealed Crate
+  tip A repeatable quest: hand it in once, with what it asks for.
+  collect 248771 x1 anywhere optional
+  turnin 91905 direct optional
+
+step A Sealed Crate
+  tip A repeatable quest: hand it in once, with what it asks for.
+  collect 248770 x1 anywhere optional
+  turnin 91904 direct optional
+
+step A Sealed Crate
+  tip A repeatable quest: hand it in once, with what it asks for.
+  collect 248769 x1 anywhere optional
+  turnin 91903 direct optional
+
+step A Sealed Crate
+  tip A repeatable quest: hand it in once, with what it asks for.
+  collect 248767 x1 anywhere optional
+  turnin 91901 direct optional
+
+step A Sealed Crate
+  tip A repeatable quest: hand it in once, with what it asks for.
+  collect 248766 x1 anywhere optional
+  turnin 91900 direct optional
+
+step A Sealed Crate
+  tip A repeatable quest: hand it in once, with what it asks for.
+  collect 248765 x1 anywhere optional
+  turnin 91899 direct optional
+
+step Buy Bottle of Moonshine
+  zone map 1431
+  buy 1942 x1 nearest -- for Dry Times
+
+step Buy Keg of Thunderbrew
+  zone map 1436
+  buy 1262 x1 nearest -- for Dry Times
+
+step Buy Skin of Sweet Rum
+  zone map 1429
+  buy 1939 x1 nearest -- for Dry Times
+
+step Smith Argus
+  turnin 118
+  accept 119
+
+step Bluegill Raider
+  zone map 1437
+  collect 1468 x8 quest 150.1
+
+step Redridge Drudger
+  zone map 1428
+  collect 2798 x5 quest 347.1
+
+step Blackrock Champion
+  kill 435 x15 quest 128.1
+
+step Lieutenant Fangore
+  tip North-east to the gnolls' eastern camp in Galardell Valley. Fangore has two guards linked to him: clear the gnolls around him first and fight at full health.
+  zone map 1433
+  collect 3632 x1 quest 180.1
+
+step Shadowhide Darkweaver
+  collect 1075 x10 quest 91.1
+
+step Weapon Rack and Blackrock Supplies
+  tip South-east from the mill, west of Galardell Valley's gnolls, to the Blackrock camps east of Stonewatch Keep. Renegades, Grunts and Outrunners fill them; keep east of the keep, whose orcs are elite. Weapon racks and swords lie about the camps; meat haunches, grain sacks and water barrels hold the supplies.
+  collect 280841 x8 quest 98387.1
+  collect 280839 x10 quest 98387.2
+
+step Blackrock Shadowcaster and Gath'Ilzogg
+  collect 3014 x10 quest 20.1
+
+step Murloc Flesheater
+  collect 1467 x10 quest 127.1
+
+step Sunken Chest
+  collect 1309 x1 quest 125.1
+
+step Marshal Marris
+  turnin 20
+  turnin 98387
+
+step Marshal Marris
+  when group 19
+  zone map 1433
+  accept 19
+
+step Marshal Marris
+  when group 115
+  zone map 1433
+  accept 115
+
+step Foreman Oslow
+  zone map 1433
+  turnin 125
+  accept 89
+  turnin 119
+  accept 122
+  accept 124
+
+step Magistrate Solomon
+  turnin 180
+
+step Bailiff Conacher
+  turnin 91
+
+step Redridge Mystic
+  kill 430 x8 quest 124.2
+
+step Redridge Brute
+  collect 2856 x5 quest 89.1
+  collect 1013 x5 quest 89.2
+  kill 426 x10 quest 124.1
+
+step Chef Breanna
+  accept 92
+  turnin 130
+  accept 34
+  accept 131
+
+step Great Goretusk
+  collect 2296 x5 quest 92.1
+
+step Bellygrub
+  collect 3631 x1 quest 34.1
+
+step Giant Plains Creeper
+  zone map 1417
+  collect 1081 x5 quest 92.3
+
+step Dire Condor
+  zone map 1433
+  collect 1080 x5 quest 92.2
+
+step Snarlflare
+  collect 1221 x6 quest 122.1
+
+step Deputy Feldon
+  turnin 244
+  accept 246
+  accept 98407
+  turnin 128
+
+step Redridge Mongrel and Redridge Thrasher
+  kill 423 x10 quest 246.1
+  collect 280911 x5 quest 98407.1
+
+step Redridge Poacher
+  kill 424 x6 quest 246.2
+
+step Deputy Feldon
+  turnin 246
+  turnin 98407
+
+step Hilary
+  turnin 3741
+
+step Dockmaster Baren
+  turnin 127
+  turnin 150
+
+step Darcy
+  turnin 131
+  turnin 116
+
+step Chef Breanna
+  turnin 92
+  turnin 34
+
+step Verner Osgood
+  turnin 122
+  turnin 124
+  accept 126
+  turnin 89
+  accept 98386
+
+step Greater Tarantula and Tarantula Egg
+  kill 505 x12 quest 98386.1
+  interact 673101 quest 98386.2
+
+step Yowler
+  collect 3614 x1 quest 126.1
+
+step Tharil'zun
+  when group 19
+  tip Tharil'zun is group work: elites. Grouping up is advised.
+  zone map 1433
+  collect 1260 x1 quest 19.1
+
+step Marshal Marris
+  when group 19
+  zone map 1433
+  turnin 19
+
+step Blackrock Shadowcaster
+  tip North to Stonewatch Keep. Blackrock Shadowcasters (elite) stand with Sentries on its west side: pull one at a time. Then Tharil'zun (elite) in the south-west courtyard with his guards, and Gath'Ilzogg (elite) in the keep's top room with two guards and a dragon: hug the right wall as you enter so you don't pull him at once. Elite: group up if you can.
+  when group 115
+  tip Shadow Magic is group work: elites. Grouping up is advised.
+  zone map 1433
+  collect 1261 x3 quest 115.1
+
+step Marshal Marris
+  when group 115
+  zone map 1433
+  turnin 115
+
+step Blackrock Shadowcaster and Gath'Ilzogg
+  when group 169
+  tip WANTED: Gath'Ilzogg is group work: elites. Grouping up is advised.
+  zone map 1433
+  collect 3633 x1 quest 169.1
+
+step Magistrate Solomon
+  when group 169
+  zone map 1433
+  turnin 169
+
+step Incinerator Gar'im
+  tip East past the mill, then south-east to the Blackrock camps east of Stonewatch Keep: Gar'im keeps to the cave at their south end with his imp and two orcs. Elite: group up if you can; solo, pull the orcs at the mouth first and interrupt his fire cast. He drops a Midnight Orb too.
+  when group 95999
+  tip WANTED: Incinerator Gar'im is group work: elites. Grouping up is advised.
+  zone map 1433
+  collect 271872 x1 quest 95999.1
+
+step Magistrate Solomon
+  when group 95999
+  zone map 1433
+  turnin 95999
+
+step Verner Osgood
+  zone map 1433
+  turnin 126
+  turnin 98386
+
+step Old Lion Statue
+  turnin 94
+  accept 248
+
+step An Empty Jar
+  turnin 248
+
+step Old Lion Statue
+  when group 249
+  zone map 1433
+  accept 249 object 31
+
+step Morganth
+  when group 249
+  tip Morganth is group work: elites. Grouping up is advised.
+  zone map 1433
+  collect 3617 x1 quest 249.1
+
+step Theocritus
+  when group 249
+  zone map 1429
+  turnin 249
+
+step Brother Paxton
+  zone map 1429
+  turnin 347
+  accept 346
+
+step Gryan Stoutmantle
+  zone map 1436
+  turnin 132
+  accept 135
+
+step Gearing Redridge
+  when skill Blacksmithing 1
+  zone map 1455
+  turnin 1618 optional
+
+# Loose ends: quests taken in an earlier guide and handed in in this one, once more, for whoever skipped the step.
+
+step A Watchful Eye
+  when onquest 94
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1433
+  turnin 94 optional
+
+step An Old History Book
+  when onquest 337
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1453
+  turnin 337 optional
+
+step Ink Supplies
+  when onquest 345
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1433
+  turnin 345 optional
+
+step Devils in Westfall
+  when onquest 1076
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1453
+  turnin 1076 optional
+
+step Nar'thalas Almanac
+  when onquest 78124
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1453
+  turnin 78124 optional
+
+step The Dalaran Digest
+  when onquest 78127
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1453
+  turnin 78127 optional
+
+step Bewitchments and Glamours
+  when onquest 78142
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1453
+  turnin 78142 optional
+
+step Secrets of the Dreamers
+  when onquest 78143
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1453
+  turnin 78143 optional
+
+step Arcanic Systems Manual
+  when onquest 78145
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1453
+  turnin 78145 optional
+
+step Goaz Scrolls
+  when onquest 78146
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1453
+  turnin 78146 optional
+
+step Crimes Against Anatomy
+  when onquest 78147
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1453
+  turnin 78147 optional
+
+step Runes of the Sorcerer-Kings
+  when onquest 78148
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1453
+  turnin 78148 optional
+
+step Fury of the Land
+  when onquest 78149
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1453
+  turnin 78149 optional
+
+step Archmage Antonidas: The Unabridged Autobiography
+  when onquest 79091
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1453
+  turnin 79091 optional
+
+step Archmage Theocritus' Research Journal
+  when onquest 79092
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1453
+  turnin 79092 optional
+
+step Rumi of Gnomeregan: The Collected Works
+  when onquest 79093
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1453
+  turnin 79093 optional
+
+step The Lessons of Ta'zo
+  when onquest 79094
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1453
+  turnin 79094 optional
+
+step The Apothecary's Metaphysical Primer
+  when onquest 79095
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1453
+  turnin 79095 optional
+
+step Ataeric: On Arcane Curiosities
+  when onquest 79096
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1453
+  turnin 79096 optional
+
+step Baxtan: On Destructive Magics
+  when onquest 79097
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1453
+  turnin 79097 optional
+
+step Fishin' Time
+  when onquest 95065
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1453
+  turnin 95065 optional

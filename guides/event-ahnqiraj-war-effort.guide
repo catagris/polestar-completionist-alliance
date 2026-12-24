@@ -1,8 +1,8 @@
 guide completionist-alliance/event-ahnqiraj-war-effort
 title Ahn'Qiraj War Effort
 faction Alliance
-category Miscellaneous
-folder Completionist events and extras
+category Events
+folder Completionist: Ahn'Qiraj War Effort
 levels 1-60
 zone Stormwind City
 pitch The quests of Ahn'Qiraj War Effort, as far as the reference data places them.
@@ -210,9 +210,9 @@ step The Alliance Needs Stranglekelp!
 
 step The Alliance Needs Stranglekelp!
   when onquest 8503
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1455
-  complete 8503 @70.3,74.3 optional
+  tip The objective is inside Dire Maul: the arrow leads to its entrance.
+  zone map 1444
+  complete 8503 @62.3,25.5 optional
 
 step The Alliance Needs Stranglekelp!
   when onquest 8503
@@ -233,9 +233,9 @@ step The Alliance Needs Purple Lotus!
 
 step The Alliance Needs Purple Lotus!
   when onquest 8505
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1455
-  complete 8505 @71.9,70.4 optional
+  tip The objective is inside Dire Maul: the arrow leads to its entrance.
+  zone map 1444
+  complete 8505 @62.3,25.5 optional
 
 step The Alliance Needs Purple Lotus!
   when onquest 8505
@@ -256,9 +256,9 @@ step The Alliance Needs Arthas' Tears!
 
 step The Alliance Needs Arthas' Tears!
   when onquest 8509
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1455
-  complete 8509 @71.3,71.4 optional
+  tip The arrow leads to one of the places where what this quest asks for is found.
+  zone map 1422
+  complete 8509 @48.4,79.8 optional
 
 step The Alliance Needs Arthas' Tears!
   when onquest 8509
@@ -325,9 +325,9 @@ step The Alliance Needs Thick Leather!
 
 step The Alliance Needs Thick Leather!
   when onquest 8515
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1455
-  complete 8515 @57.1,75 optional
+  tip The objective is inside Dire Maul: the arrow leads to its entrance.
+  zone map 1444
+  complete 8515 @62.3,25.5 optional
 
 step The Alliance Needs Thick Leather!
   when onquest 8515
@@ -463,9 +463,9 @@ step The Alliance Needs Spotted Yellowtail!
 
 step The Alliance Needs Spotted Yellowtail!
   when onquest 8528
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1455
-  complete 8528 @73,68.5 optional
+  tip The arrow leads to one of the places where what this quest asks for is found.
+  zone map 1425
+  complete 8528 @56.0,42.7 optional
 
 step The Alliance Needs Spotted Yellowtail!
   when onquest 8528

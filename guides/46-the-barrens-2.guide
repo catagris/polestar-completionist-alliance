@@ -1,0 +1,197 @@
+guide completionist-alliance/46-the-barrens-2
+title 46 The Barrens, visit 2
+faction Alliance
+levels 47-60
+category Leveling
+folder Completionist 41-50
+zone The Barrens
+next completionist-alliance/47-burning-steppes
+pitch On along the line: The Barrens, quests of level 47 to 60.
+# Generated from the reference data: change the planner, not this file.
+# Routed 3 quests; estimated level at the end 47.2 (heuristic XP, class quests not counted).
+# Skipped: 2 exploration objective has no location in data; 2 profession.
+
+step Laris Geardawdle
+  when onquest 4512
+  zone map 1455
+  turnin 4512
+
+step Level 49
+  zone map 1413
+  level 49
+
+step Liv Rizzlefix
+  sethome "Ratchet"
+  accept 4502
+  accept 96339
+  turnin 96339
+
+step Mending Old Wounds
+  tip A repeatable quest: hand it in once, with what it asks for.
+  collect 2589 x40 anywhere optional
+  collect 3371 x4 anywhere optional
+  turnin 9267 direct optional
+
+step Membership Card Renewal
+  when turnedin 3639
+  when skill Engineering 200
+  tip A repeatable quest: hand it in once, with what it asks for.
+  zone map 1413
+  turnin 3646 direct optional
+
+step Gnome Engineering
+  when available 3634
+  tip One of several exclusive quests; the route takes Goblin Engineering (3629). This one shows for a character the game offers it to instead.
+  when skill Engineering 200
+  zone map 1413
+  accept 3634 optional
+
+step Goblin Engineering
+  when available 3633
+  tip One of several exclusive quests; the route takes Goblin Engineering (3629). This one shows for a character the game offers it to instead.
+  when skill Engineering 200
+  zone map 1413
+  accept 3633 optional
+
+step Goblin Engineering
+  when onquest 3633
+  zone map 1446
+  turnin 3633 optional
+
+step Living Blaze
+  zone map 1449
+  collect 11829 x9 quest 4502.1
+
+step Musty Scroll
+  zone map 1413
+  accept 626
+
+step Liv Rizzlefix
+  tip Liv Rizzlefix is in Ratchet. From Winterspring, leave by Maethrya in Everlook; from Un'Goro, leave by Gryfe at Marshal's Refuge.
+  turnin 4502
+
+step The Battle for Darkspear Islands!
+  when available 98904
+  tip One of several exclusive quests; the route takes The Battle for Darkspear Islands! (98903). This one shows for a character the game offers it to instead.
+  zone map 1413
+  accept 98904 optional
+
+step Theramore Basic Care Package
+  tip Needs Friendly standing (3000) with Theramore Expeditionary Force; without it the quest is not offered.
+  zone map 1413
+  accept 98913 @63.4,58.8 map 1413 optional
+
+step Level 51
+  level 51
+
+step Concerted Efforts
+  tip The reference data does not place this quest's objective: follow the quest text.
+  accept 8371
+  complete 8371 @63.6,58.6
+
+step Conquering the Isles
+  tip Needs Friendly standing (3000) with Theramore Expeditionary Force; without it the quest is not offered.
+  accept 98918 optional
+
+step Conquering the Isles
+  when onquest 98918
+  zone map 1413
+  turnin 98918 optional
+
+step Darkspear Island Domination
+  tip Needs Exalted standing (42000) with Theramore Expeditionary Force; without it the quest is not offered.
+  zone map 1413
+  accept 98917 optional
+
+step Darkspear Island Domination
+  when onquest 98917
+  tip The reference data does not place this quest's objective: follow the quest text.
+  zone map 1413
+  complete 98917 @63.3,58.8 optional
+
+step Darkspear Island Domination
+  when onquest 98917
+  zone map 1413
+  turnin 98917 optional
+
+step Darkspear's Advanced Care Package
+  when available 98915
+  tip One of several exclusive quests; the route takes Theramore Basic Care Package (98913). This one shows for a character the game offers it to instead.
+  tip Needs Friendly standing (3000) with Theramore Expeditionary Force; without it the quest is not offered.
+  zone map 1413
+  accept 98915 optional
+
+step Darkspear's Advanced Care Package
+  when onquest 98915
+  zone map 1413
+  turnin 98915 @63.4,58.8 map 1413 optional
+
+step The Battle for Darkspear Islands!
+  when available 98905
+  tip One of several exclusive quests; the route takes The Battle for Darkspear Islands! (98903). This one shows for a character the game offers it to instead.
+  zone map 1413
+  accept 98905 optional
+
+step The Battle for Darkspear Islands!
+  when onquest 98905
+  tip The reference data does not place this quest's objective: follow the quest text.
+  zone map 1413
+  complete 98905 @63.3,58.8 optional
+
+step The Battle for Darkspear Islands!
+  when onquest 98905
+  zone map 1413
+  turnin 98905 optional
+
+step The Battle for Darkspear Islands!
+  when onquest 98904
+  tip The reference data does not place this quest's objective: follow the quest text.
+  zone map 1413
+  complete 98904 @63.3,58.8 optional
+
+step The Battle for Darkspear Islands!
+  when onquest 98904
+  zone map 1413
+  turnin 98904 optional
+
+step Remember Alterac Valley!
+  tip The reference data does not place this quest's objective: follow the quest text.
+  zone map 1413
+  accept 8375
+  complete 8375 @63.6,58.6
+
+step Theramore Basic Care Package
+  when onquest 98913
+  zone map 1413
+  turnin 98913 @63.4,58.8 map 1413 optional
+
+step Concerted Efforts
+  zone map 1413
+  turnin 8371
+
+step Concerted Efforts
+  tip A repeatable quest: hand it in once, with what it asks for.
+  collect 20560 x3 anywhere optional
+  collect 20559 x3 anywhere optional
+  collect 20558 x3 anywhere optional
+  turnin 8385 direct optional
+
+step Remember Alterac Valley!
+  turnin 8375
+
+step Remember Alterac Valley!
+  tip A repeatable quest: hand it in once, with what it asks for.
+  collect 20560 x3 anywhere optional
+  turnin 8383 direct optional
+
+step Cortello's Treasure
+  zone map 1425
+  turnin 626
+
+# Loose ends: quests taken in an earlier guide and handed in in this one, once more, for whoever skipped the step.
+
+step A Little Slime Goes a Long Way
+  when onquest 4512
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1455
+  turnin 4512 optional

@@ -1,0 +1,270 @@
+guide completionist-alliance/20-hillsbrad-foothills-and-alterac-mountains
+title 20 Hillsbrad Foothills and Alterac Mountains
+faction Alliance
+levels 27-40
+category Leveling
+folder Completionist 11-20
+zone Hillsbrad Foothills
+next completionist-alliance/dungeon-city-of-dalaran
+pitch On along the line: Hillsbrad Foothills and Alterac Mountains, quests of level 27 to 40.
+# Generated from the reference data: change the planner, not this file.
+# Routed 29 quests; estimated level at the end 29.6 (heuristic XP, class quests not counted).
+
+step Tyrande Whisperwind
+  when onquest 1081
+  zone map 1457
+  turnin 1081
+
+step Thyn'tel Bladeweaver
+  when onquest 1037
+  zone map 1457
+  turnin 1037
+
+step Milton Sheaf
+  zone map 1453
+  accept 538
+
+step A Green Sample
+  tip For City of Dalaran: taken here because the route passes its giver. Leave it if you will not run the dungeon.
+  accept 92456 optional
+
+step Power Overwhelming
+  tip For City of Dalaran: taken here because the route passes its giver. Leave it if you will not run the dungeon.
+  accept 92489 optional
+
+step Grand Mason Marblesten
+  zone map 1455
+  accept 689
+
+step Buy Soothing Spices
+  zone map 1424
+  buy 3713 x1 nearest -- for Soothing Turtle Bisque
+
+step Captain McManus
+  tip Hillsbrad's Hoard: Captain McManus hands you a Sealed Company Request for the Hillsbrad council, in the farms west of Southshore; you deliver it after the Syndicate camp.
+  getfp "Southshore"
+  accept 98059
+
+step Level 30
+  level 30
+
+step Shadowy Assassin
+  tip A Shadowy Assassin (37-38) lurks stealthed on the edge of Southshore, and few players find him. Careful: he is a level or two over you; fight him only at full health, or leave him. His contract goes to Magistrate Henry Maleb. Don't wait for him: the rest of this step doesn't need him.
+  accept 522 item 3668 -- Drops from Shadowy Assassin
+
+step Marshal Redpath
+  sethome "Southshore"
+  accept 500
+
+step Brewer's Trade
+  tip The arrow leads to one of the places where this can be done.
+  accept 98071
+  complete 98071 @71.7,79.8
+
+step Crushridge Ogre
+  tip The Crushridge Maulers, Mages, Enforcers and Warmongers (36-39) are elite; the Crushridge Ogres and Brutes (34-35) are not and drop the knucklebones too: pull one at a time, or group up.
+  collect 2843 x9 quest 500.1
+
+step Phin Odelic
+  accept 659
+
+step Brewer's Trade
+  turnin 98071
+
+step Barkeep Kelly
+  tip Barkeep Kelly may not offer Talk of the Town on Forever: if she doesn't, skip it.
+  accept 98463
+
+step Chef Jessen
+  accept 555
+
+step Coralshell Tortoise
+  zone map 1447
+  collect 3712 x10 quest 555.1
+
+step Darren Malvew
+  zone map 1424
+  accept 564
+
+step Mountain Lion
+  zone map 1416
+  kill 2406 x8 quest 564.1
+
+step Hulking Mountain Lion
+  kill 2407 x10 quest 564.2
+
+step Emissary Jacques
+  zone map 1424
+  accept 92432
+  turnin 522
+  accept 505
+  accept 523
+  turnin 500
+
+step Marshal Redpath
+  when group 504
+  zone map 1424
+  accept 504
+
+step Loremaster Dibbs
+  zone map 1424
+  turnin 538
+  accept 540
+  turnin 98219
+  accept 536
+  turnin 555
+  turnin 564
+
+step Bartolo's Yeti Fur Cloak
+  tip Stay in the Foothill Caverns: the cave further north has Mountain and Giant Yetis (32-34) in pairs and The Abominable Greench, a level 36 elite.
+  tip The place is where players were recorded finishing it.
+  accept 565
+  complete 565 @44.5,29.4
+
+step Syndicate Documents
+  zone map 1416
+  accept 510 object 1738
+  accept 511 object 1738
+
+step Syndicate Footpad
+  zone map 1424
+  kill 2240 x12 quest 505.1
+
+step Baron Vardus
+  zone map 1416
+  collect 3626 x1 quest 523.1
+
+step Weathered Bookcase
+  tip The Crushridge Maulers, Mages, Enforcers and Warmongers (36-39) are elite; the Crushridge Ogres and Brutes (34-35) are not and carry the tomes too: pull one at a time, or group up.
+  collect 3659 x1 quest 540.2 -- Worn Leather Book: the Weathered Bookcase, beside Muckrake (40, elite): get it with a group, or abandon Preserving Knowledge; inside
+
+step Crushridge Warmonger
+  collect 3658 x5 quest 540.1
+
+step Syndicate Thief
+  kill 2241 x8 quest 505.2
+
+step Alterac Granite
+  collect 4521 x5 quest 689.1
+
+step Torn Fin Tidehunter
+  zone map 1424
+  kill 2377 x10 quest 536.1
+
+step Torn Fin Oracle
+  kill 2376 x10 quest 536.2
+
+step Magistrate Henry Maleb
+  turnin 505
+  turnin 510
+  turnin 523
+  accept 512
+
+step Loremaster Dibbs
+  turnin 511
+  turnin 540
+  accept 514
+  accept 542
+  turnin 536
+  accept 559
+
+step Bartolo's Yeti Fur Cloak
+  turnin 565
+
+step Torn Fin Muckdweller
+  collect 3716 x10 quest 559.1
+
+step Syndicate Spy
+  zone map 1416
+  collect 3505 x7 quest 512.1
+
+step Captain McManus
+  zone map 1424
+  complete 98059 @29.7,41.6 map 1424
+  turnin 98059
+
+step Magistrate Henry Maleb
+  turnin 512
+
+step Lieutenant Farren Orinelle
+  turnin 559
+  accept 560
+  turnin 560
+  accept 561
+  turnin 561
+  accept 562
+
+step Daggerspine Shorehunter
+  kill 2369 x10 quest 562.1
+
+step Daggerspine Siren
+  kill 2371 x10 quest 562.2
+
+step Crushridge Warmonger
+  when group 504
+  tip Crushridge Warmongers is group work: elites. Grouping up is advised.
+  zone map 1416
+  kill 2287 x15 quest 504.1
+
+step Marshal Redpath
+  when group 504
+  zone map 1424
+  turnin 504
+
+step Lieutenant Farren Orinelle
+  zone map 1424
+  turnin 562
+  accept 563
+
+step Image of Archmage Modera
+  zone map 1421
+  turnin 92432
+
+step Heart of Disruption
+  tip For City of Dalaran: taken here because the route passes its giver. Leave it if you will not run the dungeon.
+  accept 92458 optional
+
+step Starving Arcane
+  tip For City of Dalaran: taken here because the route passes its giver. Leave it if you will not run the dungeon.
+  accept 92457 optional
+
+step Quae
+  tip North-west out of the Witherbark valley; Quae and Kinelory camp in the hills just north of Go'Shek Farm.
+  zone map 1417
+  turnin 659
+
+step Nixxrax Fillamug
+  zone map 1434
+  turnin 98463 -- Nixxrax Fillamug, at the bar on the Salty Sailor's main floor, one floor below Krazek and Kebok
+
+step Strahnbrad Mystery
+  tip Singed Note drops from Argus Shadow Mage, Syndicate Wizard: it starts this quest. The data gives it a low drop rate: take it if it comes, and move on if it does not.
+  zone map 1416
+  collect 213421 x1 optional
+  accept 95534 item 213421 optional
+  complete 95534 @48.6,59.0
+
+step Strahnbrad Mystery
+  when onquest 95534
+  zone map 1424
+  turnin 95534
+
+# Loose ends: quests taken in an earlier guide and handed in in this one, once more, for whoever skipped the step.
+
+step Velinde Starsong
+  when onquest 1037
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1457
+  turnin 1037 optional
+
+step Reception from Tyrande
+  when onquest 1081
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1457
+  turnin 1081 optional
+
+step The Shamed Lieutenant
+  when onquest 98219
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1424
+  turnin 98219 optional

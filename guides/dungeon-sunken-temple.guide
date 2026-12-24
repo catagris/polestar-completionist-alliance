@@ -13,17 +13,17 @@ step Brohann Caskbelly
   zone map 1453
   accept 1475
 
-step Getting there
+step Without a group
   zone map 1435
-  note The entrance is in Swamp of Sorrows: the arrow leads to it.
+  note No group for this dungeon yet? Open "59 Hillsbrad Foothills and Alterac Mountains, visit 3" from the guide menu: the route goes on there, and this guide keeps your place.
 
 step The Prophecy of Mosh'aru
   zone map 1446
   accept 3527
 
 step The Prophecy of Mosh'aru
-  tip The reference data does not place this quest's objective: follow the quest text.
-  complete 3527 @66.99,22.36
+  tip The reference data does not place this objective: it is inside Zul'Farrak, and the arrow leads to the entrance.
+  complete 3527 @39.8,21.8
 
 step The Prophecy of Mosh'aru
   turnin 3527
@@ -48,10 +48,12 @@ step Only One May Rise
   accept 8288
 
 step Only One May Rise
-  tip The reference data does not place this quest's objective: follow the quest text.
-  complete 8288 @49.45,36.45
+  tip The reference data does not place this objective: it is inside Blackwing Lair, and the arrow leads to the entrance.
+  zone map 1428
+  complete 8288 @29.4,38.3
 
 step Only One May Rise
+  zone map 1451
   turnin 8288
 
 step The Path of the Righteous
@@ -82,8 +84,8 @@ step A Pawn on the Eternal Board
   accept 8519
 
 step A Pawn on the Eternal Board
-  tip The reference data does not place this quest's objective: follow the quest text.
-  complete 8519 @28.68,89.14
+  tip The arrow leads to one of the places where this can be done.
+  complete 8519 @29.0,92.1
 
 step A Pawn on the Eternal Board
   zone map 1446
@@ -115,8 +117,12 @@ step Marvon Rivetseeker
 step Yeh'kinya
   accept 3528
 
-step Inside Sunken Temple
+step Enter Sunken Temple
+  tip The entrance is in Swamp of Sorrows: the arrow leads to it.
   zone map 1435
+  enter "Sunken Temple" @69.9,53.5
+
+step Inside Sunken Temple
   collect 10454 @69.9,53.5
   accept 3373 item 10454
   complete 1475 @69.9,53.5
@@ -127,11 +133,6 @@ step Inside Sunken Temple
   complete 3528 @69.9,53.5
   turnin 3373 @69.9,53.5
 
-step The Essence of Eranikus
-  tip Oathstone of Ysera's Dragonflight drops from Itharius: it starts this quest. The data gives it a low drop rate: take it if it comes, and move on if it does not.
-  collect 10589 x1 optional
-  accept 3374 item 10589 optional
-
 step Voodoo Feathers
   only Warrior
   when turnedin 8424
@@ -141,36 +142,15 @@ step Voodoo Feathers
 step Voodoo Feathers
   only Warrior
   when onquest 8425
-  tip The reference data does not place this quest's objective: follow the quest text.
+  tip The reference data does not place this objective: it is inside Sunken Temple, and the arrow leads to the entrance.
   zone map 1435
-  complete 8425 @34.3,66.1 optional
+  complete 8425 @69.9,53.5 optional
 
 step Voodoo Feathers
   only Warrior
   when onquest 8425
   zone map 1435
   turnin 8425 optional
-
-step The Essence of Eranikus
-  when onquest 3374
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1435
-  complete 3374 @13.7,71.7
-
-step The Essence of Eranikus
-  when onquest 3374
-  zone map 1435
-  turnin 3374
-
-step In Eranikus' Own Words
-  when turnedin 3374
-  zone map 1435
-  accept 3512
-
-step In Eranikus' Own Words
-  when onquest 3512
-  zone map 1452
-  turnin 3512
 
 step Atal'ai Exile
   zone map 1425
@@ -189,9 +169,9 @@ step A Better Ingredient
 step A Better Ingredient
   only Druid
   when onquest 9053
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1446
-  complete 9053 @27.5,42.7 optional
+  tip The reference data does not place this objective: it is inside Sunken Temple, and the arrow leads to the entrance.
+  zone map 1435
+  complete 9053 @69.9,53.5 optional
 
 step A Better Ingredient
   only Druid
@@ -208,14 +188,25 @@ step Bloodpetal Sprouts
 
 step Bloodpetal Sprouts
   when onquest 4144
-  tip The reference data does not place this quest's objective: follow the quest text.
+  tip The arrow leads to one of the places where what this quest asks for is found.
   zone map 1449
-  complete 4144 @42.9,9.6
+  complete 4144 @64.9,16.8
 
 step Bloodpetal Sprouts
   when onquest 4144
   zone map 1449
   turnin 4144
+
+step Starsong the Elder
+  tip The giver stands inside the instance: the arrow leads to its entrance.
+  zone map 1435
+  accept 8713 @69.9,53.5
+
+step Starsong the Elder
+  when onquest 8713
+  tip The hand-in is inside the instance: the arrow leads to its entrance.
+  zone map 1435
+  turnin 8713 @69.9,53.5
 
 step The Green Drake
   only Hunter
@@ -226,9 +217,11 @@ step The Green Drake
 step The Green Drake
   only Hunter
   when onquest 8232
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1447
-  complete 8232 @42.4,42.6 optional
+  tip The reference data does not place this objective: it is inside Sunken Temple, and the arrow leads to the entrance.
+  zone map 1435
+  complete 8232 @69.9,53.5 optional
+
+# Written in: quests the drafter could not route and the route does not pass. Each is taken once what it follows is handed in.
 
 step The Green Drake
   only Hunter
@@ -245,9 +238,9 @@ step The Azure Key
 step The Azure Key
   only Rogue
   when onquest 8236
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1447
-  complete 8236 @29.2,40.2 optional
+  tip The reference data does not place this objective: it is inside Sunken Temple, and the arrow leads to the entrance.
+  zone map 1435
+  complete 8236 @69.9,53.5 optional
 
 step The Azure Key
   only Rogue
@@ -264,9 +257,9 @@ step Destroy Morphaz
 step Destroy Morphaz
   only Mage
   when onquest 8253
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1447
-  complete 8253 @29.2,40.2 optional
+  tip The reference data does not place this objective: it is inside Sunken Temple, and the arrow leads to the entrance.
+  zone map 1435
+  complete 8253 @69.9,53.5 optional
 
 step Destroy Morphaz
   tip Archmage Xylem stands on top of his tower: walk to Sanath Lim-yo at the foot of the cliff (28.1, 50.1) and get off your mount, and he teleports you up.
@@ -284,17 +277,15 @@ step Blood of Morphaz
 step Blood of Morphaz
   only Priest
   when onquest 8257
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1447
-  complete 8257 @42.4,42.6 optional
+  tip The reference data does not place this objective: it is inside Sunken Temple, and the arrow leads to the entrance.
+  zone map 1435
+  complete 8257 @69.9,53.5 optional
 
 step Blood of Morphaz
   only Priest
   when onquest 8257
   zone map 1448
   turnin 8257 optional
-
-# Written in: quests the drafter could not route and the route does not pass. Each is taken once what it follows is handed in.
 
 step Forging the Mightstone
   only Paladin,Human,Dwarf
@@ -305,9 +296,9 @@ step Forging the Mightstone
 step Forging the Mightstone
   only Paladin,Human,Dwarf
   when onquest 8418
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1422
-  complete 8418 @42.7,84.0 optional
+  tip The reference data does not place this objective: it is inside Sunken Temple, and the arrow leads to the entrance.
+  zone map 1435
+  complete 8418 @69.9,53.5 optional
 
 step Forging the Mightstone
   only Paladin,Human,Dwarf
@@ -324,12 +315,20 @@ step Trolls of a Feather
 step Trolls of a Feather
   only Warlock
   when onquest 8422
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1448
-  complete 8422 @41.4,45.0 optional
+  tip The reference data does not place this objective: it is inside Sunken Temple, and the arrow leads to the entrance.
+  zone map 1435
+  complete 8422 @69.9,53.5 optional
 
 step Trolls of a Feather
   only Warlock
   when onquest 8422
   zone map 1448
   turnin 8422 optional
+
+# Loose ends: quests taken in an earlier guide and handed in in this one, once more, for whoever skipped the step.
+
+step Haze of Evil
+  when onquest 4143
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1449
+  turnin 4143 optional

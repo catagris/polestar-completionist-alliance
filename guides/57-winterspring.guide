@@ -1,0 +1,561 @@
+guide completionist-alliance/57-winterspring
+title 57 Winterspring
+faction Alliance
+levels 52-60
+category Leveling
+folder Completionist 51-60
+zone Winterspring
+next completionist-alliance/dungeon-scholomance
+pitch On along the line: Winterspring, quests of level 52 to 60.
+# Generated from the reference data: change the planner, not this file.
+# Routed 43 quests; estimated level at the end 54.0 (heuristic XP, class quests not counted).
+# Skipped: 1 exclusive with N (done).
+
+step Master Mathias Shaw
+  when onquest 96529
+  zone map 1453
+  turnin 96529
+
+step Master Mathias Shaw
+  zone map 1453
+  accept 96676
+
+step Into The Temple of Atal'Hakkar
+  tip For Sunken Temple: taken here because the route passes its giver. Leave it if you will not run the dungeon.
+  accept 1475 optional
+
+step Johun "Punchy" Dillas
+  when onquest 96676
+  zone map 2482
+  turnin 96676
+
+step Umi Rumplesnicker
+  zone map 1452
+  sethome "Everlook"
+  getfp "Everlook"
+  accept 3783
+  accept 6603
+  accept 6028
+  accept 6030
+  accept 4809
+
+step Making Amends
+  tip A repeatable quest: hand it in once, with what it asks for.
+  collect 14047 x40 anywhere optional
+  collect 3857 x4 anywhere optional
+  turnin 9266 direct optional
+
+step Sister Pamela
+  when available 5601
+  tip One of several exclusive quests; the route takes Little Pamela (5142). This one shows for a character the game offers it to instead.
+  zone map 1452
+  accept 5601 optional
+
+step Sister Pamela
+  when onquest 5601
+  zone map 1423
+  turnin 5601 optional
+
+step Winterfall Totemic
+  zone map 1423
+  goto 39.9,43.3 "Winterfall Totemic"
+  accept 5083 item 12771 -- Drops from Winterfall Totemic
+
+step Donova Snowden
+  turnin 5083
+  turnin 6603
+  accept 5082
+  accept 5084
+  turnin 980
+  turnin 3908
+  accept 3909
+  accept 4842
+
+step The Videre Elixir
+  when onquest 3909
+  tip A repeatable quest: hand it in once, with what it asks for.
+  zone map 1444
+  collect 11242 x1 anywhere optional
+  turnin 4041 direct optional
+
+step Winterfall Den Watcher
+  zone map 1444
+  kill 7440 x8 quest 5082.2
+
+step Winterfall Pathfinder
+  kill 7442 x8 quest 5082.1
+
+step Winterfall Totemic
+  kill 7441 x8 quest 5082.3
+
+step Level 54
+  zone map 1452
+  level 54
+
+step Nami
+  accept 92009
+
+step Level 55
+  level 55
+
+step Evie Whirlbrew
+  accept 92859
+
+step Winterspring Owl
+  collect 281242 x5 quest 92859.2
+
+step Harlo Wigglesworth
+  accept 6604
+
+step Hot Fiery Death
+  when skill Blacksmithing 270
+  tip The giver stands inside the instance: the arrow leads to its entrance.
+  zone map 1427
+  accept 5103 @34.8,85.3 optional
+
+step Hot Fiery Death
+  when onquest 5103
+  zone map 1452
+  turnin 5103 optional
+
+step Fiery Plate Gauntlets
+  when turnedin 5103
+  when skill Blacksmithing 275
+  zone map 1452
+  accept 5124 optional
+
+step Fiery Plate Gauntlets
+  when onquest 5124
+  tip The objective is inside Uldaman: the arrow leads to its entrance.
+  zone map 1418
+  complete 5124 @67.8,44.4 optional
+
+step Fiery Plate Gauntlets
+  when onquest 5124
+  zone map 1452
+  turnin 5124 optional
+
+step Level 56
+  zone map 1452
+  level 56
+
+step Innkeeper Vizzie
+  accept 93406
+
+step Level 60
+  level 60
+
+step A Ring of Gems
+  tip The reference data does not place this quest's objective: follow the quest text.
+  accept 97235
+  complete 97235 @53.0,40.3
+
+step A Ring of Gems
+  turnin 97235
+
+step Unsullied Owl Statuette
+  when has 275985
+  tip Unsullied Owl Statuette drops from Spectral Wildkin, Vor'danaar Wildkin, Crystal Revenant and others that stand with them; no arrow leads there.
+  zone map 1452
+  accept 97267 item 275985
+  complete 97267 @53.0,40.4
+
+step Unsullied Owl Statuette
+  when onquest 97267
+  zone map 1452
+  turnin 97267
+
+step Ice Thistle Yeti
+  zone map 1452
+  collect 258323 x4 quest 93406.1
+
+step Witch Doctor Mau'ari
+  accept 969
+
+step Frostmaul Shards
+  collect 12334 x10 quest 969.1
+
+step Umaron Stragarelm
+  when group 97490
+  zone map 1452
+  accept 97490
+
+step Fledgling Chillwind
+  zone map 1452
+  collect 12444 x8 quest 4809.1
+  collect 281241 x1 quest 92859.1
+
+step Kaylaena Springwhisper
+  complete 92009 @60.6,61.8 map 2482
+  turnin 92009
+  accept 92011
+
+step Rusting Metal Chunk
+  collect 269246 x5 quest 92011.3
+
+step Tangle of Wire
+  collect 250775 x5 quest 92011.1
+
+step Calcified Excrement
+  collect 269244 x5 quest 92011.2
+
+step Gregan Brewspewer
+  tip The Evoroot grows inside a ruined building north of Gregan's camp. Climb in through the break in its wall, or use the front door: Miblon Snarltooth guards it, and the Bait that Gregan sells draws him off when you use it beside him.
+  zone map 1444
+  collect 11243 x1 quest 3909.1
+
+step Haze of Evil
+  tip For Sunken Temple: taken here because the route passes its giver. Leave it if you will not run the dungeon.
+  accept 4143 optional
+
+step Rogue Ice Thistle
+  tip Careful: both are 53-55: pull the lower ones and take them one at a time.
+  zone map 1452
+  collect 12366 x10 quest 3783.1
+
+step Wennzut Togglespring
+  tip The giver and hand-in are not in the reference data. Players name Wennzut Togglespring, in the mountains between Winterspring and Felwood, as the giver; the quest text sends you to his brother Fenwick in Hyjal, taken here to be the hand-in.
+  accept 92094
+
+step Donova Snowden
+  turnin 3909
+  complete 4842 @59.8,74.2 map 1452
+  turnin 4842
+  turnin 5082
+  accept 3912
+
+step Deadwood Cauldron
+  zone map 1448
+  turnin 5084
+  accept 5085
+
+step Donova Snowden
+  zone map 1452
+  turnin 5085
+  accept 5086
+
+step Toxic Horror
+  tip Careful: Ancient Irontree Walkers, level 59 elites, stand among the Toxic Horrors: work the Horrors at the camp's north-east tip (about 50.6,22.4), one at a time, and look for a walker before each pull.
+  zone map 1448
+  collect 12822 x3 quest 5086.1
+
+step Donova Snowden
+  zone map 1452
+  turnin 5086
+  accept 5087
+
+step Winterfall Runner
+  zone map 1448
+  collect 12829 x1 quest 5087.1
+
+step Donova Snowden
+  zone map 1452
+  turnin 5087
+
+step Donova Snowden
+  when group 5121
+  zone map 1452
+  accept 5121
+
+step Innkeeper Vizzie
+  zone map 1452
+  turnin 93406
+  accept 93269
+  turnin 4809
+  accept 4810
+  turnin 969
+  accept 975
+  turnin 975
+
+step Wildkin E'ko
+  tip A repeatable quest: hand it in once, with what it asks for.
+  collect 12433 x3 anywhere optional
+  turnin 4807 direct optional
+
+step Frostmaul E'ko
+  tip A repeatable quest: hand it in once, with what it asks for.
+  collect 12436 x3 anywhere optional
+  turnin 4806 direct optional
+
+step Ice Thistle E'ko
+  tip A repeatable quest: hand it in once, with what it asks for.
+  collect 12435 x3 anywhere optional
+  turnin 4805 direct optional
+
+step Chillwind E'ko
+  tip A repeatable quest: hand it in once, with what it asks for.
+  collect 12434 x3 anywhere optional
+  turnin 4804 direct optional
+
+step Shardtooth E'ko
+  tip A repeatable quest: hand it in once, with what it asks for.
+  collect 12432 x3 anywhere optional
+  turnin 4803 direct optional
+
+step Winterfall E'ko
+  tip A repeatable quest: hand it in once, with what it asks for.
+  collect 12431 x3 anywhere optional
+  turnin 4802 direct optional
+
+step Frostsaber E'ko
+  tip A repeatable quest: hand it in once, with what it asks for.
+  collect 12430 x3 anywhere optional
+  turnin 4801 direct optional
+
+step High Chief Winterfall
+  accept 5123 item 12842 -- Drops from High Chief Winterfall
+
+step High Chief Winterfall
+  when group 5121
+  tip High Chief Winterfall is group work: elites. Grouping up is advised.
+  zone map 1452
+  kill 10738 x1 quest 5121.1
+
+step Umi Rumplesnicker
+  zone map 1452
+  turnin 3783
+  accept 977
+  turnin 92859
+
+step Shroud of the Winter Wilds
+  tip A repeatable quest: hand it in once, with what it asks for.
+  collect 281241 x5 anywhere optional
+  collect 281242 x5 anywhere optional
+  turnin 98462 direct optional
+
+step Ice Thistle Matriarch
+  tip Check the two outdoor Matriarchs on the western slope. At 55 take only level 56; at 56 the level 57s are fine too. Leave the Patriarchs and the cave alone. If you don't get both horns on this pass, skip the hunt and Umi's hand-in. Don't wait for respawns; the rest of the route doesn't need the horns.
+  collect 12367 x2 quest 977.1
+
+step Umi Rumplesnicker
+  turnin 977
+  accept 5163
+
+step Legacki
+  kill 10978 x1 quest 5163.1
+
+step Sprinkle
+  zone map 1446
+  kill 7583 x1 quest 5163.2
+
+step Quixxil
+  zone map 1449
+  kill 10977 x1 quest 5163.3
+
+step Hailspite
+  when group 97490
+  tip Halt the Hail is group work: elites. Grouping up is advised.
+  zone map 1452
+  collect 278091 x1 quest 97490.1
+
+step Umaron Stragarelm
+  when group 97490
+  zone map 1452
+  turnin 97490
+
+step Fenwick Togglespring
+  zone map 2482
+  turnin 92094
+
+step Kaylaena Springwhisper
+  turnin 92011
+  accept 92328
+  turnin 92328
+
+step Kaylaena Springwhisper
+  when group 92329
+  zone map 2482
+  accept 92329
+
+step Ghansurok
+  when group 92329
+  tip Drum Up Trouble is group work: elites. Grouping up is advised.
+  zone map 2482
+  kill 251488 x1 quest 92329.1
+
+step Kaylaena Springwhisper
+  when group 92329
+  zone map 2482
+  turnin 92329
+
+step Sebelia
+  zone map 2482
+  turnin 93269
+
+step Fayran Elthas
+  when group 93444
+  zone map 2482
+  accept 93444
+
+step Ghansurok
+  when group 93444
+  tip Bait the Beast is group work: elites. Grouping up is advised.
+  zone map 2482
+  kill 264867 x1 quest 93444.1
+  collect 274162 x1 quest 93444.2
+
+step Fayran Elthas
+  when group 93444
+  zone map 2482
+  turnin 93444
+
+step Power Wash
+  tip The reference data does not place this quest's objective: follow the quest text.
+  zone map 2482
+  accept 96301
+  complete 96301 @68.3,46.7
+
+step Power Wash
+  turnin 96301
+
+step Donova Snowden
+  zone map 1452
+  turnin 5123
+  accept 5128
+
+step Donova Snowden
+  when group 5121
+  zone map 1452
+  turnin 5121
+
+step Wynd Nightchaser
+  zone map 1452
+  accept 5244
+  turnin 5244
+  turnin 6604
+  accept 4861
+  accept 5245
+
+step Highborne Relic Fragment
+  use 12891 quest 5245.2 @50.9,41.7 map 1452
+  collect 12897 x1 quest 5245.2
+
+step Highborne Relic Fragment
+  use 12891 quest 5245.4 @52.4,41.5 map 1452
+  collect 12899 x1 quest 5245.4
+
+step Highborne Relic Fragment
+  use 12891 quest 5245.3 @53.3,43.4 map 1452
+  collect 12898 x1 quest 5245.3
+
+step Highborne Relic Fragment
+  use 12891 quest 5245.1 @55.1,43.0 map 1452
+  collect 12896 x1 quest 5245.1
+
+step Umi Rumplesnicker
+  turnin 5163
+
+step A Yeti of Your Own
+  when skill Engineering 1
+  tip The reference data does not place this quest's objective: follow the quest text.
+  zone map 1452
+  accept 8798 optional
+
+step A Yeti of Your Own
+  when skill Engineering 1
+  zone map 1452
+  turnin 8798 optional
+
+step Ranshalla
+  zone map 1452
+  accept 4901
+
+step Damaged Crate
+  turnin 4861
+  accept 4863
+  turnin 4863
+  accept 4864
+
+step Jaron's Supplies
+  collect 12525 x1 quest 4864.1
+
+step Crazed Owlbeast
+  collect 12524 x1 quest 4864.2
+
+step Jaron Stoneshaper
+  turnin 4864
+
+step Kelek Skykeeper
+  zone map 1448
+  turnin 5128
+
+step Erelas Ambersky
+  tip The flight lands in Rut'theran Village. Erelas Ambersky stands a short walk north-west of the flight master.
+  zone map 1438
+  complete 4901 @64.8,63.7 map 1452
+  turnin 4901
+  accept 4902
+
+step Tinkee Steamboil
+  zone map 1428
+  turnin 4810
+
+step Jennea Cannon
+  zone map 1453
+  accept 84399
+
+step Book
+  zone map 1452
+  collect 228136 x1 quest 84399.1
+
+step Frostsaber Provisions
+  tip A repeatable quest: hand it in once, with what it asks for.
+  collect 12622 x5 anywhere optional
+  collect 12623 x5 anywhere optional
+  turnin 4970 direct optional
+
+step Rampaging Giants
+  tip Needs Honored standing (9000) with Wintersaber Trainers; without it the quest is not offered.
+  tip A repeatable quest: hand it in once, with what it asks for.
+  turnin 5981 direct optional
+
+step Winterfall Intrusion
+  tip Needs Neutral standing (1500) with Wintersaber Trainers; without it the quest is not offered.
+  tip A repeatable quest: hand it in once, with what it asks for.
+  turnin 5201 direct optional
+
+# Written in: quests the drafter could not route and the route does not pass. Each is taken once what it follows is handed in.
+
+step Aurora Skycaller
+  zone map 1423
+  turnin 5245
+
+step Duke Nicholas Zverenhoff
+  turnin 6030
+
+step Plagued Hatchlings
+  tip For Scholomance: taken here because the route passes its giver. Leave it if you will not run the dungeon.
+  accept 5529 optional
+
+step Argent Officer Pureheart
+  tip From Southshore, ride north up the road through Alterac to Chillwind Camp.
+  zone map 1422
+  turnin 6028
+
+step Barov Family Fortune
+  tip For Scholomance: taken here because the route passes its giver. Leave it if you will not run the dungeon.
+  accept 5343 optional
+
+step Jennea Cannon
+  zone map 1453
+  turnin 84399
+
+# Loose ends: quests taken in an earlier guide and handed in in this one, once more, for whoever skipped the step.
+
+step The New Springs
+  when onquest 980
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1452
+  turnin 980 optional
+
+step It's a Secret to Everybody
+  when onquest 3908
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1452
+  turnin 3908 optional
+
+step A Shaw Deal
+  when onquest 96529
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1453
+  turnin 96529 optional

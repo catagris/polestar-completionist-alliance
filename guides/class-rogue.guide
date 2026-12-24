@@ -8,8 +8,8 @@ zone Durotar
 why Every Rogue class quest from level 10 on, in level order. The earlier ones are in the starting zone guides.
 reward text What the Rogue quests give, quest by quest: abilities, forms, pets, totems or gear.
 # Generated from the reference data: change the planner, not this file.
-# Routed 26 quests; estimated level at the end 16.6 (heuristic XP).
-# Skipped: 7 prerequisite N not in this route; 3 exclusive with N; 1 objective N (item N) outside the zones.
+# Routed 25 quests; estimated level at the end 15.8 (heuristic XP).
+# Skipped: 7 prerequisite N not in this route; 3 exclusive with N; 1 exclusive with N (done).
 
 step Keryn Sylvius
   zone map 1429
@@ -27,6 +27,9 @@ step Defias Dockmaster
 step Master Mathias Shaw
   zone map 1453
   turnin 2206 only Rogue
+
+step Buy Leaded Vial
+  buy 3372 x1 nearest -- for The Touch of Zanzil
 
 step Level 20
   level 20
@@ -78,82 +81,50 @@ step Doc Mixilpixil
 step Doc Mixilpixil
   accept 2609 only Rogue
 
-step Bernard Gump
-  collect 3421 x1 quest 2609.1 only Rogue
-
-step Keldric Boucher
-  collect 3372 x1 quest 2609.2 only Rogue
-
-step Spool of Light Chartreuse Silk Thread
-  collect 8431 x1 quest 2609.4 only Rogue
-
 step XT:4
   zone map 1442
   collect 4371 x1 quest 2609.3 only Rogue
+
+step Spool of Light Chartreuse Silk Thread
+  zone map 1453
+  collect 8431 x1 quest 2609.4 only Rogue
+
+step Bernard Gump
+  collect 3421 x1 quest 2609.1 only Rogue
+
+step Doc Mixilpixil
+  turnin 2609 only Rogue
+
+step Hogral Bakkan
+  zone map 1426
+  accept 2218 only Rogue
+
+step Erion Shadewhisper
+  only Rogue,Human,NightElf,Skyborne
+  zone map 1438
+  accept 2259 optional only Human,NightElf,Skyborne
+
+step Erion Shadewhisper
+  only Rogue,Human,NightElf,Skyborne
+  when onquest 2259
+  zone map 1457
+  turnin 2259 optional only Human,NightElf,Skyborne
 
 step To Hulfdan!
   only Rogue,Human,Dwarf,Gnome,Skyborne
   zone map 1426
   accept 2299 optional only Human,Dwarf,Gnome,Skyborne
 
-step To Hulfdan!
-  only Rogue,Human,Dwarf,Gnome,Skyborne
-  when onquest 2299
-  zone map 1455
-  turnin 2299 optional only Human,Dwarf,Gnome,Skyborne
-
-step Veenix
-  when onquest 78261
-  zone map 1442
-  accept 78270 only Rogue
-
-step Venture Co. Operator
-  when onquest 78261
-  zone map 1442
-  collect 210187 x1 quest 78270.1 only Rogue
-
-step Veenix
-  when onquest 78261
-  zone map 1442
-  turnin 78270 only Rogue
-
-step Jannok Breezesong
-  zone map 1438
-  accept 2241 only Rogue
-  accept 2259 only Human,NightElf,Skyborne
-
-step Syurna
-  zone map 1457
-  turnin 2241 only Rogue
-  accept 2242 only Rogue
-  turnin 2259 only Human,NightElf,Skyborne
-
-step Sethir the Ancient
-  zone map 1438
-  collect 7737 x1 quest 2242.1 only Rogue
-
-step Syurna
-  zone map 1457
-  turnin 2242 only Rogue
-
-step Hogral Bakkan
-  zone map 1426
-  accept 2218 only Rogue
-
 step Hulfdan Blackbeard
   zone map 1455
   turnin 2218 only Rogue
   accept 2238 only Rogue
 
-step Level 24
-  level 24
-
-step The Manor, Ravenholdt
-  only Rogue
-  tip A class quest, done from the quest text: the reference data does not route it.
-  zone map 1416
-  accept 6681 optional
-  complete 6681 @84.5,80.3 optional
+step To Hulfdan!
+  only Rogue,Human,Dwarf,Gnome,Skyborne
+  when onquest 2299
+  zone map 1455
+  turnin 2299 optional only Human,Dwarf,Gnome,Skyborne
 
 step Kingly Shakedown
   only Rogue
@@ -163,12 +134,22 @@ step Kingly Shakedown
   accept 2298 optional
 
 step Onin MacHammar
-  zone map 1455
+  zone map 1426
   turnin 2238 only Rogue
   accept 2239 only Rogue
 
 step Hulfdan Blackbeard
+  zone map 1455
   turnin 2239 only Rogue
+
+step Veenix
+  when onquest 78261
+  zone map 1442
+  accept 78270 only Rogue
+
+step Venture Co. Operator
+  when onquest 78261
+  collect 210187 x1 quest 78270.1 only Rogue
 
 step Level 50
   level 50
@@ -177,8 +158,89 @@ step Osborne the Night Man
   zone map 1453
   accept 8233 npc 918 only Rogue
 
-step Doc Mixilpixil
-  turnin 2609 only Rogue
+step Lord Jorach Ravenholdt
+  zone map 1416
+  turnin 8233 only Rogue
+
+step Best Laid Plans
+  only Rogue
+  when turnedin 80411
+  zone map 1416
+  accept 80453 optional
+
+step Fahrad
+  zone map 1416
+  accept 98529 only Rogue
+  turnin 98529 only Rogue
+
+step Best Laid Plans
+  only Rogue
+  when onquest 80453
+  zone map 1416
+  turnin 80453 optional
+
+step Lord Jorach Ravenholdt
+  zone map 1455
+  accept 8234 only Rogue
+
+step One Last Drop
+  only Rogue
+  when turnedin 80453
+  zone map 1416
+  accept 80454 optional
+
+step One Last Drop
+  only Rogue
+  when onquest 80454
+  zone map 1421
+  turnin 80454 optional
+
+step Biding Our Time
+  only Rogue
+  when turnedin 80454
+  zone map 1421
+  accept 80455 optional
+
+step Timbermaw Shaman
+  zone map 1447
+  collect 19775 x1 quest 8234.1 only Rogue
+
+step Archmage Xylem
+  turnin 8234 only Rogue
+
+step Archmage Xylem
+  zone map 1455
+  accept 8235 only Rogue
+
+step Forest Ooze
+  collect 20023 x10 quest 8235.1 only Rogue
+
+step Archmage Xylem
+  turnin 8235 only Rogue
+
+step Veenix
+  when onquest 78261
+  turnin 78270 only Rogue
+
+step Jannok Breezesong
+  zone map 1438
+  accept 2241 only Rogue
+
+step Syurna
+  zone map 1457
+  turnin 2241 only Rogue
+  accept 2242 only Rogue
+
+step Sethir the Ancient
+  zone map 1438
+  collect 7737 x1 quest 2242.1 only Rogue
+
+step Syurna
+  zone map 1457
+  turnin 2242 only Rogue
+
+step Renzik "The Shiv"
+  zone map 1453
   accept 2281 only Rogue
 
 step Kingly Shakedown
@@ -198,27 +260,23 @@ step Lucius's Lockbox
 step Lucius
   turnin 2282 only Rogue
 
-step Fahrad
-  zone map 1416
-  accept 80453 only Rogue
-  accept 80526 only Rogue
-  turnin 80526 only Rogue
-  turnin 80453 only Rogue
-  accept 80454 only Rogue
-  turnin 8233 only Rogue
-  accept 8234 only Rogue
-
-step The Talisman of Kazdor
+step The Manor, Ravenholdt
   only Rogue
   zone map 1416
-  accept 80411 optional
+  accept 6681 optional
   tip A class quest, done from the quest text: the reference data does not route it.
-  complete 80411 @84.5,80.3 optional
+  complete 6681 @84.5,80.3 optional
 
 step The Manor, Ravenholdt
   only Rogue
   zone map 1416
   turnin 6681 optional
+
+step Biding Our Time
+  only Rogue
+  when onquest 80455
+  zone map 1416
+  turnin 80455 optional
 
 step Syndicate Emblems
   only Rogue
@@ -227,10 +285,41 @@ step Syndicate Emblems
   collect 17124 x1 anywhere optional
   turnin 6701 direct optional
 
-step The Talisman of Kazdor
+step Syndicate Sabotage
   only Rogue
   zone map 1416
-  turnin 80411 optional
+  accept 96779 optional
+  tip A class quest, done from the quest text: the reference data does not route it.
+  complete 96779 @84.9,80.4 optional
+
+step Syndicate Sabotage
+  only Rogue
+  zone map 1416
+  turnin 96779 optional
+
+step What's the Big Idea?
+  only Rogue
+  zone map 1416
+  accept 96781 optional
+  tip A class quest, done from the quest text: the reference data does not route it.
+  complete 96781 @84.9,80.4 optional
+
+step What's the Big Idea?
+  only Rogue
+  zone map 1416
+  turnin 96781 optional
+
+step Covert Extraction
+  only Rogue
+  zone map 1416
+  accept 96782 optional
+  tip A class quest, done from the quest text: the reference data does not route it.
+  complete 96782 @84.9,80.4 optional
+
+step Covert Extraction
+  only Rogue
+  zone map 1416
+  turnin 96782 optional
 
 step A Way In
   only Rogue
@@ -259,9 +348,19 @@ step Ain't No Telling
   tip A class quest, done from the quest text: the reference data does not route it.
   complete 96785 @26.8,64.4 optional
 
+step Level 58
+  zone map 1417
+  level 58
+
+step Geologist Larksbane
+  when turnedin 8315
+  zone map 1451
+  accept 8378 only Rogue
+  turnin 8378 only Rogue
+
 step Ain't No Telling
   only Rogue
-  zone map 1417
+  zone map 1451
   turnin 96785 optional
 
 step The Syndicate Sting
@@ -271,97 +370,24 @@ step The Syndicate Sting
   tip A class quest, done from the quest text: the reference data does not route it.
   complete 96786 @26.8,64.4 optional
 
-step What's the Big Idea?
-  only Rogue
-  zone map 1416
-  accept 96781 optional
-  tip A class quest, done from the quest text: the reference data does not route it.
-  complete 96781 @84.9,80.4 optional
-
 step The Syndicate Sting
   only Rogue
-  zone map 1416
+  zone map 1417
   turnin 96786 optional
-
-step Syndicate Sabotage
-  only Rogue
-  zone map 1416
-  accept 96779 optional
-  tip A class quest, done from the quest text: the reference data does not route it.
-  complete 96779 @84.9,80.4 optional
-
-step What's the Big Idea?
-  only Rogue
-  zone map 1416
-  turnin 96781 optional
-
-step Covert Extraction
-  only Rogue
-  zone map 1416
-  accept 96782 optional
-  tip A class quest, done from the quest text: the reference data does not route it.
-  complete 96782 @84.9,80.4 optional
-
-step Timbermaw Shaman
-  zone map 1447
-  collect 19775 x1 quest 8234.1 only Rogue
-
-step Level 58
-  level 58
-
-step Deliana
-  zone map 1426
-  accept 84152 only Rogue
-
-step Winterspring Blood Sample
-  zone map 1452
-  collect 21928 x15 quest 84152.1 only Rogue
-
-step Shadowcraft Bracers
-  zone map 1422
-  collect 16710 x1 quest 84152.2 only Rogue
-
-step Deliana
-  zone map 1426
-  turnin 84152 only Rogue
-
-step Geologist Larksbane
-  when turnedin 8315
-  zone map 1451
-  accept 8378 only Rogue
-  turnin 8378 only Rogue
-
-step Archmage Xylem
-  zone map 1451
-  turnin 8234 only Rogue
-  accept 8235 only Rogue
-
-step Forest Ooze
-  collect 20023 x10 quest 8235.1 only Rogue
-
-step Archmage Xylem
-  turnin 8235 only Rogue
-
-step Dead Drop
-  zone map 1421
-  turnin 80454 only Rogue
-  accept 80455 only Rogue
-
-step Fahrad
-  zone map 1416
-  turnin 80455 only Rogue
 
 # Written in: quests the drafter could not route. Each is taken once what it follows is handed in.
 
-step Covert Extraction
+step An Earnest Proposition
   only Rogue
-  zone map 1416
-  turnin 96782 optional
+  zone map 1455
+  accept 84152 optional
+  tip A class quest, done from the quest text: the reference data does not route it.
+  complete 84152 @43.6,52.6 optional
 
-step Syndicate Sabotage
+step An Earnest Proposition
   only Rogue
-  zone map 1416
-  turnin 96779 optional
+  zone map 1455
+  turnin 84152 optional
 
 step Erion's Behest
   only Rogue

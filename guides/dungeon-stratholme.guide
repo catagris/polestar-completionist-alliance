@@ -1,5 +1,5 @@
 guide completionist-alliance/dungeon-stratholme
-title Stratholme, part 1 of 2
+title Stratholme, part 1 of 3
 faction Alliance
 category Dungeons
 folder Completionist dungeons and raids
@@ -14,17 +14,6 @@ step An Earnest Proposition
   zone map 1455
   accept 84154
 
-step An Earnest Proposition
-  only Warrior
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1455
-  complete 84154 @58.07,29.54
-
-step An Earnest Proposition
-  only Warrior
-  zone map 1455
-  turnin 84154
-
 step Deliana
   only Druid
   zone map 1455
@@ -35,10 +24,6 @@ step Deliana
   zone map 1455
   accept 97447
 
-step A Supernatural Device
-  zone map 1455
-  accept 8922
-
 step Deliana
   only Hunter
   zone map 1455
@@ -48,17 +33,6 @@ step An Earnest Proposition
   only Mage
   zone map 1455
   accept 84149
-
-step An Earnest Proposition
-  only Mage
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1455
-  complete 84149 @58.07,29.54
-
-step An Earnest Proposition
-  only Mage
-  zone map 1455
-  turnin 84149
 
 step Deliana
   only Paladin
@@ -76,33 +50,31 @@ step Collection of Goods
   zone map 1453
   accept 7642 optional
 
-step Collection of Goods
-  only Paladin,Human,Dwarf
-  when onquest 7642
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1453
-  complete 7642 @59.7,33.8 optional
-
-step Collection of Goods
-  only Paladin,Human,Dwarf
-  when onquest 7642
-  zone map 1453
-  turnin 7642 optional
-
-step Getting there
-  zone map 1423
-  note The entrance is in Eastern Plaguelands: the arrow leads to it.
-
 step Pip Quickwit, At Your Service!
-  accept 5047 @26.3,18.3
+  zone map 1423
+  accept 5047 @26.6,10.6
 
 step Pip Quickwit, At Your Service!
   zone map 1452
   turnin 5047
 
+step Sweet Serenity
+  when available 5305
+  tip One of several exclusive quests; the route takes Snakestone of the Shadow Huntress (5306). This one shows for a character the game offers it to instead.
+  when skill Blacksmithing 250
+  zone map 1452
+  accept 5305 optional
+
+step Corruption
+  when available 5307
+  tip One of several exclusive quests; the route takes Sweet Serenity (5305). This one shows for a character the game offers it to instead.
+  when skill Blacksmithing 250
+  zone map 1452
+  accept 5307 optional
+
 step The Matron Protectorate
   zone map 1423
-  accept 5160 @26.3,18.3
+  accept 5160 @26.6,10.6
 
 step The Matron Protectorate
   zone map 1452
@@ -127,6 +99,12 @@ step Catalogue of the Wayward
 step Catalogue of the Wayward
   turnin 5164
 
+step An Earnest Proposition
+  only Warrior
+  tip The arrow leads to one of the places where what this quest asks for is found.
+  zone map 1452
+  complete 84154 @56.3,13
+
 step Doctor Theolen Krastinov, the Butcher
   when turnedin 5383
   zone map 1422
@@ -134,9 +112,9 @@ step Doctor Theolen Krastinov, the Butcher
 
 step Doctor Theolen Krastinov, the Butcher
   when turnedin 5383
-  tip The reference data does not place this quest's objective: follow the quest text.
+  tip The reference data does not place this objective: it is inside Scholomance, and the arrow leads to the entrance.
   zone map 1422
-  complete 5382 @70.22,73.71
+  complete 5382 @69.9,74
 
 step Doctor Theolen Krastinov, the Butcher
   when turnedin 5383
@@ -150,9 +128,9 @@ step Krastinov's Bag of Horrors
 
 step Krastinov's Bag of Horrors
   when turnedin 5382
-  tip The reference data does not place this quest's objective: follow the quest text.
+  tip The reference data does not place this objective: it is inside Scholomance, and the arrow leads to the entrance.
   zone map 1422
-  complete 5515 @70.22,73.71
+  complete 5515 @69.9,74
 
 step Krastinov's Bag of Horrors
   when turnedin 5382
@@ -166,9 +144,9 @@ step Kirtonos the Herald
 
 step Kirtonos the Herald
   when turnedin 5515
-  tip The reference data does not place this quest's objective: follow the quest text.
+  tip The reference data does not place this objective: it is inside Scholomance, and the arrow leads to the entrance.
   zone map 1422
-  complete 5384 @70.22,73.71
+  complete 5384 @69.9,74
 
 step Kirtonos the Herald
   when turnedin 5515
@@ -219,11 +197,6 @@ step Leonid Barthalomew the Revered
   zone map 1423
   accept 5463
 
-step Orthas
-  only Paladin
-  zone map 1423
-  accept 84330
-
 step Smokey LaRue
   zone map 1423
   accept 5214
@@ -235,56 +208,69 @@ step Artist Renfray
 step Catalogue of the Wayward
   accept 5166
 
-step Lilith the Lithe
-  zone map 1452
-  accept 5305
-
 step Malyfous's Catalogue
+  zone map 1452
   accept 5063
   accept 5067
   accept 5068
 
-step Seril Scourgebane
-  accept 5307
+step Sweet Serenity
+  when onquest 5305
+  tip The reference data does not place this objective: it is inside Stratholme, and the arrow leads to the entrance.
+  zone map 1423
+  complete 5305 @26.6,10.6 optional
+
+step Sweet Serenity
+  when onquest 5305
+  zone map 1452
+  turnin 5305 optional
+
+step Corruption
+  when onquest 5307
+  tip The reference data does not place this objective: it is inside Stratholme, and the arrow leads to the entrance.
+  zone map 1423
+  complete 5307 @26.6,10.6 optional
+
+step Corruption
+  when onquest 5307
+  zone map 1452
+  turnin 5307 optional
+
+step Enter Stratholme
+  tip The entrance is in Eastern Plaguelands: the arrow leads to it.
+  zone map 1423
+  enter "Stratholme" @26.6,10.6
 
 step Inside Stratholme
-  zone map 1423
-  accept 5122 @26.3,18.3
-  collect 21514 @26.3,18.3
-  complete 5063 @26.3,18.3
-  complete 5067 @26.3,18.3
-  complete 5068 @26.3,18.3
-  complete 5122 @26.3,18.3
-  turnin 5122 @26.3,18.3
-  complete 5166 @26.3,18.3
-  complete 5212 @26.3,18.3
-  complete 5214 @26.3,18.3
-  complete 5243 @26.3,18.3
-  complete 5251 @26.3,18.3
-  complete 5282 @26.3,18.3
-  complete 5305 @26.3,18.3
-  complete 5307 @26.3,18.3
-  complete 5848 @26.3,18.3
-
-step Inside Stratholme
-  only Paladin
-  zone map 1423
-  complete 84330 @26.3,18.3
+  accept 5122 @26.6,10.6
+  collect 21514 @26.6,10.6
+  complete 5063 @26.6,10.6
+  complete 5067 @26.6,10.6
+  complete 5068 @26.6,10.6
+  complete 5122 @26.6,10.6
+  turnin 5122 @26.6,10.6
+  complete 5166 @26.6,10.6
+  complete 5212 @26.6,10.6
+  complete 5214 @26.6,10.6
+  complete 5243 @26.6,10.6
+  complete 5251 @26.6,10.6
+  complete 5282 @26.6,10.6
+  complete 5848 @26.6,10.6
 
 step Inside Stratholme
   when turnedin 5462
   zone map 1423
-  turnin 5463 @26.3,18.3
+  turnin 5463 @26.6,10.6
 
 step Inside Stratholme
   only Druid
   zone map 1423
-  complete 84147 @26.3,18.3
+  complete 84147 @26.6,10.6
 
 step Inside Stratholme
   only Shaman
   zone map 1423
-  complete 97447 @26.3,18.3
+  complete 97447 @26.6,10.6
 
 step Betina Bigglezink
   zone map 1423
@@ -299,13 +285,7 @@ step Egan
 step Leonid Barthalomew the Revered
   turnin 5243
 
-step Rotting Dwarf Corpse
-  only Paladin
-  zone map 1423
-  turnin 84330
-
 step Smokey LaRue
-  zone map 1423
   turnin 5214
 
 step Tirion Fordring
@@ -341,6 +321,7 @@ step In Dreams
 
 step In Dreams
   when onquest 5944
+  tip The arrow leads to one of the places where this can be done.
   zone map 1422
   complete 5944 @53.9,24.3
 
@@ -349,17 +330,11 @@ step In Dreams
   zone map 1422
   turnin 5944
 
-step Lilith the Lithe
-  zone map 1452
-  turnin 5305
-
 step Malyfous Darkhammer
+  zone map 1452
   turnin 5063
   turnin 5067
   turnin 5068
-
-step Seril Scourgebane
-  turnin 5307
 
 step Level 60
   zone map 1434
@@ -370,140 +345,72 @@ step Pix Xizzix
 
 step Inside Stratholme
   zone map 1423
-  complete 96087 @26.3,18.3
+  complete 96087 @26.6,10.6
 
 step Pix Xizzix
   zone map 1434
   turnin 96087
 
-step A Supernatural Device
-  zone map 1446
-  turnin 8922
-
-step The Ectoplasmic Distiller
-  accept 8921
-
 step Inside Stratholme
   zone map 1423
   accept 8829 item 21514
-  complete 8829 @26.3,18.3
+  complete 8829 @26.6,10.6
 
 step Aurel Goldleaf
   zone map 1451
   turnin 8829
 
-step The Ectoplasmic Distiller
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1446
-  complete 8921 @52.47,27.23
+step The Right Piece of Lord Valthalak's Amulet
+  only Priest,Mage
+  when turnedin 8985
+  zone map 1427
+  accept 8991 optional
 
-step The Ectoplasmic Distiller
-  turnin 8921
+step The Right Piece of Lord Valthalak's Amulet
+  only Priest,Mage
+  when onquest 8991
+  tip The reference data does not place this objective: it is inside Stratholme, and the arrow leads to the entrance.
+  zone map 1423
+  complete 8991 @26.6,10.6 optional
 
-step Hunting for Ectoplasm
-  accept 8924
+step The Right Piece of Lord Valthalak's Amulet
+  only Priest,Mage
+  when onquest 8991
+  zone map 1427
+  turnin 8991 optional
 
-step Hunting for Ectoplasm
-  tip The reference data does not place this quest's objective: follow the quest text.
-  complete 8924 @52.47,27.23
+step The Left Piece of Lord Valthalak's Amulet
+  only Hunter,Rogue
+  when turnedin 8962
+  zone map 1427
+  accept 8968 optional
 
-step Hunting for Ectoplasm
-  turnin 8924
+step The Left Piece of Lord Valthalak's Amulet
+  only Hunter,Rogue
+  when onquest 8968
+  tip The reference data does not place this objective: it is inside Stratholme, and the arrow leads to the entrance.
+  zone map 1423
+  complete 8968 @26.6,10.6 optional
 
-step A Portable Power Source
-  accept 8925
-
-step A Portable Power Source
-  tip The reference data does not place this quest's objective: follow the quest text.
-  complete 8925 @52.47,27.23
-
-step A Portable Power Source
-  turnin 8925
-
-step A Shifty Merchant
-  accept 8928
-
-step A Shifty Merchant
-  tip The reference data does not place this quest's objective: follow the quest text.
-  complete 8928 @52.47,27.23
-
-step A Shifty Merchant
-  turnin 8928
-
-step Return to Deliana
-  accept 8977
+step The Left Piece of Lord Valthalak's Amulet
+  only Hunter,Rogue
+  when onquest 8968
+  zone map 1427
+  turnin 8968 optional
 
 step Anthion Harmon
   zone map 1423
   accept 8945
 
-step Betina Bigglezink
-  accept 5213
-
-step Inside Stratholme, again
-  accept 5125 @26.3,18.3
-  collect 13250 @26.3,18.3
-  accept 5262 item 13250
-  turnin 5125 @26.3,18.3
-  complete 5213 @26.3,18.3
-  complete 8945 @26.3,18.3
-  turnin 8945 @26.3,18.3
-
-step Inside Stratholme
-  when turnedin 5463
+step Proof of Life
+  tip The giver stands inside the instance: the arrow leads to its entrance.
   zone map 1423
-  accept 5464 @26.3,18.3
-
-step Inside Stratholme
-  only Hunter
-  zone map 1423
-  complete 84148 @26.3,18.3
-
-step Betina Bigglezink
-  zone map 1423
-  turnin 5213
-
-step Duke Nicholas Zverenhoff
-  turnin 5262
-
-step Leonid Barthalomew the Revered
-  when turnedin 5463
-  zone map 1423
-  turnin 5464
-
-step Duke Nicholas Zverenhoff
-  zone map 1423
-  accept 5263
-
-step Inside Stratholme, again
-  complete 5263 @26.3,18.3
-
-step Inside Stratholme
-  only Paladin
-  zone map 1423
-  complete 84150 @26.3,18.3
-
-step Duke Nicholas Zverenhoff
-  zone map 1423
-  turnin 5263
-
-step Lord Maxwell Tyrosus
-  accept 5264
-
-step Lord Maxwell Tyrosus
-  when onquest 5264
-  zone map 1423
-  turnin 5264
-
-step Inside Stratholme
-  only Priest
-  zone map 1423
-  complete 84151 @26.3,18.3
+  accept 8946 @26.6,10.6
 
 step Proof of Life
-  tip The reference data has no giver for this quest: it is handed in here once the game offers it.
+  when onquest 8946
   zone map 1423
-  turnin 8946 direct @26.1,11.3 map 1423
+  turnin 8946
 
 step Anthion's Strange Request
   when turnedin 8946
@@ -521,6 +428,95 @@ step Anthion's Strange Request
   zone map 1423
   turnin 8947
 
+step Betina Bigglezink
+  zone map 1423
+  accept 5213
+
+step Inside Stratholme, again
+  accept 5125 @26.6,10.6
+  collect 13250 @26.6,10.6
+  accept 5262 item 13250
+  turnin 5125 @26.6,10.6
+  complete 5213 @26.6,10.6
+  complete 8945 @26.6,10.6
+  turnin 8945 @26.6,10.6
+
+step Inside Stratholme
+  when turnedin 5463
+  zone map 1423
+  accept 5464 @26.6,10.6
+
+step Inside Stratholme
+  only Hunter
+  zone map 1423
+  complete 84148 @26.6,10.6
+
+step Betina Bigglezink
+  zone map 1423
+  turnin 5213
+
+step Duke Nicholas Zverenhoff
+  turnin 5262
+
+step Leonid Barthalomew the Revered
+  when turnedin 5463
+  zone map 1423
+  turnin 5464
+
+step An Earnest Proposition
+  only Mage
+  tip The arrow leads to one of the places where what this quest asks for is found.
+  zone map 1452
+  complete 84149 @56.3,13
+
+step Duke Nicholas Zverenhoff
+  zone map 1423
+  accept 5263
+
+step Inside Stratholme, again
+  complete 5263 @26.6,10.6
+
+step Inside Stratholme
+  only Paladin
+  zone map 1423
+  complete 84150 @26.6,10.6
+
+step Duke Nicholas Zverenhoff
+  zone map 1423
+  turnin 5263
+
+step Lord Maxwell Tyrosus
+  accept 5264
+
+step Lord Maxwell Tyrosus
+  when onquest 5264
+  zone map 1423
+  turnin 5264
+
+step Inside Stratholme
+  only Priest
+  zone map 1423
+  complete 84151 @26.6,10.6
+
+step A Wee Bit O' Necromancy
+  only Paladin
+  when turnedin 84319
+  zone map 1423
+  accept 84330 optional
+
+step A Wee Bit O' Necromancy
+  only Paladin
+  when onquest 84330
+  tip The reference data does not place this objective: it is inside Stratholme, and the arrow leads to the entrance.
+  zone map 1423
+  complete 84330 @26.6,10.6 optional
+
+step A Wee Bit O' Necromancy
+  only Paladin
+  when onquest 84330
+  zone map 1423
+  turnin 84330 optional
+
 step The Argent Hold
   when turnedin 5264
   zone map 1423
@@ -531,43 +527,23 @@ step The Argent Hold
   zone map 1423
   turnin 5265
 
-step The Left Piece of Lord Valthalak's Amulet
-  only Hunter,Rogue
-  when turnedin 8962
-  zone map 1427
-  accept 8968 optional
+step Farwhisper the Elder
+  tip The giver stands inside the instance: the arrow leads to its entrance.
+  zone map 1423
+  accept 8727 @26.6,10.6
 
-step The Left Piece of Lord Valthalak's Amulet
-  only Hunter,Rogue
-  when onquest 8968
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1427
-  complete 8968 @39.8,96.5 optional
+step Farwhisper the Elder
+  when onquest 8727
+  tip The hand-in is inside the instance: the arrow leads to its entrance.
+  zone map 1423
+  turnin 8727 @26.6,10.6
 
-step The Left Piece of Lord Valthalak's Amulet
-  only Hunter,Rogue
-  when onquest 8968
-  zone map 1427
-  turnin 8968 optional
-
-step The Right Piece of Lord Valthalak's Amulet
-  only Priest,Mage
-  when turnedin 8985
-  zone map 1427
-  accept 8991 optional
-
-step The Right Piece of Lord Valthalak's Amulet
-  only Priest,Mage
-  when onquest 8991
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1427
-  complete 8991 @39.8,96.5 optional
-
-step The Right Piece of Lord Valthalak's Amulet
-  only Priest,Mage
-  when onquest 8991
-  zone map 1427
-  turnin 8991 optional
+step Collection of Goods
+  only Paladin,Human,Dwarf
+  when onquest 7642
+  tip The objective is inside Dire Maul: the arrow leads to its entrance.
+  zone map 1444
+  complete 7642 @62.3,25.5 optional
 
 # Loose ends: quests taken in an earlier guide and handed in in this one, once more, for whoever skipped the step.
 
@@ -600,15 +576,3 @@ step The Restless Souls
   tip Still in your log from an earlier guide: hand it in now.
   zone map 1423
   turnin 5282 optional
-
-step Of Love and Family
-  when onquest 5848
-  tip Still in your log from an earlier guide: hand it in now.
-  zone map 1422
-  turnin 5848 optional
-
-step A Wee Bit O' Necromancy
-  when onquest 84330
-  tip Still in your log from an earlier guide: hand it in now.
-  zone map 1423
-  turnin 84330 optional

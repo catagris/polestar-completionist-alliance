@@ -1,0 +1,137 @@
+guide completionist-alliance/dungeon-blackrock-spire-3
+title Blackrock Spire, part 3 of 3
+faction Alliance
+category Dungeons
+folder Completionist dungeons and raids
+levels 58-60
+zone Searing Gorge
+next completionist-alliance/dungeon-dire-maul
+pitch Blackrock Spire, in Searing Gorge.
+why Every Alliance quest of Blackrock Spire: the chains that lead to it, the pick-ups before the run and the hand-ins after it.
+
+step Return to Deliana
+  zone map 1455
+  turnin 8977
+
+step Just Compensation
+  only Druid
+  zone map 1455
+  accept 84163
+
+step Just Compensation
+  only Druid
+  tip The reference data does not place this quest's objective: follow the quest text.
+  zone map 1455
+  complete 84163 @43.56,52.65
+
+step Just Compensation
+  only Druid
+  zone map 1455
+  turnin 84163
+
+step Deliana
+  only Hunter
+  zone map 1455
+  accept 84164
+
+step Deliana
+  only Rogue
+  zone map 1455
+  accept 84168
+
+step Deliana
+  only Warrior
+  zone map 1455
+  accept 84170
+
+step Deliana
+  only Shaman
+  zone map 1455
+  accept 97448
+
+step Just Compensation
+  only Mage
+  zone map 1455
+  accept 84165
+
+step Just Compensation
+  only Mage
+  tip The reference data does not place this quest's objective: follow the quest text.
+  zone map 1455
+  complete 84165 @43.56,52.65
+
+step Just Compensation
+  only Mage
+  zone map 1455
+  turnin 84165
+
+step Just Compensation
+  only Paladin
+  zone map 1455
+  accept 84166
+
+step Deliana
+  only Priest
+  zone map 1455
+  accept 84167
+
+step Inside Blackrock Spire
+  only Hunter
+  zone map 1427
+  complete 84164 @34.8,85.3
+
+step Inside Blackrock Spire
+  only Rogue
+  zone map 1427
+  complete 84168 @34.8,85.3
+
+step Inside Blackrock Spire
+  only Warrior
+  zone map 1427
+  complete 84170 @34.8,85.3
+
+step Inside Blackrock Spire
+  only Shaman
+  zone map 1427
+  complete 97448 @34.8,85.3
+
+step Just Compensation
+  only Paladin
+  tip The reference data does not place this objective: it is inside Stratholme, and the arrow leads to the entrance.
+  zone map 1423
+  complete 84166 @26.6,10.6
+
+step Inside Blackrock Spire
+  only Priest
+  zone map 1427
+  complete 84167 @34.8,85.3
+
+step Deliana
+  only Hunter
+  zone map 1455
+  turnin 84164
+
+step Deliana
+  only Rogue
+  zone map 1455
+  turnin 84168
+
+step Deliana
+  only Warrior
+  zone map 1455
+  turnin 84170
+
+step Deliana
+  only Shaman
+  zone map 1455
+  turnin 97448
+
+step Just Compensation
+  only Paladin
+  zone map 1455
+  turnin 84166
+
+step Deliana
+  only Priest
+  zone map 1455
+  turnin 84167

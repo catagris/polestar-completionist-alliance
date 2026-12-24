@@ -8,7 +8,7 @@ zone Western Plaguelands
 pitch Skeleton Key: Opens Scholomance's gate; one key opens it for the group.
 why Opens Scholomance's gate; one key opens it for the group.
 # Generated from the reference data: change the planner, not this file.
-# Routed 9 quests; estimated level at the end 50.3 (heuristic XP, class quests not counted).
+# Routed 9 quests; estimated level at the end 50.4 (heuristic XP, class quests not counted).
 # Skipped: 2 exclusive with N.
 
 step Crier Goodman
@@ -33,6 +33,7 @@ step The Scourge Cauldrons
   accept 5215
 
 step Andorhal Tower One
+  tip Careful: Skeletal Warlords and Flesh Golems (57, elites) walk Andorhal's streets, and the Fallen Hero of the Horde (59, elite) wanders between Andorhal and Northridge: keep to the towers at the town's edge and let them pass.
   kill 10902 x1 quest 5097.1
 
 step Andorhal Tower Two
@@ -62,7 +63,7 @@ step The Scourge Cauldrons
   zone map 1422
   turnin 5215
 
-step Skeletal Terror
+step Skeletal Executioner
   collect 14619 x15 quest 5537.1
 
 step Alchemist Arbington
@@ -71,9 +72,9 @@ step Alchemist Arbington
 
 step Alas, Andorhal
   when onquest 211
-  tip The reference data does not place this quest's objective: follow the quest text.
+  tip The arrow leads to one of the places where what this quest asks for is found.
   zone map 1422
-  complete 211 @42.7,84.0
+  complete 211 @45.3,69.2
 
 step Alas, Andorhal
   when onquest 211

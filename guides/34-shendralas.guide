@@ -1,0 +1,390 @@
+guide completionist-alliance/34-shendralas
+title 34 Shen'dralas
+faction Alliance
+levels 41-45
+category Leveling
+folder Completionist 31-40
+zone Shen'dralas
+next completionist-alliance/dungeon-razorfen-downs
+pitch On along the line: Shen'dralas, quests of level 41 to 45.
+# Generated from the reference data: change the planner, not this file.
+# Routed 11 quests; estimated level at the end 41.4 (heuristic XP, class quests not counted).
+
+step Librarian Mae Paledust
+  when complete 1050
+  zone map 1455
+  turnin 1050
+
+step Aeonas the Vindicated
+  only Paladin
+  when onquest 79970
+  tip The arrow leads to one of the places where this can be done.
+  zone map 1453
+  complete 79970 @48.6,49.1 optional
+
+step Aeonas the Vindicated
+  only Paladin
+  when onquest 79970
+  zone map 1453
+  turnin 79970 optional
+
+step Shen'dralar Pylon
+  zone map 2652
+  accept 92914 object 577959
+
+step Mordent Evenshade
+  complete 92914 @43.6,34.3 map 2652
+  turnin 92914
+  accept 96010
+
+step Pylon Shard
+  zone map 1443
+  collect 255656 x1 quest 96010.1
+
+step Pylon Shard
+  collect 255657 x1 quest 96010.2
+
+step Mordent Evenshade
+  tip Each pylon is repaired with the Pile of Pylon Parts that comes with the quest; a repair uses four Coalesced Mana Crystals, gathered from the Unstable Mana Rifts with the Mana Sieve. The Decrepit Pylon Protectors only guard the pylons: killing them is no part of it. Pull the nearest one away and repair from the west side.
+  zone map 2652
+  turnin 96010
+  accept 96018
+
+step Mana Sieve
+  collect 255662 x1 quest 96018.1
+
+step Shen'dralar Pylon and Decrepit Pylon Protector
+  interact 577959 quest 96018.2
+
+step Shen'dralar Pylon
+  interact 577960 quest 96018.3
+
+step Mordent Evenshade
+  turnin 96018
+
+step A Brief History Lesson
+  tip The reference data does not place this objective: the arrow leads to where it is usually done.
+  accept 93016
+  complete 93016 @35.1,46.6
+
+step A Brief History Lesson
+  turnin 93016
+
+step Mordent Evenshade
+  accept 93394
+
+step Magister Kirandis
+  turnin 93394
+
+step Mithera
+  accept 93341
+
+step Mithera
+  complete 93341 @70.3,79.7 map 2652
+  turnin 93341
+
+step Mithera
+  accept 93594
+
+step Woodwyrd
+  turnin 93594
+
+step Mithera
+  accept 93362
+
+step Rowdy Rose
+  kill 254566 x1 quest 93362.1
+
+step Terrible Tulip
+  kill 254567 x1 quest 93362.2
+  kill 254567 x1 quest 93362.3
+
+step Mithera
+  turnin 93362
+
+step Historian Biraxas
+  accept 99257
+
+step Shen'dralar Pylon and Decrepit Pylon Protector
+  collect 286647 x1 quest 99257.1
+
+step Historian Biraxas
+  turnin 99257
+
+step Historian Biraxas
+  when group 99258
+  zone map 2652
+  accept 99258
+
+step Phantasmal Problems
+  tip The reference data does not place this objective: the arrow leads to where it is usually done.
+  zone map 2652
+  accept 93450
+  complete 93450 @46.9,60.5
+
+step Phantasmal Problems
+  turnin 93450
+
+step Vindael
+  accept 93546
+
+step Spectral Iron Deposit
+  collect 259226 x10 quest 93546.1
+
+step Vindael
+  turnin 93546
+
+step Vindael
+  accept 96060
+
+step Blind Screecher
+  kill 255174 x1 quest 96060.1
+
+step Nascent Pylon Protector
+  tip Throw the Depleted Crystal Heart into an Unstable Mana Rift on the road north of the temple. The Nascent Pylon Protector that comes out is an elite (level 43), but it comes alone: most players killed it without a group.
+  when group 99258
+  tip Mana Mania is group work: elites. Grouping up is advised.
+  zone map 2652
+  kill 276401 x1 quest 99258.1
+
+step Historian Biraxas
+  when group 99258
+  zone map 2652
+  turnin 99258
+
+step Vindael
+  zone map 2652
+  turnin 96060
+
+step Partially Digested Collar
+  tip Partially Digested Collar drops from Prowler: it starts this quest. The data gives it a low drop rate: take it if it comes, and move on if it does not.
+  collect 259461 x1 optional
+  accept 93568 item 259461 optional
+  complete 93568 @47.5,65.6
+
+step Partially Digested Collar
+  when onquest 93568
+  zone map 2652
+  turnin 93568
+
+step Corpsefeeder's Carapace
+  tip Corpsefeeder's Carapace drops from Corpsefeeder: it starts this quest. The data gives it a low drop rate: take it if it comes, and move on if it does not.
+  zone map 2652
+  collect 259893 x1 optional
+  accept 93574 item 259893 optional
+  complete 93574 @72.7,31.2
+
+step Threat of Starvation
+  when turnedin 93066
+  tip Needs Friendly standing (3000) with Magram Clan Centaur; without it the quest is not offered.
+  zone map 2652
+  accept 93129 optional
+
+step Threat of Starvation
+  when onquest 93129
+  tip The arrow leads to one of the places where what this quest asks for is found.
+  zone map 2652
+  complete 93129 @30.3,73.2 optional
+
+step Threat of Starvation
+  when onquest 93129
+  zone map 2652
+  turnin 93129 optional
+
+step Long-Term Solutions
+  when turnedin 93066
+  tip Needs Friendly standing (3000) with Magram Clan Centaur; without it the quest is not offered.
+  zone map 2652
+  accept 93072 optional
+
+step Long-Term Solutions
+  when onquest 93072
+  zone map 2652
+  complete 93072 @29.9,82.8 optional
+
+step Long-Term Solutions
+  when onquest 93072
+  zone map 2652
+  turnin 93072 optional
+
+step Return to Orgrul
+  when turnedin 93072
+  when turnedin 93129
+  tip Needs Friendly standing (3000) with Magram Clan Centaur; without it the quest is not offered.
+  zone map 2652
+  accept 93188 optional
+
+step Return to Orgrul
+  when onquest 93188
+  zone map 1443
+  turnin 93188 optional
+
+step Outing Outcasts
+  when turnedin 93034
+  tip Needs Friendly standing (3000) with Gelkis Clan Centaur; without it the quest is not offered.
+  zone map 2652
+  accept 93037 optional
+
+step Outing Outcasts
+  when onquest 93037
+  tip The reference data does not place this objective: the arrow leads to where it is usually done.
+  zone map 2652
+  complete 93037 @32.1,28.1 optional
+
+step Outing Outcasts
+  when onquest 93037
+  zone map 2652
+  turnin 93037 optional
+
+step Ravaging Ravagers
+  when turnedin 93034
+  tip Needs Friendly standing (3000) with Gelkis Clan Centaur; without it the quest is not offered.
+  zone map 2652
+  accept 93035 optional
+
+step Ravaging Ravagers
+  when onquest 93035
+  zone map 1443
+  complete 93035 @58.3,90.2 optional
+
+step Ravaging Ravagers
+  when onquest 93035
+  zone map 2652
+  turnin 93035 optional
+
+step Facing the Truth
+  when turnedin 93035
+  when turnedin 93037
+  tip Needs Friendly standing (3000) with Gelkis Clan Centaur; without it the quest is not offered.
+  zone map 2652
+  accept 93041 optional
+
+step Facing the Truth
+  when onquest 93041
+  tip The reference data does not place this objective: the arrow leads to where it is usually done.
+  zone map 2652
+  complete 93041 @31.5,24.2 optional
+
+step Facing the Truth
+  when onquest 93041
+  zone map 1443
+  turnin 93041 optional
+
+step Bone Burying
+  when turnedin 93045
+  when turnedin 93035
+  when turnedin 93037
+  when turnedin 93041
+  when turnedin 93044
+  tip Needs Friendly standing (3000) with Gelkis Clan Centaur; without it the quest is not offered.
+  zone map 2652
+  accept 93062 optional
+
+step Bone Burying
+  when onquest 93062
+  zone map 2652
+  complete 93062 @34.5,27.7 optional
+
+step Bone Burying
+  when onquest 93062
+  zone map 2652
+  turnin 93062 optional
+
+step Saving Our Own
+  when turnedin 93045
+  when turnedin 93035
+  when turnedin 93037
+  when turnedin 93041
+  when turnedin 93044
+  tip Needs Friendly standing (3000) with Gelkis Clan Centaur; without it the quest is not offered.
+  zone map 2652
+  accept 93058 optional
+
+step Saving Our Own
+  when onquest 93058
+  tip The reference data does not place this objective: the arrow leads to where it is usually done.
+  zone map 2652
+  complete 93058 @46.4,30.3 optional
+
+step Saving Our Own
+  when onquest 93058
+  zone map 2652
+  turnin 93058 optional
+
+step Going Home
+  when turnedin 93058
+  when turnedin 93062
+  tip Needs Friendly standing (3000) with Gelkis Clan Centaur; without it the quest is not offered.
+  zone map 2652
+  accept 93125 optional
+
+step Going Home
+  when onquest 93125
+  tip The arrow leads to one of the places where this can be done.
+  zone map 2652
+  complete 93125 @48.6,47.6 optional
+
+step Going Home
+  when onquest 93125
+  zone map 2652
+  turnin 93125 optional
+
+step Checking Things Out
+  when turnedin 93058
+  when turnedin 93062
+  tip Needs Friendly standing (3000) with Gelkis Clan Centaur; without it the quest is not offered.
+  zone map 2652
+  accept 93122 optional
+
+step Checking Things Out
+  when onquest 93122
+  zone map 2652
+  turnin 93122 optional
+
+step Khan Jehn
+  when turnedin 93122
+  tip Needs Friendly standing (3000) with Gelkis Clan Centaur; without it the quest is not offered.
+  zone map 2652
+  accept 93128 optional
+
+step Khan Jehn
+  when onquest 93128
+  tip The arrow leads to one of the places where this can be done.
+  zone map 1443
+  complete 93128 @66.0,80.4 optional
+
+step Khan Jehn
+  when onquest 93128
+  zone map 1443
+  turnin 93128 optional
+
+step Corpsefeeder's Carapace
+  when onquest 93574
+  zone map 2652
+  turnin 93574
+
+step Tattered Journal
+  tip Tattered Journal drops from Outcast Necromancer, Magram Necromancer: it starts this quest. The data gives it a low drop rate: take it if it comes, and move on if it does not.
+  zone map 1443
+  collect 260347 x1 optional
+  accept 93644 item 260347 optional
+  complete 93644 @35.2,46.6
+
+step Tattered Journal
+  when onquest 93644
+  zone map 2652
+  turnin 93644
+
+# Loose ends: quests taken in an earlier guide and handed in in this one, once more, for whoever skipped the step.
+
+step Mythology of the Titans
+  when onquest 1050
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1455
+  turnin 1050 optional
+
+step Aeonas the Vindicated
+  when onquest 79970
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1453
+  turnin 79970 optional

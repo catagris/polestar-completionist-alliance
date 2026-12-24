@@ -8,7 +8,7 @@ zone Loch Modan
 next completionist-alliance/08-darkshore
 pitch On along the line: Loch Modan, quests of level 10 to 22.
 # Generated from the reference data: change the planner, not this file.
-# Routed 37 quests; estimated level at the end 15.4 (heuristic XP, class quests not counted).
+# Routed 34 quests; estimated level at the end 15.3 (heuristic XP, class quests not counted).
 
 step Gnoarn
   zone map 1455
@@ -49,7 +49,7 @@ step Black Bear Patriarch
 step Marek Ironheart
   accept 385
 
-step Loch Crocolisk and Daggerfang
+step Loch Crocolisk
   collect 2924 x5 quest 385.1
 
 step Giant Wetlands Crocolisk
@@ -60,6 +60,7 @@ step Mountaineer Stormpike
   accept 1338
 
 step Miners' League Crates
+  tip Careful: the Tunnel Rat Geomancers (12-13) cast from range in the narrow tunnels: pull them one at a time.
   collect 2640 x4 quest 307.1
 
 step Mountaineer Stormpike
@@ -74,7 +75,8 @@ step Level 12
 step Marek Ironheart
   accept 86758
 
-step Loch Crocolisk and Daggerfang
+step Daggerfang
+  tip Back down to the east shore below the boars' hills: Daggerfang, a crocolisk, patrols it among the Loch Crocolisks.
   collect 279591 x1 quest 86758.1
 
 step Level 19
@@ -112,9 +114,6 @@ step Jern Hornhelm
   zone map 1432
   accept 436
 
-step Discarded Fishing Toolbox
-  accept 86614
-
 step Chok'sul
   when group 256
   tip WANTED: Chok'sul is group work: elites. Grouping up is advised.
@@ -126,6 +125,11 @@ step Mo'grosh Brute
   tip Mercenaries is group work: elites. Grouping up is advised.
   zone map 1432
   kill 1180 x4 quest 255.2
+
+step Discarded Fishing Toolbox
+  tip South along the west shore. The Discarded Fishing Toolbox lies on the loch bed at one of several places: east of Thelsamar (48.1,39.7), a little south-west of there (45.7,43.4), or at the south end of the loch (48.7,54.4 or 50.6,53.3). If it isn't at the arrow, try the next place. Click it for the quest; the Monogrammed Silver Hair Clip comes with it.
+  zone map 1432
+  accept 86614
 
 step Mo'grosh Enforcer
   when group 255
@@ -167,17 +171,12 @@ step Vidra Hearthstove
   zone map 1432
   turnin 418
 
-step Thorgrum Borrelson
-  zone map 1426
-  turnin 6387 only Dwarf,Gnome
-  accept 6391 only Dwarf,Gnome
-
 step Captain Rugelfuss
-  zone map 1432
   accept 267
   accept 224
 
 step Stonesplinter Scout
+  tip Careful: pull the Stonesplinter Scouts and Troggs one at a time. Stay at the north edge of the valley; Headsplitter patrols the deeper camps.
   kill 1162 x10 quest 224.2
 
 step Magmar Fellhew
@@ -211,9 +210,11 @@ step Mountaineer Ylva
   accept 86585
 
 step Headsplitter
-  kill 269185 x1 quest 86585.1
+  tip Careful: Stonevault Cave Hunters (36, elite) hold the pass just south of Ylva, toward the Badlands: stay by the banner and don't chase troggs south.
+  kill 269185 x1 quest 86585.1 -- Banner of Ironforge: raise it beside Ylva, then hold the spot until Headsplitter comes
 
 step Captain Rugelfuss
+  tip Captain Rugelfuss is inside the bunker at the tunnel post: go in by its door on the south-east side.
   turnin 267
   turnin 86585
   turnin 224
@@ -280,6 +281,7 @@ step Daryl the Youngling
   accept 258
 
 step Elder Mountain Boar
+  tip The Elder Mountain Boars roam the hills north-west of the lodge, along the east shore. A Hunter's Challenge runs for 12 minutes: kill five and go straight back to Daryl; the crocolisks come after.
   kill 1192 x5 quest 258.1
 
 step Daryl the Youngling

@@ -1,0 +1,255 @@
+guide completionist-alliance/62-swamp-of-sorrows-2
+title 62 Swamp of Sorrows, visit 2
+faction Alliance
+levels 55-60
+category Leveling
+folder Completionist 61-66
+zone Swamp of Sorrows
+next completionist-alliance/63-odd-jobs-in-kalimdor-4
+pitch On along the line: Swamp of Sorrows, quests of level 55 to 60.
+# Generated from the reference data: change the planner, not this file.
+# Routed 18 quests; estimated level at the end 55.6 (heuristic XP, class quests not counted).
+
+step Rotgath Stonebeard
+  when onquest 95817
+  zone map 1455
+  turnin 95817
+
+step A Quick Craft
+  when turnedin 95817
+  zone map 1455
+  accept 95818
+
+step Magtoor
+  zone map 1435
+  accept 93679
+
+step Magtoor
+  complete 93679 @24.7,31.5 map 1435
+  turnin 93679
+  accept 93684
+
+step Kum'isha the Collector
+  zone map 1419
+  turnin 93684
+  accept 93685
+
+step Teremus the Devourer
+  collect 8244 x1 quest 93685.1
+
+step Kum'isha the Collector
+  turnin 93685
+  accept 93572
+  turnin 93572
+
+step A Tale of Sorrow
+  tip The reference data does not place this objective: the arrow leads to where it is usually done.
+  zone map 1435
+  accept 2801
+  complete 2801 @34.3,66.1
+
+step A Tale of Sorrow
+  turnin 2801
+
+step Fallen Hero of the Horde
+  accept 2681
+
+step Servant of Grol
+  zone map 1419
+  kill 7669 x3 quest 2681.2
+
+step Servant of Sevine
+  kill 7671 x3 quest 2681.4
+
+step Servant of Razelikh
+  kill 7668 x9 quest 2681.1
+
+step Servant of Allistarj
+  kill 7670 x3 quest 2681.3
+
+step Fallen Hero of the Horde
+  zone map 1435
+  turnin 2681
+
+step Fallen Hero of the Horde
+  accept 2702
+
+step Corporal Thund Splithoof
+  turnin 2702
+
+step Corporal Thund Splithoof
+  accept 2701
+
+step Spectral Lockbox
+  turnin 2701
+
+step Fallen Hero of the Horde
+  accept 2721
+
+step Spirit of Kirith
+  zone map 1419
+  turnin 2721
+
+step Spirit of Kirith
+  accept 2743
+
+step Fallen Hero of the Horde
+  zone map 1435
+  turnin 2743
+
+step The Demon Hunter
+  tip The arrow leads to one of the places where this can be done.
+  zone map 1447
+  accept 2744
+  complete 2744 @60.8,66.3
+
+step The Demon Hunter
+  turnin 2744
+
+step Loramus
+  tip The arrow leads to one of the places where this can be done.
+  accept 3141
+  complete 3141 @60.8,66.3
+
+step Loramus
+  turnin 3141
+
+step Loramus Thalipedes
+  accept 3508
+  turnin 3508
+
+step Loramus Thalipedes
+  accept 3509
+
+step Lord Arkkoroc
+  turnin 3509
+
+step Lord Arkkoroc
+  when group 3510
+  zone map 1419
+  accept 3510
+
+step Hetaera
+  when group 3510
+  tip The Name of the Beast is group work: elites. Grouping up is advised.
+  zone map 1419
+  collect 10599 x1 quest 3510.1
+  collect 10598 x1 quest 3510.2
+  collect 10600 x1 quest 3510.3
+
+step Lord Arkkoroc
+  when group 3510
+  zone map 1419
+  turnin 3510
+
+step Lord Arkkoroc
+  zone map 1419
+  accept 3511
+
+step Loramus Thalipedes
+  turnin 3511
+
+step Loramus Thalipedes
+  accept 3602
+
+step Azsharite Formation
+  collect 10714 x20 quest 3602.1
+
+step Loramus Thalipedes
+  turnin 3602
+
+step Loramus Thalipedes
+  accept 3621
+
+step Galvan the Ancient
+  zone map 1434
+  turnin 3621
+
+step Enchanted Azsharite Fel Weaponry
+  tip The arrow leads to one of the places where this can be done.
+  accept 3625
+  complete 3625 @50.6,20.5
+
+step Enchanted Azsharite Fel Weaponry
+  turnin 3625
+
+step Galvan the Ancient
+  accept 3626
+
+step Fallen Hero of the Horde
+  zone map 1435
+  turnin 3626
+
+step Fallen Hero of the Horde
+  when group 3627
+  zone map 1435
+  accept 3627
+
+step Grol the Destroyer
+  when group 3627
+  tip Uniting the Shattered Amulet is group work: elites. Grouping up is advised.
+  zone map 1419
+  collect 10753 x1 quest 3627.2
+
+step Lady Sevine
+  when group 3627
+  tip Uniting the Shattered Amulet is group work: elites. Grouping up is advised.
+  zone map 1419
+  collect 10754 x1 quest 3627.3
+
+step Archmage Allistarj
+  when group 3627
+  tip Uniting the Shattered Amulet is group work: elites. Grouping up is advised.
+  zone map 1419
+  collect 10755 x1 quest 3627.1
+
+step Fallen Hero of the Horde
+  when group 3627
+  zone map 1435
+  turnin 3627
+
+step Fallen Hero of the Horde
+  when group 3628
+  zone map 1435
+  accept 3628
+
+step Razelikh the Defiler
+  when group 3628
+  tip You Are Rakh'likh, Demon is group work: elites. Grouping up is advised.
+  zone map 1419
+  collect 10759 x1 quest 3628.1
+
+step Fallen Hero of the Horde
+  when group 3628
+  zone map 1435
+  turnin 3628
+
+step The Essence of Eranikus
+  tip Oathstone of Ysera's Dragonflight drops from Itharius: it starts this quest. The data gives it a low drop rate: take it if it comes, and move on if it does not.
+  zone map 1435
+  collect 10589 x1 optional
+  accept 3374 item 10589 optional
+  complete 3374 @13.7,71.7
+
+step The Essence of Eranikus
+  when onquest 3374
+  zone map 1435
+  turnin 3374
+
+step In Eranikus' Own Words
+  when turnedin 3374
+  zone map 1452
+  accept 3512
+
+step In Eranikus' Own Words
+  when onquest 3512
+  zone map 1452
+  turnin 3512
+
+# Loose ends: quests taken in an earlier guide and handed in in this one, once more, for whoever skipped the step.
+
+step Rotgath Stonebeard
+  when onquest 95817
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1455
+  turnin 95817 optional

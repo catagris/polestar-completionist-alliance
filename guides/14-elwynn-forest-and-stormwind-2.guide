@@ -1,55 +1,39 @@
 guide completionist-alliance/14-elwynn-forest-and-stormwind-2
 title 14 Elwynn Forest and Stormwind, visit 2
 faction Alliance
-levels 15-27
+levels 15-25
 category Leveling
 folder Completionist 11-20
 zone Elwynn Forest
-next completionist-alliance/15-odd-jobs-in-the-eastern-kingdoms
-pitch On along the line: Elwynn Forest and Stormwind, quests of level 15 to 27.
+next completionist-alliance/15-redridge-mountains
+pitch On along the line: Elwynn Forest and Stormwind, quests of level 15 to 25.
 # Generated from the reference data: change the planner, not this file.
-# Routed 20 quests; estimated level at the end 16.6 (heuristic XP, class quests not counted).
+# Routed 28 quests; estimated level at the end 15.6 (heuristic XP, class quests not counted).
 
-step General Marcus Jonathan
-  when onquest 120
+step Collin Mauren
+  when onquest 1075
   zone map 1453
-  turnin 120
-  accept 121
-
-step Grimand Elmore
-  when onquest 1097
-  zone map 1453
-  turnin 1097
-
-step Master Mathias Shaw
-  when onquest 135
-  zone map 1453
-  turnin 135
-  accept 141
+  turnin 1075
+  accept 1076
 
 step Gilbert Gray
   zone map 1453
   accept 95065
 
-step Oh Brother. . .
-  tip For Deadmines: taken here because the route passes its giver. Leave it if you will not run the dungeon.
-  accept 167 optional
+step Stormwind
+  getfp "Stormwind"
 
-step Collecting Memories
-  tip For Deadmines: taken here because the route passes its giver. Leave it if you will not run the dungeon.
-  accept 168 optional
-
-step Underground Assault
-  tip For Deadmines: taken here because the route passes its giver. Leave it if you will not run the dungeon.
-  accept 2040 optional
+step Sprite Jumpsprocket
+  accept 92750
 
 step Roy Lewells
   accept 97234
 
-step Manifest Clerk Philmor
-  accept 97220
+step Jasper Fel
+  turnin 92750
+  accept 92751
 
-step Sprite Jumpsprocket
+step Donyal Tovald
   turnin 97234
   accept 97237
 
@@ -59,28 +43,36 @@ step Field Accounts of Horde Razings, Trollbane Conquests, The Forsaken Ally and
   collect 277195 x1 quest 97237.3
   collect 277197 x1 quest 97237.4
 
-step Jasper Fel
-  turnin 92750
-  accept 92751
+step Sprite Jumpsprocket
+  turnin 92751
+
+step Roy Lewells
+  turnin 97237
+
+step Manifest Clerk Philmor
+  accept 97220
 
 step Elaine Trias
   turnin 97220
   accept 97222
 
 step Gatehouse Door
+  use 277198 quest 97222.1 @66.5,74.8 map 1453 live
   interact 460004 quest 97222.1
 
 step Elaine Trias
   turnin 97222
 
-step Roy Lewells
-  turnin 97237
+step A Dynamite Plan
+  tip The reference data does not place this quest's objective: follow the quest text.
+  accept 92749
+  complete 92749 @61.9,30.6
+
+step A Dynamite Plan
+  turnin 92749
 
 step Sprite Jumpsprocket
-  turnin 92751
-
-step Stormwind
-  getfp "Stormwind"
+  accept 92752
 
 step Brother Kristoff
   accept 343
@@ -98,86 +90,98 @@ step Milton Sheaf
 step Milton Sheaf
   accept 344
 
-step A Dynamite Plan
-  tip The reference data does not place this objective: the arrow leads to where it is usually done.
-  complete 92749 @61.1,70.7
+step Lomac Gearstrip
+  when onquest 1072
+  zone map 1455
+  turnin 1072
 
-step A Dynamite Plan
-  turnin 92749
-
-step Sprite Jumpsprocket
-  accept 92752
-
-step Gryan Stoutmantle
-  when onquest 141
+step Dust Devil
   zone map 1436
-  turnin 141
-  accept 142
-
-step Defias Messenger
-  zone map 1436
-  collect 1381 x1 quest 142.1
-
-step Gryan Stoutmantle
-  when onquest 142
-  zone map 1436
-  turnin 142
-  accept 155
-
-step Gryan Stoutmantle
-  when onquest 155
-  zone map 1436
-  complete 155 @42.5,71.5 map 1436
-  turnin 155
-
-step Magistrate Solomon
-  when onquest 121
-  zone map 1433
-  turnin 121
-  accept 143
-
-step Gryan Stoutmantle
-  when onquest 143
-  zone map 1436
-  turnin 143
-  accept 144
-
-step Magistrate Solomon
-  when onquest 144
-  zone map 1433
-  turnin 144
-  accept 145
-
-step Lord Ello Ebonlocke
-  when onquest 145
-  zone map 1431
-  turnin 145
-
-step Fishing Hut
-  zone map 1430
-  collect 6529 x1 quest 95065.1
+  collect 5669 x1 quest 1076.1
 
 step Ziggurat Protector
   zone map 1423
   collect 6530 x3 quest 95065.2
 
-step Smith Argus
+step Garion Wendell
+  zone map 1453
+  accept 78124
+  accept 78127
+  accept 78142
+  accept 78143
+  accept 78145
+  accept 78146
+  accept 78147
+  accept 78148
+  accept 78149
+  accept 78150
+  accept 79091
+  accept 79092
+  accept 79093
+  accept 79094
+  accept 79095
+  accept 79096
+  accept 79097
+  turnin 78150
+
+step Goldshire
   zone map 1429
   sethome "Goldshire"
-  turnin 118
-  accept 119
 
-step Verner Osgood
-  zone map 1433
-  turnin 119
-  accept 122
-  accept 124
+step Library Book
+  collect 203755 x1 quest 79092.1
 
-step Snarlflare
-  collect 1221 x6 quest 122.1
+step Spellbook
+  zone map 1431
+  collect 209849 x1 quest 78147.1
 
-step Redridge Brute
-  kill 426 x10 quest 124.1
+step Spellbook
+  zone map 1436
+  collect 209845 x1 quest 78142.1
+
+step Scrolls
+  zone map 1442
+  collect 209851 x1 quest 78149.1
+
+step Scrolls
+  zone map 1413
+  collect 209846 x1 quest 78143.1
+
+step Goblin Tome
+  collect 208800 x1 quest 79097.1
+
+step Manual
+  collect 209847 x1 quest 78145.1
+
+step Mural of Ta'zo
+  zone map 1454
+  collect 207972 x1 quest 79094.1
+
+step Scrolls
+  zone map 1439
+  collect 209843 x1 quest 78124.1
+
+step Apothecary Society Primer
+  zone map 1420
+  collect 208185 x1 quest 79095.1
+
+step Arcane Secrets
+  zone map 1421
+  collect 210177 x1 quest 79096.1
+
+step Dalaran Digest
+  collect 209844 x1 quest 78127.1
+
+step Scrolls
+  zone map 1437
+  collect 209848 x1 quest 78146.1
+
+step Scrolls
+  zone map 1432
+  collect 209850 x1 quest 78148.1
+
+step Gnomish Tome
+  collect 208860 x1 quest 79093.1
 
 step Level 20
   zone map 1429
@@ -186,66 +190,11 @@ step Level 20
 step Theocritus
   accept 94
 
-step Redridge Mystic
-  zone map 1433
-  kill 430 x8 quest 124.2
-
 step Brother Paxton
-  zone map 1429
   turnin 344
 
 step Brother Paxton
   accept 345
-
-step Foreman Oslow
-  zone map 1433
-  turnin 345
-
-step Foreman Oslow
-  accept 347
-
-step Redridge Drudger
-  zone map 1428
-  collect 2798 x5 quest 347.1
-
-step Verner Osgood
-  turnin 122
-  turnin 124
-  accept 126
-
-step Yowler
-  collect 3614 x1 quest 126.1
-
-step Verner Osgood
-  turnin 126
-
-step Old Lion Statue
-  turnin 94
-  accept 248
-
-step An Empty Jar
-  turnin 248
-
-step Old Lion Statue
-  when group 249
-  zone map 1428
-  accept 249 object 31
-
-step Morganth
-  when group 249
-  tip Morganth is group work: elites. Grouping up is advised.
-  zone map 1428
-  collect 3617 x1 quest 249.1
-
-step Theocritus
-  when group 249
-  zone map 1429
-  turnin 249
-
-step Brother Paxton
-  zone map 1429
-  turnin 347
-  accept 346
 
 step Alba Fairmoon
   zone map 1436
@@ -274,38 +223,14 @@ step An Old History Book
 
 # Loose ends: quests taken in an earlier guide and handed in in this one, once more, for whoever skipped the step.
 
-step The Price of Shoes
-  when onquest 118
+step An Old Colleague
+  when onquest 1072
   tip Still in your log from an earlier guide: hand it in now.
-  zone map 1429
-  turnin 118 optional
+  zone map 1455
+  turnin 1072 optional
 
-step Messenger to Stormwind
-  when onquest 120
+step A Scroll from Mauren
+  when onquest 1075
   tip Still in your log from an earlier guide: hand it in now.
   zone map 1453
-  turnin 120 optional
-
-step The Defias Brotherhood
-  when onquest 135
-  tip Still in your log from an earlier guide: hand it in now.
-  zone map 1453
-  turnin 135 optional
-
-step Elmore's Task
-  when onquest 1097
-  tip Still in your log from an earlier guide: hand it in now.
-  zone map 1453
-  turnin 1097 optional
-
-step A Dynamite Plan
-  when onquest 92749
-  tip Still in your log from an earlier guide: hand it in now.
-  zone map 1453
-  turnin 92749 optional
-
-step Detonation at a Distance
-  when onquest 92750
-  tip Still in your log from an earlier guide: hand it in now.
-  zone map 1453
-  turnin 92750 optional
+  turnin 1075 optional

@@ -8,7 +8,7 @@ zone Durotar
 why Every Mage class quest from level 10 on, in level order. The earlier ones are in the starting zone guides.
 reward text What the Mage quests give, quest by quest: abilities, forms, pets, totems or gear.
 # Generated from the reference data: change the planner, not this file.
-# Routed 28 quests; estimated level at the end 17.1 (heuristic XP).
+# Routed 29 quests; estimated level at the end 17.4 (heuristic XP).
 # Skipped: 3 exclusive with N; 1 objective N (kill N) outside the zones.
 
 step Speak with Bink
@@ -45,7 +45,16 @@ step Garion Wendell
   accept 97286 only Mage
   turnin 97286 only Mage
 
+step Mirror Lake
+  only Mage,Human,Skyborne
+  zone map 1453
+  accept 1861 optional only Human,Skyborne
+  tip A class quest, done from the quest text: the reference data does not route it.
+  use 7207 quest 1861.1 @28.6,61.4 map 1429 only Human,Skyborne
+  complete 1861 @49.6,85.8 optional only Human,Skyborne
+
 step Level 15
+  zone map 1453
   level 15
 
 step Zaldimar Wefhellt
@@ -65,9 +74,7 @@ step Jennea Cannon
 step Mirror Lake
   only Mage,Human,Skyborne
   zone map 1453
-  accept 1861 optional only Human,Skyborne
-  tip A class quest, done from the quest text: the reference data does not route it.
-  complete 1861 @49.6,85.8 optional only Human,Skyborne
+  turnin 1861 optional only Human,Skyborne
 
 step Filled Containment Coffer
   zone map 1453
@@ -82,11 +89,6 @@ step Level 50
 
 step Maginor Dumas
   accept 8250 npc 331 only Mage
-
-step Mirror Lake
-  only Mage,Human,Skyborne
-  zone map 1453
-  turnin 1861 optional only Human,Skyborne
 
 step Jennea Cannon
   zone map 1411
@@ -131,7 +133,7 @@ step High Sorcerer Andromath
   accept 1921 only Human,Gnome,Skyborne
 
 step Linen Cloth
-  tip Dropped by 481 kinds of mob in 30 zones: bring it from wherever you are. The arrow leads to no one for it.
+  tip Dropped by 480 kinds of mob in 30 zones: bring it from wherever you are. The arrow leads to no one for it.
   collect 2589 x10 anywhere only Human,Gnome,Skyborne
 
 step Miners' League Crates
@@ -193,6 +195,7 @@ step Tabetha
 step Mana Surges
   only Mage
   when onquest 1957
+  tip The arrow leads to one of the places where this can be done.
   zone map 1445
   complete 1957 @45.8,56.9 optional
 
@@ -202,11 +205,17 @@ step Mana Surges
   zone map 1445
   turnin 1957 optional
 
-step Mage's Wand
-  only Mage
+step Tabetha
   when turnedin 1951
   zone map 1445
-  accept 1952 optional
+  accept 1952 only Mage
+  turnin 1952 only Mage
+
+step Celestial Power
+  only Mage
+  when turnedin 1957
+  zone map 1445
+  accept 1958 optional
 
 step Demon of the Orb and Kill the Demon of the Orb
   zone map 1445
@@ -218,21 +227,9 @@ step Tabetha
 
 step Celestial Power
   only Mage
-  when turnedin 1957
-  zone map 1445
-  accept 1958 optional
-
-step Celestial Power
-  only Mage
   when onquest 1958
   zone map 1445
   turnin 1958 optional
-
-step Mage's Wand
-  only Mage
-  when onquest 1952
-  zone map 1445
-  turnin 1952 optional
 
 step Magus Tirth
   zone map 1441
@@ -267,20 +264,28 @@ step Spitelash Siren
 step Archmage Xylem
   turnin 8252 only Mage
 
-# Written in: quests the drafter could not route and the route does not pass. Each is taken once what it follows is handed in.
+step Level 60
+  zone map 1455
+  level 60
 
-step Level 58
-  level 58
+step Atiesh, Greatstaff of the Guardian
+  only Mage
+  when turnedin 9251
+  zone map 1446
+  accept 9270 optional
+
+step Atiesh, Greatstaff of the Guardian
+  only Mage
+  when onquest 9270
+  tip The reference data does not place this objective: it is inside Stratholme, and the arrow leads to the entrance.
+  zone map 1423
+  complete 9270 @26.6,10.6 optional
 
 step Geologist Larksbane
   when turnedin 8315
   zone map 1451
   accept 8381 only Mage,Warlock
   turnin 8381 only Mage,Warlock
-
-step Level 60
-  zone map 1455
-  level 60
 
 step Archmage Xylem
   zone map 1447
@@ -295,24 +300,22 @@ step Archmage Xylem
 
 step Archmage Xylem
   zone map 1447
+  accept 90789 only Mage
+
+step Prismatic Shell
+  collect 23250 x1 quest 90789.1 only Mage
+
+step Archmage Xylem
+  zone map 1451
+  turnin 90789 only Mage
+
+step Archmage Xylem
+  zone map 1447
   accept 9364 only Mage
 
 step Archmage Xylem
   complete 9364 only Mage
   turnin 9364 only Mage
-
-step Atiesh, Greatstaff of the Guardian
-  only Mage
-  when turnedin 9251
-  zone map 1446
-  accept 9270 optional
-
-step Atiesh, Greatstaff of the Guardian
-  only Mage
-  when onquest 9270
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1446
-  complete 9270 @65.3,50.0 optional
 
 step Atiesh, Greatstaff of the Guardian
   only Mage

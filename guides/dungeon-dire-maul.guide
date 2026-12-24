@@ -1,10 +1,11 @@
 guide completionist-alliance/dungeon-dire-maul
-title Dire Maul
+title Dire Maul, part 1 of 2
 faction Alliance
 category Dungeons
 folder Completionist dungeons and raids
 levels 56-60
 zone Feralas
+next completionist-alliance/dungeon-dire-maul-2
 pitch Dire Maul, in Feralas.
 why Every Alliance quest of Dire Maul: the chains that lead to it, the pick-ups before the run and the hand-ins after it.
 
@@ -18,31 +19,9 @@ step An Earnest Proposition
   accept 84147
 
 step An Earnest Proposition
-  only Druid
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1455
-  complete 84147 @58.07,29.54
-
-step An Earnest Proposition
-  only Druid
-  zone map 1455
-  turnin 84147
-
-step An Earnest Proposition
   only Hunter
   zone map 1455
   accept 84148
-
-step An Earnest Proposition
-  only Hunter
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1455
-  complete 84148 @58.07,29.54
-
-step An Earnest Proposition
-  only Hunter
-  zone map 1455
-  turnin 84148
 
 step An Earnest Proposition
   only Mage
@@ -50,31 +29,9 @@ step An Earnest Proposition
   accept 84149
 
 step An Earnest Proposition
-  only Mage
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1455
-  complete 84149 @58.07,29.54
-
-step An Earnest Proposition
-  only Mage
-  zone map 1455
-  turnin 84149
-
-step An Earnest Proposition
   only Paladin
   zone map 1455
   accept 84150
-
-step An Earnest Proposition
-  only Paladin
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1455
-  complete 84150 @58.07,29.54
-
-step An Earnest Proposition
-  only Paladin
-  zone map 1455
-  turnin 84150
 
 step An Earnest Proposition
   only Priest
@@ -82,69 +39,70 @@ step An Earnest Proposition
   accept 84151
 
 step An Earnest Proposition
-  only Priest
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1455
-  complete 84151 @58.07,29.54
-
-step An Earnest Proposition
-  only Priest
-  zone map 1455
-  turnin 84151
-
-step An Earnest Proposition
   only Warrior
   zone map 1455
   accept 84154
-
-step An Earnest Proposition
-  only Warrior
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1455
-  complete 84154 @58.07,29.54
-
-step An Earnest Proposition
-  only Warrior
-  zone map 1455
-  turnin 84154
 
 step An Earnest Proposition
   only Shaman
   zone map 1455
   accept 97447
 
-step An Earnest Proposition
-  only Shaman
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1455
-  complete 97447 @58.07,29.54
-
-step An Earnest Proposition
-  only Shaman
-  zone map 1455
-  turnin 97447
-
-step A Supernatural Device
-  zone map 1455
-  accept 8922
-
-step Level 60
-  zone map 1453
-  level 60
-
 step Ancient Equine Spirit
   only Paladin,Human,Dwarf
+  when turnedin 7640
   when turnedin 7642
   zone map 1453
   accept 7643 optional
 
-step Getting there
-  zone map 1444
-  note The entrance is in Feralas: the arrow leads to it.
+step Ancient Equine Spirit
+  only Paladin,Human,Dwarf
+  when onquest 7643
+  tip The reference data does not place this quest's objective: follow the quest text.
+  zone map 1453
+  complete 7643 @48.4,50.2 optional
 
-step A Supernatural Device
-  zone map 1446
-  turnin 8922
+step An Earnest Proposition
+  only Druid
+  tip The arrow leads to one of the places where what this quest asks for is found.
+  zone map 1452
+  complete 84147 @56.3,13
+
+step An Earnest Proposition
+  only Hunter
+  tip The arrow leads to one of the places where what this quest asks for is found.
+  zone map 1452
+  complete 84148 @56.3,13
+
+step An Earnest Proposition
+  only Mage
+  tip The arrow leads to one of the places where what this quest asks for is found.
+  zone map 1452
+  complete 84149 @56.3,13
+
+step An Earnest Proposition
+  only Paladin
+  tip The arrow leads to one of the places where what this quest asks for is found.
+  zone map 1452
+  complete 84150 @56.3,13
+
+step An Earnest Proposition
+  only Priest
+  tip The arrow leads to one of the places where what this quest asks for is found.
+  zone map 1452
+  complete 84151 @56.3,13
+
+step An Earnest Proposition
+  only Warrior
+  tip The arrow leads to one of the places where what this quest asks for is found.
+  zone map 1452
+  complete 84154 @56.3,13
+
+step An Earnest Proposition
+  only Shaman
+  tip The arrow leads to one of the places where what this quest asks for is found.
+  zone map 1452
+  complete 97447 @56.3,13
 
 step Azj'Tordin
   zone map 1444
@@ -161,12 +119,12 @@ step Crier Goodman
   zone map 1453
   accept 7494
 
-step Maerion Thaelemaches
-  zone map 2482
-  accept 97010
+step Enter Dire Maul
+  tip The entrance is in Feralas: the arrow leads to it.
+  zone map 1444
+  enter "Dire Maul" @62.3,25.5
 
 step Inside Dire Maul
-  zone map 1444
   accept 1193 @62.3,25.5
   accept 5518 @62.3,25.5
   accept 5525 @62.3,25.5
@@ -266,19 +224,13 @@ step Latronicus Moonspear
 step Scholar Runethorn
   turnin 7482
 
-step Ancient Equine Spirit
-  only Paladin,Human,Dwarf
-  when onquest 7643
-  tip The reference data does not place this objective: the arrow leads to where it is usually done.
-  zone map 1422
-  complete 7643 @42.8,83.7 optional
+step Rabine Saturna
+  zone map 1450
+  turnin 5526
 
-step Ancient Equine Spirit
-  only Paladin,Human,Dwarf
-  when onquest 7643
-  tip The hand-in is inside the instance: the arrow leads to its entrance.
-  zone map 1444
-  turnin 7643 @62.3,25.5 optional
+step Level 60
+  zone map 1419
+  level 60
 
 step Daio the Decrepit
   only Warlock
@@ -294,39 +246,6 @@ step Daio the Decrepit
   only Warlock
   zone map 1419
   turnin 7581
-
-step Inside Dire Maul
-  only Warrior,Paladin
-  zone map 1444
-  accept 7507 item 18401
-  turnin 7507 @62.3,25.5
-
-step Pix Xizzix
-  zone map 1434
-  accept 96076
-
-step Inside Dire Maul
-  zone map 1444
-  complete 96076 @62.3,25.5
-
-step Pix Xizzix
-  zone map 1434
-  turnin 96076
-
-step Rabine Saturna
-  zone map 1450
-  turnin 5526
-
-step Maerion Thaelemaches
-  zone map 2482
-  turnin 97010
-
-step Inside Dire Maul
-  only Mage
-  zone map 1444
-  accept 7463 @62.3,25.5
-  complete 7463 @62.3,25.5
-  turnin 7463 @62.3,25.5
 
 step Latronicus Moonspear
   zone map 1444
@@ -357,6 +276,26 @@ step Inside Dire Maul, again
 step Inside Dire Maul
   only Warrior,Paladin
   zone map 1444
+  accept 7507 item 18401
+  turnin 7507 @62.3,25.5
+
+step Inside Dire Maul
+  only Mage
+  zone map 1444
+  accept 7463 @62.3,25.5
+  complete 7463 @62.3,25.5
+  turnin 7463 @62.3,25.5
+
+step Ancient Equine Spirit
+  only Paladin,Human,Dwarf
+  when onquest 7643
+  tip The hand-in is inside the instance: the arrow leads to its entrance.
+  zone map 1444
+  turnin 7643 @62.3,25.5 optional
+
+step Inside Dire Maul
+  only Warrior,Paladin
+  zone map 1444
   collect 18513 @62.3,25.5
   accept 7508 item 18513
   turnin 7508 @62.3,25.5
@@ -368,7 +307,7 @@ step Latronicus Moonspear
 step Enchanted Thorium Platemail: Volume I
   when skill Blacksmithing 300
   when has 18769
-  tip Started by an item you may have found on the way; the reference data does not say where it comes from.
+  tip Enchanted Thorium Platemail is made by the spell Binding Volume I.
   zone map 1444
   accept 7649 item 18769 optional
 
@@ -381,7 +320,7 @@ step Enchanted Thorium Platemail: Volume I
 step Enchanted Thorium Platemail: Volume II
   when skill Blacksmithing 300
   when has 18770
-  tip Started by an item you may have found on the way; the reference data does not say where it comes from.
+  tip Enchanted Thorium Platemail is made by the spell Binding Volume II.
   zone map 1444
   accept 7650 item 18770 optional
 
@@ -394,7 +333,7 @@ step Enchanted Thorium Platemail: Volume II
 step Enchanted Thorium Platemail: Volume III
   when skill Blacksmithing 300
   when has 18771
-  tip Started by an item you may have found on the way; the reference data does not say where it comes from.
+  tip Enchanted Thorium Platemail is made by the spell Binding Volume III.
   zone map 1444
   accept 7651 item 18771 optional
 
@@ -423,7 +362,7 @@ step Falrin's Vendetta
 
 step Falrin's Vendetta
   when onquest 8949
-  tip The reference data does not place this quest's objective: follow the quest text.
+  tip The reference data does not place this objective: it is inside Dire Maul, and the arrow leads to the entrance.
   zone map 1444
   complete 8949 @62.3,25.5
 
@@ -441,7 +380,7 @@ step The Instigator's Enchantment
 
 step The Instigator's Enchantment
   when onquest 8950
-  tip The reference data does not place this quest's objective: follow the quest text.
+  tip The objective is inside Dire Maul: the arrow leads to its entrance.
   zone map 1444
   complete 8950 @62.3,25.5
 
@@ -456,7 +395,13 @@ step Nostro's Compendium
   zone map 1444
   turnin 84555 direct @62.3,25.5 map 1444
 
-# Written in: quests the drafter could not route and the route does not pass. Each is taken once what it follows is handed in.
+step Libram of Binding
+  tip A repeatable quest: hand it in once, with what it asks for.
+  collect 282712 x1 anywhere optional
+  collect 18335 x1 anywhere optional
+  collect 14344 x2 anywhere optional
+  collect 12363 x1 anywhere optional
+  turnin 98685 direct @62.3,25.5 map 1444 optional
 
 step Dreadsteed of Xoroth
   only Warlock
@@ -468,9 +413,9 @@ step Dreadsteed of Xoroth
 step Dreadsteed of Xoroth
   only Warlock
   when onquest 7631
-  tip The reference data does not place this objective: the arrow leads to where it is usually done.
-  zone map 1428
-  complete 7631 @12.4,31.6 optional
+  tip The reference data does not place this objective: it is inside Dire Maul, and the arrow leads to the entrance.
+  zone map 1444
+  complete 7631 @62.3,25.5 optional
 
 step Dreadsteed of Xoroth
   only Warlock
@@ -488,9 +433,9 @@ step The Left Piece of Lord Valthalak's Amulet
 step The Left Piece of Lord Valthalak's Amulet
   only Warlock,Druid
   when onquest 8967
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1427
-  complete 8967 @39.8,96.5 optional
+  tip The reference data does not place this objective: it is inside Dire Maul, and the arrow leads to the entrance.
+  zone map 1444
+  complete 8967 @62.3,25.5 optional
 
 step The Left Piece of Lord Valthalak's Amulet
   only Warlock,Druid
@@ -507,9 +452,9 @@ step The Right Piece of Lord Valthalak's Amulet
 step The Right Piece of Lord Valthalak's Amulet
   only Warrior,Rogue
   when onquest 8990
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1427
-  complete 8990 @39.8,96.5 optional
+  tip The reference data does not place this objective: it is inside Dire Maul, and the arrow leads to the entrance.
+  zone map 1444
+  complete 8990 @62.3,25.5 optional
 
 step The Right Piece of Lord Valthalak's Amulet
   only Warrior,Rogue

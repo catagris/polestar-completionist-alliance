@@ -1,0 +1,233 @@
+guide completionist-alliance/36-dun-morogh-and-ironforge-3
+title 36 Dun Morogh and Ironforge, visit 3
+faction Alliance
+levels 40-55
+category Leveling
+folder Completionist 31-40
+zone Dun Morogh
+next completionist-alliance/37-odd-jobs-in-the-eastern-kingdoms-3
+pitch On along the line: Dun Morogh and Ironforge, quests of level 40 to 55.
+# Generated from the reference data: change the planner, not this file.
+# Routed 3 quests; estimated level at the end 40.1 (heuristic XP, class quests not counted).
+# Skipped: 4 objective N (talk N) outside the zones; 2 profession; 1 exclusive with N (done); 1 objective N (item N) outside the zones; 1 prerequisite N not in this route.
+
+step Ironus Coldsteel
+  zone map 1455
+  accept 82662 only Human,Dwarf,NightElf
+  turnin 82662 only Human,Dwarf,NightElf
+
+step The Art of the Armorsmith
+  when available 85713
+  tip One of several exclusive quests; the route takes The Art of the Armorsmith (5283). This one shows for a character the game offers it to instead.
+  zone map 1455
+  accept 85713 optional
+
+step The Art of the Armorsmith
+  when onquest 85713
+  tip The reference data does not place this quest's objective: follow the quest text.
+  zone map 1455
+  complete 85713 @50.0,42.8 optional
+
+step The Art of the Armorsmith
+  when onquest 85713
+  zone map 1455
+  turnin 85713 optional
+
+step The Way of the Weaponsmith
+  when available 5284
+  tip One of several exclusive quests; the route takes The Art of the Armorsmith (5283). This one shows for a character the game offers it to instead.
+  when skill Blacksmithing 200
+  zone map 1455
+  accept 5284 optional
+
+step The Way of the Weaponsmith
+  when onquest 5284
+  tip The reference data does not place this objective: the arrow leads to where it is usually done.
+  zone map 1455
+  complete 5284 @51.4,28.8 optional
+
+step The Way of the Weaponsmith
+  when onquest 5284
+  zone map 1455
+  turnin 5284 optional
+
+step The Pledge of Secrecy
+  when skill Engineering 1
+  tip The reference data does not place this quest's objective: follow the quest text.
+  zone map 1455
+  accept 3640 optional
+  complete 3640 @69.5,50.3 optional
+
+step The Pledge of Secrecy
+  when skill Engineering 1
+  zone map 1455
+  turnin 3640 optional
+
+step Show Your Work
+  when skill Engineering 1
+  tip The reference data does not place this objective: the arrow leads to where it is usually done.
+  zone map 1455
+  accept 3641 optional
+  complete 3641 @49.8,44.1 optional
+
+step Show Your Work
+  when skill Engineering 1
+  zone map 1455
+  turnin 3641 optional
+
+step Level 54
+  zone map 1455
+  level 54
+
+step Courier Hammerfall
+  accept 1019
+
+step The Smoldering Ruins of Thaurissan
+  tip The reference data does not place this objective: the arrow leads to where it is usually done.
+  accept 3702
+  complete 3702 @38.4,55.3
+
+step Historian Karnik
+  accept 3448
+
+step Tymor
+  turnin 3448
+
+step The Smoldering Ruins of Thaurissan
+  turnin 3702
+
+step The Black Box
+  tip A repeatable quest: hand it in once, with what it asks for.
+  turnin 708 direct optional
+
+step Signal for Pickup
+  when turnedin 3451
+  tip A repeatable quest: hand it in once, with what it asks for.
+  zone map 1455
+  turnin 3483 direct optional
+
+step Assisting Arch Druid Staghelm
+  when available 3790
+  tip One of several exclusive quests; the route takes Assisting Arch Druid Staghelm (3763). This one shows for a character the game offers it to instead.
+  zone map 1455
+  accept 3790 optional
+
+step Membership Card Renewal
+  when turnedin 3639
+  when skill Engineering 200
+  tip A repeatable quest: hand it in once, with what it asks for.
+  zone map 1455
+  turnin 3647 direct optional
+
+step Gnome Engineering
+  when available 3632
+  tip One of several exclusive quests; the route takes Goblin Engineering (3629). This one shows for a character the game offers it to instead.
+  when skill Engineering 200
+  zone map 1455
+  accept 3632 optional
+
+step Gnome Engineering
+  when onquest 3632
+  zone map 1455
+  turnin 3632 optional
+
+step The Art of the Armorsmith
+  when available 5283
+  tip One of several exclusive quests; the route takes The Way of the Weaponsmith (5284). This one shows for a character the game offers it to instead.
+  when skill Blacksmithing 200
+  zone map 1455
+  accept 5283 optional
+
+step The Art of the Armorsmith
+  when onquest 5283
+  tip The reference data does not place this objective: the arrow leads to where it is usually done.
+  zone map 1455
+  complete 5283 @49.8,44.1 optional
+
+step The Art of the Armorsmith
+  when onquest 5283
+  zone map 1455
+  turnin 5283 optional
+
+step Arch Druid Fandral Staghelm
+  zone map 1457
+  turnin 1019
+
+step Assisting Arch Druid Staghelm
+  when onquest 3790
+  zone map 1457
+  turnin 3790 optional
+
+step Thunderbrew Distillery
+  zone map 1426
+  sethome "Thunderbrew Distillery"
+
+step Your First Riding Ram
+  only Dwarf
+  zone map 1426
+  accept 97017
+
+step Learning to Ride
+  only Dwarf
+  zone map 1426
+  accept 97018
+
+step Your First Mechanostrider
+  only Gnome
+  zone map 1426
+  accept 97046
+
+step Learning to Ride
+  only Gnome
+  zone map 1426
+  accept 97188
+
+step Learning to Ride
+  only Gnome
+  when onquest 97188
+  zone map 1426
+  complete 97188 @49.1,48.1
+
+step Learning to Ride
+  only Gnome
+  when onquest 97188
+  zone map 1426
+  turnin 97188
+
+step Your First Mechanostrider
+  only Gnome
+  when onquest 97046
+  zone map 1426
+  complete 97046 @49.1,48.1
+
+step Your First Mechanostrider
+  only Gnome
+  when onquest 97046
+  zone map 1426
+  turnin 97046
+
+step Learning to Ride
+  only Dwarf
+  when onquest 97018
+  zone map 1426
+  complete 97018 @63.7,50.1
+
+# Written in: quests the drafter could not route. Each is taken once what it follows is handed in.
+
+step Learning to Ride
+  only Dwarf
+  when onquest 97018
+  zone map 1426
+  turnin 97018
+
+step Your First Riding Ram
+  only Dwarf
+  when onquest 97017
+  zone map 1426
+  complete 97017 @64.3,50.2
+
+step Your First Riding Ram
+  only Dwarf
+  when onquest 97017
+  zone map 1426
+  turnin 97017

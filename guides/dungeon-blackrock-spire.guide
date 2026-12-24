@@ -1,5 +1,5 @@
 guide completionist-alliance/dungeon-blackrock-spire
-title Blackrock Spire, part 1 of 2
+title Blackrock Spire, part 1 of 3
 faction Alliance
 category Dungeons
 folder Completionist dungeons and raids
@@ -13,17 +13,6 @@ step An Earnest Proposition
   only Druid
   zone map 1455
   accept 84147
-
-step An Earnest Proposition
-  only Druid
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1455
-  complete 84147 @58.07,29.54
-
-step An Earnest Proposition
-  only Druid
-  zone map 1455
-  turnin 84147
 
 step Deliana
   only Hunter
@@ -40,21 +29,6 @@ step An Earnest Proposition
   zone map 1455
   accept 97447
 
-step An Earnest Proposition
-  only Shaman
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1455
-  complete 97447 @58.07,29.54
-
-step An Earnest Proposition
-  only Shaman
-  zone map 1455
-  turnin 97447
-
-step A Supernatural Device
-  zone map 1455
-  accept 8922
-
 step Deliana
   only Mage
   zone map 1455
@@ -66,47 +40,21 @@ step An Earnest Proposition
   accept 84150
 
 step An Earnest Proposition
-  only Paladin
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1455
-  complete 84150 @58.07,29.54
-
-step An Earnest Proposition
-  only Paladin
-  zone map 1455
-  turnin 84150
-
-step An Earnest Proposition
   only Priest
   zone map 1455
   accept 84151
 
-step An Earnest Proposition
-  only Priest
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1455
-  complete 84151 @58.07,29.54
-
-step An Earnest Proposition
-  only Priest
-  zone map 1455
-  turnin 84151
-
 step Count Remington Ridgewell
   zone map 1453
   accept 4766
-
-step Getting there
-  zone map 1427
-  note The entrance is in Searing Gorge: the arrow leads to it.
 
 step The Prophecy of Mosh'aru
   zone map 1446
   accept 3527
 
 step The Prophecy of Mosh'aru
-  tip The reference data does not place this quest's objective: follow the quest text.
-  complete 3527 @66.99,22.36
+  tip The reference data does not place this objective: it is inside Zul'Farrak, and the arrow leads to the entrance.
+  complete 3527 @39.8,21.8
 
 step The Prophecy of Mosh'aru
   turnin 3527
@@ -127,12 +75,10 @@ step The God Hakkar
   accept 3528
 
 step The God Hakkar
-  tip The reference data does not place this objective: the arrow leads to where it is usually done.
-  zone map 1435
-  complete 3528 @76.0,46.0
+  tip The reference data does not place this quest's objective: follow the quest text.
+  complete 3528 @66.99,22.36
 
 step The God Hakkar
-  zone map 1446
   turnin 3528
 
 step The Lost Tablets of Mosh'aru
@@ -143,74 +89,27 @@ step The Lost Tablets of Mosh'aru
   zone map 1423
   complete 5065 @63.5,7.8
 
-step Anthion's Parting Words
-  only Priest
-  when turnedin 9015
-  zone map 1423
-  accept 84183 optional
-
-step Anthion's Parting Words
-  only Paladin
-  when turnedin 9015
-  zone map 1423
-  accept 84182 optional
-
-step Anthion's Parting Words
-  only Hunter
-  when turnedin 9015
-  zone map 1423
-  accept 84180 optional
-
-step Anthion's Parting Words
-  only Druid
-  when turnedin 9015
-  zone map 1423
-  accept 84179 optional
-
 step The Lost Tablets of Mosh'aru
   zone map 1446
   turnin 5065
 
-step Anthion's Parting Words
-  only Priest
-  when onquest 84183
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1423
-  complete 84183 @26.1,11.3 optional
-
-step Anthion's Parting Words
-  only Paladin
-  when onquest 84182
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1423
-  complete 84182 @26.1,11.3 optional
-
-step Anthion's Parting Words
-  only Hunter
-  when onquest 84180
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1423
-  complete 84180 @26.1,11.3 optional
-
-step Anthion's Parting Words
+step An Earnest Proposition
   only Druid
-  when onquest 84179
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1423
-  complete 84179 @26.1,11.3 optional
+  tip The arrow leads to one of the places where what this quest asks for is found.
+  zone map 1452
+  complete 84147 @56.3,13
 
 step Pip Quickwit
   zone map 1427
   accept 5047 @34.8,85.3
 
-step Kibler
-  zone map 1418
-  accept 4729
-  accept 4862
-
 step Helendis Riverhorn
   zone map 1428
   accept 4701
+
+step Kibler
+  accept 4729
+  accept 4862
 
 step Ragged John
   accept 4866
@@ -226,9 +125,13 @@ step Felnok Steelspring
 step Kilram
   accept 5306
 
+step Enter Blackrock Spire
+  tip The entrance is in Searing Gorge: the arrow leads to it.
+  zone map 1427
+  enter "Blackrock Spire" @34.8,85.3
+
 step Inside Blackrock Spire
   tip Let Mother Smolderweb poison you in Lower Blackrock Spire, then go to Ragged John with the poison still on you: talking to him without it does nothing.
-  zone map 1427
   accept 5001 @34.8,85.3
   accept 4742 @34.8,85.3
   accept 4867 @34.8,85.3
@@ -259,14 +162,13 @@ step Inside Blackrock Spire
   zone map 1427
   complete 84154 @34.8,85.3
 
-step Kibler
-  zone map 1418
-  turnin 4729
-  turnin 4862
-
 step Helendis Riverhorn
   zone map 1428
   turnin 4701
+
+step Kibler
+  turnin 4729
+  turnin 4862
 
 step Marshal Maxwell
   turnin 5089
@@ -297,44 +199,11 @@ step Malyfous Darkhammer
 step Wrath of the Blue Flight
   accept 5161
 
-step Level 60
-  zone map 1434
-  level 60
-
-step Pix Xizzix
-  accept 96075
-
-step Inside Blackrock Spire
-  zone map 1427
-  complete 96075 @34.8,85.3
-
-step Pix Xizzix
-  zone map 1434
-  turnin 96075
-
 step Wrath of the Blue Flight
-  zone map 1452
   turnin 5161
 
 step Wrath of the Blue Flight
   accept 5162
-
-step The Demon Forge
-  when turnedin 5126
-  when skill Blacksmithing 270
-  zone map 1452
-  accept 5127 optional
-
-step The Demon Forge
-  when onquest 5127
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1452
-  complete 5127 @63.8,73.8 optional
-
-step The Demon Forge
-  when onquest 5127
-  zone map 1452
-  turnin 5127 optional
 
 step Wrath of the Blue Flight
   zone map 1422
@@ -346,56 +215,117 @@ step Catalogue of the Wayward
 step Catalogue of the Wayward
   turnin 5164
 
-step Inside Blackrock Spire
+step An Earnest Proposition
+  only Shaman
+  tip The arrow leads to one of the places where what this quest asks for is found.
+  zone map 1452
+  complete 97447 @56.3,13
+
+step Level 60
   zone map 1427
+  level 60
+
+step Inside Blackrock Spire
   accept 84377 item 227911
 
-step A Supernatural Device
-  zone map 1446
-  turnin 8922
+step Bodley
+  accept 8961
 
-step The Ectoplasmic Distiller
-  accept 8921
+step The Right Piece of Lord Valthalak's Amulet
+  only Paladin,Shaman,Druid
+  when turnedin 8985
+  zone map 1427
+  accept 8989 optional
 
-step The Ectoplasmic Distiller
+step The Left Piece of Lord Valthalak's Amulet
+  only Warrior,Mage
+  when turnedin 8962
+  zone map 1427
+  accept 8966 optional
+
+step Final Preparations
+  zone map 1427
+  accept 8994
+
+step Final Preparations
+  when onquest 8994
+  tip The objective is inside Blackrock Spire: the arrow leads to its entrance.
+  zone map 1427
+  complete 8994 @34.8,85.3
+
+step Final Preparations
+  when onquest 8994
+  zone map 1427
+  turnin 8994
+
+step Mea Culpa, Lord Valthalak
+  when turnedin 8994
+  zone map 1427
+  accept 8995
+
+step Mea Culpa, Lord Valthalak
+  when onquest 8995
+  tip The reference data does not place this objective: it is inside Blackrock Spire, and the arrow leads to the entrance.
+  zone map 1427
+  complete 8995 @34.8,85.3
+
+step Mea Culpa, Lord Valthalak
+  when onquest 8995
+  tip The hand-in is inside the instance: the arrow leads to its entrance.
+  zone map 1427
+  turnin 8995 @34.8,85.3
+
+step Return to Bodley
+  when turnedin 8995
+  tip The giver stands inside the instance: the arrow leads to its entrance.
+  zone map 1427
+  accept 8996 @34.8,85.3
+
+step Return to Bodley
+  when onquest 8996
   tip The reference data does not place this quest's objective: follow the quest text.
-  complete 8921 @52.47,27.23
+  zone map 1427
+  complete 8996 @34.8,85.3
 
-step The Ectoplasmic Distiller
-  turnin 8921
+step Return to Bodley
+  when onquest 8996
+  zone map 1427
+  turnin 8996
 
-step Hunting for Ectoplasm
-  accept 8924
+step Back to the Beginning
+  when turnedin 8996
+  zone map 1427
+  accept 8997
 
-step Hunting for Ectoplasm
-  tip The reference data does not place this quest's objective: follow the quest text.
-  complete 8924 @52.47,27.23
+step The Right Piece of Lord Valthalak's Amulet
+  only Paladin,Shaman,Druid
+  when onquest 8989
+  tip The reference data does not place this objective: it is inside Blackrock Spire, and the arrow leads to the entrance.
+  zone map 1427
+  complete 8989 @34.8,85.3 optional
 
-step Hunting for Ectoplasm
-  turnin 8924
+step The Right Piece of Lord Valthalak's Amulet
+  only Paladin,Shaman,Druid
+  when onquest 8989
+  zone map 1427
+  turnin 8989 optional
 
-step A Portable Power Source
-  accept 8925
+step The Left Piece of Lord Valthalak's Amulet
+  only Warrior,Mage
+  when onquest 8966
+  tip The reference data does not place this objective: it is inside Blackrock Spire, and the arrow leads to the entrance.
+  zone map 1427
+  complete 8966 @34.8,85.3 optional
 
-step A Portable Power Source
-  tip The reference data does not place this quest's objective: follow the quest text.
-  complete 8925 @52.47,27.23
+step The Left Piece of Lord Valthalak's Amulet
+  only Warrior,Mage
+  when onquest 8966
+  zone map 1427
+  turnin 8966 optional
 
-step A Portable Power Source
-  turnin 8925
-
-step A Shifty Merchant
-  accept 8928
-
-step A Shifty Merchant
-  tip The reference data does not place this quest's objective: follow the quest text.
-  complete 8928 @52.47,27.23
-
-step A Shifty Merchant
-  turnin 8928
-
-step Return to Deliana
-  accept 8977
+step I See Alcaz Island In Your Future...
+  zone map 1427
+  accept 8970
 
 step Catalogue of the Wayward
   zone map 1422
@@ -423,11 +353,27 @@ step Inside Blackrock Spire, again
   complete 5102 @34.8,85.3
   complete 5166 @34.8,85.3
   complete 5167 @34.8,85.3
+  complete 8961 @34.8,85.3
 
 step Inside Blackrock Spire
   only Mage
   zone map 1427
   complete 84149 @34.8,85.3
+
+step Bodley
+  zone map 1427
+  turnin 8961
+
+step I See Alcaz Island In Your Future...
+  when onquest 8970
+  tip The arrow leads to one of the places where what this quest asks for is found.
+  zone map 1445
+  complete 8970 @73.2,18.5
+
+step I See Alcaz Island In Your Future...
+  when onquest 8970
+  zone map 1427
+  turnin 8970
 
 step Jeziba
   zone map 1422
@@ -445,7 +391,102 @@ step Mayara Brightwing
 step Tinkee Steamboil
   turnin 4734
 
+step An Earnest Proposition
+  only Paladin
+  tip The arrow leads to one of the places where what this quest asks for is found.
+  zone map 1452
+  complete 84150 @56.3,13
+
+step An Earnest Proposition
+  only Priest
+  tip The arrow leads to one of the places where what this quest asks for is found.
+  zone map 1452
+  complete 84151 @56.3,13
+
+step The Demon Forge
+  when turnedin 5126
+  when skill Blacksmithing 270
+  zone map 1452
+  accept 5127 optional
+
+step The Demon Forge
+  when onquest 5127
+  tip The reference data does not place this objective: it is inside Blackrock Spire, and the arrow leads to the entrance.
+  zone map 1427
+  complete 5127 @34.8,85.3 optional
+
+step The Demon Forge
+  when onquest 5127
+  zone map 1452
+  turnin 5127 optional
+
+step Anthion's Parting Words
+  only Shaman
+  when turnedin 9015
+  zone map 1423
+  accept 97449 optional
+
+step Anthion's Parting Words
+  only Priest
+  when turnedin 9015
+  zone map 1423
+  accept 84183 optional
+
+step Anthion's Parting Words
+  only Paladin
+  when turnedin 9015
+  zone map 1423
+  accept 84182 optional
+
+step Anthion's Parting Words
+  only Hunter
+  when turnedin 9015
+  zone map 1423
+  accept 84180 optional
+
+step Anthion's Parting Words
+  only Druid
+  when turnedin 9015
+  zone map 1423
+  accept 84179 optional
+
+step Anthion's Parting Words
+  only Shaman
+  when onquest 97449
+  tip The objective is inside Blackrock Spire: the arrow leads to its entrance.
+  zone map 1427
+  complete 97449 @34.8,85.3 optional
+
+step Anthion's Parting Words
+  only Priest
+  when onquest 84183
+  tip The objective is inside Stratholme: the arrow leads to its entrance.
+  zone map 1423
+  complete 84183 @26.6,10.6 optional
+
+step Anthion's Parting Words
+  only Paladin
+  when onquest 84182
+  tip The objective is inside Stratholme: the arrow leads to its entrance.
+  zone map 1423
+  complete 84182 @26.6,10.6 optional
+
+step Anthion's Parting Words
+  only Hunter
+  when onquest 84180
+  tip The objective is inside Stratholme: the arrow leads to its entrance.
+  zone map 1423
+  complete 84180 @26.6,10.6 optional
+
+step Anthion's Parting Words
+  only Druid
+  when onquest 84179
+  tip The objective is inside Blackrock Spire: the arrow leads to its entrance.
+  zone map 1427
+  complete 84179 @34.8,85.3 optional
+
 step Marshal Maxwell
+  zone map 1428
   accept 5081
 
 step Mayara Brightwing
@@ -459,108 +500,23 @@ step Inside Blackrock Spire, again
   complete 4735 @34.8,85.3
   complete 5081 @34.8,85.3
 
-step The Left Piece of Lord Valthalak's Amulet
-  only Warrior,Mage
-  when turnedin 8962
-  zone map 1427
-  accept 8966 optional
-
-step The Left Piece of Lord Valthalak's Amulet
-  only Warrior,Mage
-  when onquest 8966
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1427
-  complete 8966 @39.8,96.5 optional
-
-step The Left Piece of Lord Valthalak's Amulet
-  only Warrior,Mage
-  when onquest 8966
-  zone map 1427
-  turnin 8966 optional
-
-step I See Alcaz Island In Your Future...
-  accept 8970
-
-step The Right Piece of Lord Valthalak's Amulet
-  only Paladin,Shaman,Druid
-  when turnedin 8985
-  zone map 1427
-  accept 8989 optional
-
-step Final Preparations
-  zone map 1427
-  accept 8994
-
-step The Right Piece of Lord Valthalak's Amulet
-  only Paladin,Shaman,Druid
-  when onquest 8989
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1427
-  complete 8989 @39.8,96.5 optional
-
-step The Right Piece of Lord Valthalak's Amulet
-  only Paladin,Shaman,Druid
-  when onquest 8989
-  zone map 1427
-  turnin 8989 optional
-
-step Final Preparations
-  when onquest 8994
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1427
-  complete 8994 @39.8,96.5
-
-step Final Preparations
-  when onquest 8994
-  zone map 1427
-  turnin 8994
-
-step Mea Culpa, Lord Valthalak
-  when turnedin 8994
-  zone map 1427
-  accept 8995
-
-step Mea Culpa, Lord Valthalak
-  when onquest 8995
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1427
-  complete 8995 @39.8,96.5
-
-step Mea Culpa, Lord Valthalak
-  when onquest 8995
-  tip The hand-in is inside the instance: the arrow leads to its entrance.
-  zone map 1427
-  turnin 8995 @34.8,85.3
-
-step Return to Bodley
-  when has 22056
-  when turnedin 8995
-  tip The reference data has no giver for this quest: it is handed in here once the game offers it.
-  zone map 1427
-  turnin 8996 direct @39.8,96.5 map 1427
-
-step Back to the Beginning
-  when turnedin 8996
-  zone map 1427
-  accept 8997
-
-step I See Alcaz Island In Your Future...
-  when onquest 8970
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1427
-  complete 8970 @39.8,96.5
-
-step I See Alcaz Island In Your Future...
-  when onquest 8970
-  zone map 1427
-  turnin 8970
-
 step Marshal Maxwell
   zone map 1428
   turnin 5081
 
 step Tinkee Steamboil
   turnin 4735
+
+step Stonefort the Elder
+  tip The giver stands inside the instance: the arrow leads to its entrance.
+  zone map 1427
+  accept 8644 @34.8,85.3
+
+step Stonefort the Elder
+  when onquest 8644
+  tip The hand-in is inside the instance: the arrow leads to its entrance.
+  zone map 1427
+  turnin 8644 @34.8,85.3
 
 # Loose ends: quests taken in an earlier guide and handed in in this one, once more, for whoever skipped the step.
 
@@ -569,9 +525,3 @@ step Mayara Brightwing
   tip Still in your log from an earlier guide: hand it in now.
   zone map 1428
   turnin 4766 optional
-
-step Snakestone of the Shadow Huntress
-  when onquest 5306
-  tip Still in your log from an earlier guide: hand it in now.
-  zone map 1452
-  turnin 5306 optional

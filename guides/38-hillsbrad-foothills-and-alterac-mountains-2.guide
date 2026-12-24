@@ -1,0 +1,152 @@
+guide completionist-alliance/38-hillsbrad-foothills-and-alterac-mountains-2
+title 38 Hillsbrad Foothills and Alterac Mountains, visit 2
+faction Alliance
+levels 40-54
+category Leveling
+folder Completionist 31-40
+zone Hillsbrad Foothills
+next completionist-alliance/39-stranglethorn-vale-2
+pitch On along the line: Hillsbrad Foothills and Alterac Mountains, quests of level 40 to 54.
+# Generated from the reference data: change the planner, not this file.
+# Routed 16 quests; estimated level at the end 41.2 (heuristic XP, class quests not counted).
+# Skipped: 1 exclusive with N (done).
+
+step Curator Thorius
+  when onquest 3182
+  zone map 1455
+  turnin 3182
+  accept 3201
+
+step Count Remington Ridgewell
+  when group 543
+  zone map 1453
+  accept 543
+
+step Brohann Caskbelly
+  zone map 1453
+  accept 1449
+
+step Mountaineer Pebblebitty
+  when onquest 3201
+  zone map 1432
+  turnin 3201
+
+step Worn Wooden Chest
+  zone map 1416
+  goto 39.2,14.7 "Worn Wooden Chest"
+  accept 551 item 3706 -- Found in Worn Wooden Chest
+
+step Loremaster Dibbs
+  zone map 1424
+  sethome "Southshore"
+  turnin 551
+  accept 554
+  accept 95798
+  accept 95799
+
+step Your First Horse
+  only Human
+  when available 99326
+  tip One of several exclusive quests; the route takes Your First Horse (97045). This one shows for a character the game offers it to instead.
+  zone map 1424
+  accept 99326 optional
+
+step Your First Horse
+  only Human
+  when onquest 99326
+  tip The arrow leads to one of the places where this can be done.
+  zone map 1424
+  complete 99326 @52.3,55.4 optional
+
+step Your First Horse
+  only Human
+  when onquest 99326
+  zone map 1424
+  turnin 99326 optional
+
+step Abra Cadabra
+  zone map 1424
+  turnin 95798
+
+step Gryphon Master Talonaxe
+  accept 2988
+  accept 86620
+
+step Lost Gryphon Egg
+  tip On the way back to Aerie Peak: the lost gryphon eggs lie in the hills just east of the aviary.
+  zone map 1425
+  collect 279229 x6 quest 86620.1
+
+step First Witherbark Cage and Second Witherbark Cage
+  interact 144066 quest 2988.1
+  interact 144067 quest 2988.2
+
+step Third Witherbark Cage
+  interact 144068 quest 2988.3
+
+step Gryphon Master Talonaxe
+  zone map 1424
+  turnin 2988
+  turnin 86620
+  accept 2989
+
+step Gryphon Master Talonaxe
+  complete 2989 @49.0,68.7 map 1425
+  turnin 2989
+  accept 2990
+
+step Thadius Grimshade
+  turnin 2990
+
+step Grel'borg the Miser
+  tip Grel'borg walks from the arrow north-east through the ruins to about 40,47 and back: if he isn't at the arrow, follow his path.
+  when group 543
+  tip The Perenolde Tiara is group work: elites. Grouping up is advised.
+  zone map 1416
+  collect 3684 x1 quest 543.1
+
+step Level 44
+  zone map 1416
+  level 44
+
+step Arille Azuregaze
+  accept 96609
+
+step Blood Elf Arcanist
+  zone map 1447
+  collect 274966 x10 quest 96609.1
+
+step Arille Azuregaze
+  zone map 1416
+  turnin 96609
+
+step Level 45
+  level 45
+
+step Orphan Matron Aria
+  accept 96797
+
+step Lieutenant Connar
+  zone map 1419
+  turnin 96797
+
+step Falstad Wildhammer
+  zone map 1424
+  turnin 1449
+  accept 1450
+
+step Gryphon Master Talonaxe
+  turnin 1450
+  accept 1451
+
+step Rhapsody Shindigger
+  zone map 1425
+  turnin 1451
+
+# Loose ends: quests taken in an earlier guide and handed in in this one, once more, for whoever skipped the step.
+
+step Proof of Deed
+  when onquest 3182
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1455
+  turnin 3182 optional

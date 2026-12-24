@@ -18,9 +18,9 @@ step Legends of Maraudon
 
 step Legends of Maraudon
   when onquest 7044
-  tip The reference data does not place this quest's objective: follow the quest text.
+  tip The reference data does not place this objective: it is inside Maraudon, and the arrow leads to the entrance.
   zone map 1443
-  complete 7044 @31.9,63.8
+  complete 7044 @31,60.8
 
 step Legends of Maraudon
   when onquest 7044
@@ -36,7 +36,7 @@ step The Scepter of Celebras
 
 step The Scepter of Celebras
   when onquest 7046
-  tip The reference data does not place this quest's objective: follow the quest text.
+  tip The reference data does not place this objective: it is inside Maraudon, and the arrow leads to the entrance.
   zone map 1443
   complete 7046 @31,60.8
 

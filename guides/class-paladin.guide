@@ -8,94 +8,105 @@ zone Durotar
 why Every Paladin class quest from level 10 on, in level order. The earlier ones are in the starting zone guides.
 reward text What the Paladin quests give, quest by quest: abilities, forms, pets, totems or gear.
 # Generated from the reference data: change the planner, not this file.
-# Routed 37 quests; estimated level at the end 24.0 (heuristic XP).
-# Skipped: 18 prerequisite N not in this route; 5 exclusive with N; 1 objective N (item N) outside the zones.
+# Routed 34 quests; estimated level at the end 23.6 (heuristic XP).
+# Skipped: 19 prerequisite N not in this route; 5 exclusive with N; 5 objective N (talk N) outside the zones; 1 objective N (item N) outside the zones.
 
 step Lord Grayson Shadowbreaker
   accept 3000 only Dwarf
+
+step Brother Wilhelm
+  zone Elwynn Forest
+  accept 2998 only Human
+
+step Duthorian Rall
+  zone Stormwind City
+  turnin 2998 only Human
 
 step Level 45
   level 45
 
 step Aeonas the Vindicated
-  zone map 1453
+  when turnedin 79970
+  zone Stormwind City
   accept 81762 only Paladin
 
-step A Brother In Need
-  only Paladin,Human,Dwarf
-  zone map 1453
-  accept 79946 optional
-
-step A Brother In Need
-  only Paladin,Human,Dwarf
-  zone map 1453
-  turnin 79946 @85.2,31.3 map 1420 optional
-
 step Katherine the Pure
-  zone map 1411
-  accept 96476 only Paladin
-
-step Aeonas the Vindicated
-  zone map 1448
-  complete 96476 @43.0,57.0 map 1448 only Paladin
-  turnin 96476 only Paladin
-
-step Materials of Significance
-  only Paladin
-  zone map 1448
-  accept 81790 optional
-  tip A class quest, done from the quest text: the reference data does not route it.
-  complete 81790 @44.7,52.0 optional
+  zone Durotar
+  accept 96438 only Paladin
 
 step Level 50
-  zone map 1448
   level 50
 
 step Lord Grayson Shadowbreaker
-  zone map 1411
+  zone Durotar
   accept 8415 npc 928 only Human,Dwarf
 
 step Level 60
   level 60
 
 step Duthorian Rall
+  zone Durotar
   accept 7638 only Human,Dwarf
 
 step Lord Grayson Shadowbreaker
+  zone Durotar
   turnin 7638 only Human,Dwarf
 
-step Strange Orb
-  zone map 1439
-  accept 78088 only Paladin
+step Lord Grayson Shadowbreaker
+  zone Durotar
+  accept 7641 only Human,Dwarf
 
-step Delgren the Purifier
-  zone map 1440
-  turnin 78088 only Paladin
+step Grimand Elmore
+  zone Durotar
+  turnin 7641 only Human,Dwarf
 
-step Delgren the Purifier
-  accept 78089 only Paladin
+step Grimand's Finest Work
+  only Paladin,Human,Dwarf
+  when turnedin 7642
+  zone map 1453
+  accept 7648 optional
 
 step Lord Grayson Shadowbreaker
-  zone map 1411
+  zone Durotar
   accept 7637 only Human,Dwarf
 
-step Aeonas the Vindicated
-  zone map 1448
-  accept 82135 only Paladin
+step Grimand's Finest Work
+  only Paladin,Human,Dwarf
+  when onquest 7648
+  zone map 1453
+  turnin 7648 optional
 
-step Materials of Significance
+step Katherine the Pure
+  when turnedin 79970
+  zone Stormwind City
+  turnin 81762 only Paladin
+
+step The Mysterious Merchant
   only Paladin
-  zone map 1448
-  turnin 81790 optional
+  zone map 1453
+  accept 81764 optional
+  tip A class quest, done from the quest text: the reference data does not route it.
+  complete 81764 @48.5,49.1 optional
 
-step Aeonas the Vindicated
-  zone map 1448
-  accept 81885 only Paladin
-  turnin 81885 only Paladin
+step The Mysterious Merchant
+  only Paladin
+  turnin 81764 optional
 
-step Broken Warhammer
-  zone map 1443
-  accept 79939 only Paladin
+step The Bloody Missive
+  only Paladin
+  zone map 1453
+  accept 81766 optional
+
+step Elrick, Paladin of the Silver Hand
+  only Paladin
+  zone map 1445
+  accept 81765 optional
+  tip A class quest, done from the quest text: the reference data does not route it.
+  complete 81765 @66.5,45.4 optional
+
+step Elrick, Paladin of the Silver Hand
+  only Paladin
+  turnin 81765 optional
 
 step Geologist Larksbane
   when turnedin 8315
@@ -103,54 +114,85 @@ step Geologist Larksbane
   accept 8376 only Paladin
   turnin 8376 only Paladin
 
-step Katherine the Pure
-  zone map 1411
-  accept 96438 only Paladin
-
 step Broken Warhammer
-  zone map 1443
+  zone Desolace
   turnin 96438 only Paladin
+  accept 79939 only Paladin
 
-step Katherine the Pure
-  zone map 1411
-  accept 81764 only Paladin
+step Aisarra Nightmeadow
+  zone Mount Hyjal
+  accept 96404 only Paladin,Shaman,Mage,Druid
+  accept 96422 only Paladin,Priest,Mage,Warlock
+  turnin 96404 only Paladin,Shaman,Mage,Druid
+  turnin 96422 only Paladin,Priest,Mage,Warlock
 
-step Katherine the Pure
-  zone map 1453
-  turnin 81762 only Paladin
+step Strange Orb
+  zone Darkshore
+  accept 78088 only Paladin
 
-step Elrick
-  zone map 1445
-  turnin 81764 only Paladin
-  accept 81765 only Paladin
-  turnin 81765 only Paladin
+step Delgren the Purifier
+  zone Ashenvale
+  turnin 78088 only Paladin
+  accept 78089 only Paladin
 
 step Commander Ashlam Valorfist
-  zone map 1422
+  zone Western Plaguelands
   turnin 8415 only Human,Dwarf
   accept 8414 only Human,Dwarf
 
-step Rotting Dwarf Corpse
+step Orthas
+  zone Eastern Plaguelands
+  accept 84318 only Paladin
+
+step Send Me On Me Way
+  only Paladin
+  when turnedin 84330
   zone map 1423
-  accept 84414 only Paladin
-  turnin 84414 only Paladin
-  accept 84332 only Paladin
-  turnin 84332 only Paladin
+  accept 84414 optional
 
 step Dark Summoner
   collect 12840 x20 quest 8414.1 only Human,Dwarf
 
-step Orthas
-  accept 84318 only Human,Dwarf
-
 step Orthas's Hammer
-  collect 227686 x1 quest 84318.1 only Human,Dwarf
+  collect 227686 x1 quest 84318.1 only Paladin
 
 step Orthas
-  turnin 84318 only Human,Dwarf
+  turnin 84318 only Paladin
+  accept 84319 only Paladin
+
+step Send Me On Me Way
+  only Paladin
+  when onquest 84414
+  tip The arrow leads to one of the places where this can be done.
+  zone map 1423
+  complete 84414 @23.0,73.5 optional
+
+step Send Me On Me Way
+  only Paladin
+  when onquest 84414
+  zone map 1423
+  turnin 84414 optional
+
+step Abomination
+  collect 227689 x1 quest 84319.1 only Paladin
+
+step Orthas
+  turnin 84319 only Paladin
+
+step A Thane's Gratitude
+  only Paladin
+  when turnedin 84414
+  zone map 1423
+  accept 84332 optional
+
+step A Thane's Gratitude
+  only Paladin
+  when onquest 84332
+  zone map 1423
+  turnin 84332 optional
 
 step High Priest Thel'danis
-  zone map 1422
+  zone Western Plaguelands
   turnin 8414 only Human,Dwarf
   accept 8416 only Human,Dwarf
 
@@ -158,7 +200,7 @@ step Commander Ashlam Valorfist
   turnin 8416 only Human,Dwarf
 
 step Brave Stonetorch
-  zone map 1424
+  zone Hillsbrad Foothills
   accept 81944 only Paladin
   turnin 81944 only Paladin
 
@@ -167,19 +209,20 @@ step Merideth Carlson
   accept 7645 only Human,Dwarf
 
 step Buy Enriched Manna Biscuit
-  tip Sold in 3 places: the arrow leads to the nearest vendor.
+  zone Western Plaguelands
   buy 13724 x20 nearest -- for Manna-Enriched Horse Feed
 
 step Merideth Carlson
   when onquest 7643
+  zone Hillsbrad Foothills
   turnin 7645 only Human,Dwarf
 
 step Harold Riggs
-  zone map 1437
+  zone Wetlands
   accept 96449 only Paladin
 
 step High Priest Rohan
-  zone map 1455
+  zone Ironforge
   turnin 7637 only Human,Dwarf
   accept 7639 only Human,Dwarf
   turnin 3000 only Dwarf
@@ -218,44 +261,9 @@ step Tome of Divinity
   turnin 2999 optional
 
 step Slain Scarlet Crusader
-  zone map 1426
+  zone Dun Morogh
+  complete 96449 @9.7,62.2 map 1437 only Paladin
   turnin 96449 only Paladin
-
-step Duthorian Rall
-  turnin 4485 only Human,Dwarf
-  accept 1661 only Human,Dwarf
-  turnin 1661 only Human,Dwarf
-
-step The Tome of Nobility
-  only Paladin,Human,Dwarf
-  when onquest 4486
-  zone map 1453
-  turnin 4486 optional
-
-step Tome of Divinity
-  only Paladin,Human
-  when onquest 3681
-  zone map 1453
-  turnin 3681 optional
-
-step Katherine the Pure
-  zone map 1453
-  turnin 78089 only Paladin
-  turnin 79939 only Paladin
-  turnin 82135 only Paladin
-  accept 78090 only Human,Dwarf
-  accept 79940 only Human,Dwarf
-  turnin 79940 only Human,Dwarf
-
-step Lord Grayson Shadowbreaker
-  only Paladin
-  zone map 1453
-  turnin 7670 optional
-
-step Lord Grayson Shadowbreaker
-  zone map 1453
-  turnin 7639 only Human,Dwarf
-  accept 7640 only Human,Dwarf
 
 step Tome of Divinity
   only Paladin,Dwarf
@@ -270,63 +278,91 @@ step Tome of Divinity
   zone map 1455
   turnin 2997 optional
 
+step Duthorian Rall
+  zone Stormwind City
+  turnin 4485 only Human,Dwarf
+  accept 1661 only Human,Dwarf
+  turnin 1661 only Human,Dwarf
+  turnin 78089 only Paladin
+  turnin 79939 only Paladin
+  accept 78090 only Paladin
+  turnin 7639 only Human,Dwarf
+  accept 7640 only Human,Dwarf
+
+step The Tome of Nobility
+  only Paladin,Human,Dwarf
+  when onquest 4486
+  zone map 1453
+  turnin 4486 optional
+
+step Tome of Divinity
+  only Paladin,Human
+  when onquest 3681
+  zone map 1453
+  turnin 3681 optional
+
+step Lord Grayson Shadowbreaker
+  only Paladin
+  turnin 7670 optional
+
+step The Bloody Missive
+  only Paladin
+  turnin 81766 optional
+
+step In Search of Aeonas
+  only Paladin
+  zone map 1453
+  accept 96476 optional
+  tip A class quest, done from the quest text: the reference data does not route it.
+  complete 96476 @48.5,49.1 optional
+
+step In Search of Aeonas
+  only Paladin
+  turnin 96476 optional
+
+step A Lost Brother
+  only Paladin
+  zone map 1453
+  accept 79940 optional
+  tip A class quest, done from the quest text: the reference data does not route it.
+  complete 79940 @48.5,49.1 optional
+
 step Terrordale Spirit
-  zone map 1423
+  zone Eastern Plaguelands
   kill 14564 x25 quest 7640.1 only Human,Dwarf
 
 step Lord Grayson Shadowbreaker
-  zone map 1453
+  zone Stormwind City
   turnin 7640 only Human,Dwarf
-  accept 7641 only Human,Dwarf
 
-step Grimand Elmore
-  turnin 7641 only Human,Dwarf
-
-step Grimand's Finest Work
-  only Paladin,Human,Dwarf
-  when turnedin 7642
-  zone map 1453
-  accept 7648 optional
-
-step Grimand's Finest Work
-  only Paladin,Human,Dwarf
-  when onquest 7648
-  zone map 1453
-  turnin 7648 optional
+step A Lost Brother
+  only Paladin
+  turnin 79940 optional
 
 step Ursula Deline
-  zone map 1453
-  turnin 78090 only Human,Dwarf
-  accept 78091 only Human,Dwarf
+  turnin 78090 only Paladin
+  accept 78091 only Paladin
 
 step Blackrock Shadowcaster
-  zone map 1433
-  collect 209778 x14 quest 78091.1 only Human,Dwarf
-
-step Brother Wilhelm
-  zone map 1429
-  accept 2998 only Human
+  zone Redridge Mountains
+  collect 209778 x14 quest 78091.1 only Paladin
 
 step Ursula Deline
-  zone map 1453
-  turnin 78091 only Human,Dwarf
-  accept 78092 only Human,Dwarf
+  zone Stormwind City
+  turnin 78091 only Paladin
+  accept 78092 only Paladin
 
 step Mannoroc Lasher
-  zone map 1413
-  collect 209779 x12 quest 78092.1 only Human,Dwarf
+  zone The Barrens
+  collect 209779 x12 quest 78092.1 only Paladin
 
 step Spear of Mannoroth
-  zone map 1440
-  turnin 78092 only Human,Dwarf
-  accept 78093 only Human,Dwarf
+  zone Ashenvale
+  turnin 78092 only Paladin
+  accept 78093 only Paladin
 
 step Delgren the Purifier
-  turnin 78093 only Human,Dwarf
-
-step Duthorian Rall
-  zone map 1453
-  turnin 2998 only Human
+  turnin 78093 only Paladin
 
 # Written in: quests the drafter could not route and the route does not pass. Each is taken once what it follows is handed in.
 
@@ -337,7 +373,6 @@ step The Tome of Divinity
 
 step The Tome of Divinity
   only Paladin,Human
-  zone map 1453
   turnin 1642 optional
 
 step The Tome of Divinity
@@ -369,7 +404,7 @@ step The Tome of Divinity
 
 step The Tome of Divinity
   only Paladin,Human
-  zone map 1411
+  zone Stormwind City
   turnin 1780 optional
 
 step The Tome of Divinity
@@ -399,7 +434,7 @@ step The Tome of Divinity
 
 step The Tome of Divinity
   only Paladin,Human
-  zone map 1411
+  zone Durotar
   turnin 1787 optional
 
 step The Tome of Divinity
@@ -415,7 +450,6 @@ step The Tome of Divinity
 
 step The Tome of Divinity
   only Paladin,Dwarf
-  zone map 1455
   turnin 1646 optional
 
 step The Tome of Divinity
@@ -493,7 +527,6 @@ step The Tome of Valor
 
 step The Tome of Valor
   only Paladin,Human,Dwarf
-  zone map 1453
   turnin 1649 optional
 
 step The Tome of Valor
@@ -538,28 +571,47 @@ step The Test of Righteousness
   zone map 1453
   turnin 1653 optional
 
-step Aeonas the Vindicated
+step Orders from the Grand Crusader
   only Paladin
   zone map 1453
-  accept 79970 @85.2,31.3 map 1420 optional
+  accept 79945 optional
+  tip A class quest, done from the quest text: the reference data does not route it.
+  complete 79945 @48.5,49.1 optional
 
-step Aeonas the Vindicated
+step Orders from the Grand Crusader
   only Paladin
-  zone map 1453
-  turnin 79970 optional
+  turnin 79945 optional
 
-step By The Light's Grace
-  only Paladin,Human,Dwarf
-  tip The giver stands inside the instance: the arrow leads to its entrance.
-  zone map 1420
-  accept 79963 @85.2,31.3 optional
+step Materials of Significance
+  only Paladin
+  zone map 1448
+  accept 81790 optional
+  tip A class quest, done from the quest text: the reference data does not route it.
+  complete 81790 @44.7,52.0 optional
 
-step By The Light's Grace
-  only Paladin,Human,Dwarf
-  when onquest 79963
-  tip The hand-in is inside the instance: the arrow leads to its entrance.
-  zone map 1420
-  turnin 79963 @85.2,31.3 optional
+step Materials of Significance
+  only Paladin
+  turnin 81790 optional
+
+step The Ritual
+  only Paladin
+  zone map 1448
+  accept 81885 optional
+  tip A class quest, done from the quest text: the reference data does not route it.
+  complete 81885 @45.1,52.1 optional
+
+step The Ritual
+  only Paladin
+  turnin 81885 optional
+
+step The Price of Hope
+  only Paladin
+  zone map 1448
+  accept 82135 optional
+
+step The Price of Hope
+  only Paladin
+  turnin 82135 optional
 
 step Components of Importance
   only Paladin,Priest,Shaman
@@ -570,9 +622,9 @@ step Components of Importance
 step Components of Importance
   only Paladin,Priest,Shaman
   when onquest 8965
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1427
-  complete 8965 @39.8,96.5 optional
+  tip The arrow leads to one of the places where what this quest asks for is found.
+  zone map 1424
+  complete 8965 @17.1,80.7 optional
 
 step Components of Importance
   only Paladin,Priest,Shaman
@@ -589,9 +641,9 @@ step More Components of Importance
 step More Components of Importance
   only Paladin,Shaman,Druid
   when onquest 8986
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1427
-  complete 8986 @39.8,96.5 optional
+  tip The arrow leads to one of the places where what this quest asks for is found.
+  zone map 1451
+  complete 8986 @61.2,77.0 optional
 
 step More Components of Importance
   only Paladin,Shaman,Druid

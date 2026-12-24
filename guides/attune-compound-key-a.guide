@@ -14,7 +14,7 @@ why Opens the way into the upper area of Krol'dok Stronghold. Tunk, by the smith
 
 step Krol'dok Moulding
   when has 267138
-  tip Started by an item you may have found on the way; the reference data does not say where it comes from.
+  tip Krol'dok Moulding drops from Tunk; no arrow leads there.
   zone map 2548
   accept 94980 item 267138
 

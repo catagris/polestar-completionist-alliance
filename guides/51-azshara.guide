@@ -1,0 +1,492 @@
+guide completionist-alliance/51-azshara
+title 51 Azshara
+faction Alliance
+levels 47-56
+category Leveling
+folder Completionist 51-60
+zone Azshara
+next completionist-alliance/dungeon-blackmaw-hold
+pitch On along the line: Azshara, quests of level 47 to 56.
+# Generated from the reference data: change the planner, not this file.
+# Routed 38 quests; estimated level at the end 49.4 (heuristic XP, class quests not counted).
+# Skipped: 1 profession.
+
+step The Brokering of Peace
+  when onquest 8484
+  zone map 1455
+  turnin 8484 optional
+
+step Tymor
+  zone map 1455
+  accept 3449
+  accept 3450
+
+step Xiggs Fuselighter
+  turnin 3450
+  accept 3451
+  turnin 3451
+
+step Temple of the Moon Fountain
+  zone map 1457
+  collect 5646 x1 quest 4441.1
+
+step Sentinel Dalia Sunblade
+  accept 98096
+
+step Eridan Bluewind
+  when onquest 4441
+  zone map 1448
+  turnin 4441
+  turnin 4906
+  accept 4442
+  turnin 4442
+  turnin 5157
+  accept 5158
+
+step Arei
+  zone map 1448
+  accept 4261
+
+step Kayneth Stillwind
+  when onquest 4261
+  zone map 1440
+  complete 4261 @49.4,14.5 map 1448
+  turnin 4261
+
+step Islen Waterseer
+  when onquest 5158
+  tip From Theramore, ride west into the Barrens and north up the coast to Ratchet.
+  zone map 1413
+  turnin 5158
+  accept 5159
+
+step Greta Mosshoof
+  when onquest 5159
+  zone map 1448
+  turnin 5159
+  accept 5165
+
+step Brazier of Pain and Brazier of Hatred
+  zone map 1448
+  use 12906 quest 5165.1 @36.3,56.3 map 1448
+  interact 176158 quest 5165.1
+  use 12906 quest 5165.4 @36.5,55.2 map 1448
+  interact 176161 quest 5165.4
+
+step Brazier of Suffering
+  use 12906 quest 5165.3 @36.7,53.3 map 1448
+  interact 176160 quest 5165.3
+
+step Brazier of Malice
+  use 12906 quest 5165.2 @37.7,52.7 map 1448
+  interact 176159 quest 5165.2
+
+step Greta Mosshoof
+  when onquest 5165
+  zone map 1448
+  turnin 5165
+  accept 5242
+
+step Moora, Salia and Shadow Lord Fel'dan
+  zone map 1448
+  kill 9861 x1 quest 5242.1
+  kill 9860 x1 quest 5242.2
+  collect 13207 x1 quest 5242.3
+
+step Greta Mosshoof
+  when onquest 5242
+  zone map 1448
+  turnin 5242
+
+step Commander Truesong
+  zone map 1447
+  getfp "Talrendis Point"
+  accept 88807
+  accept 92345
+  accept 89001
+
+step Mosshoof Runner
+  zone map 1440
+  collect 238463 x5 quest 89001.1
+
+step Spitelash Warrior
+  tip The Spitelash Warriors (46-47) and Screamers (47-48) hold the western shore north-east of the satyrs.
+  zone map 1447
+  kill 6190 x8 quest 88807.1
+
+step Spitelash Screamer
+  kill 6193 x8 quest 88807.2
+
+step Sanath Lim-yo
+  accept 3381
+
+step Return Trip
+  tip A repeatable quest: hand it in once, with what it asks for.
+  turnin 3421 direct optional
+
+step Thunderhead Hippogryph
+  collect 10450 x2 quest 3381.1
+
+step Sentinel Keldara Sunblade
+  accept 88857
+
+step Sanath Lim-yo
+  turnin 3381
+
+step Meeting with the Master
+  tip A repeatable quest: hand it in once, with what it asks for.
+  turnin 3503 direct optional
+
+step Ekkal
+  accept 86746
+
+step Blackmaw Pouches
+  tip For Blackmaw Hold: taken here because the route passes its giver. Leave it if you will not run the dungeon.
+  accept 97327 optional
+
+step Claws That Rend, Tusks that Gore
+  tip For Blackmaw Hold: taken here because the route passes its giver. Leave it if you will not run the dungeon.
+  accept 92069 optional
+
+step Legashi Rogue and Legashi Hellcaller
+  kill 6201 x5 quest 86746.2
+  kill 6202 x5 quest 86746.3
+
+step Legashi Satyr
+  kill 6200 x5 quest 86746.1
+
+step Kim'jael
+  accept 3601
+
+step Kim'jael's Equipment
+  collect 10717 x1 quest 3601.1
+  collect 10715 x1 quest 3601.2
+  collect 10722 x1 quest 3601.3
+  collect 10718 x1 quest 3601.4
+
+step Kim'jael
+  turnin 3601
+  accept 5534
+
+step Spitelash Battlemaster
+  collect 13815 x1 quest 5534.1
+
+step Ekkal
+  turnin 86746
+  accept 86752
+
+step Legashi Horns
+  tip A repeatable quest: hand it in once, with what it asks for.
+  turnin 86747 direct optional
+
+step Furze
+  accept 86799
+
+step Gatekeeper Rageroar
+  turnin 86752
+  accept 86791
+  turnin 86799
+  accept 86804
+
+step The Twin Bears
+  tip For Blackmaw Hold: taken here because the route passes its giver. Leave it if you will not run the dungeon.
+  accept 92066 optional
+
+step Kim'jael
+  turnin 5534
+
+step Legashi Cauldron
+  turnin 86804
+  accept 86925
+
+step Korsa
+  turnin 86791
+  accept 86777
+  accept 86792
+
+step Later, Satyr
+  tip The arrow leads to one of the places where this can be done.
+  accept 86796
+  complete 86796 @62.7,17.9
+
+step Legashi Soulstealer and Legashi Blackguard
+  kill 236867 x4 quest 86792.2
+  kill 236876 x2 quest 86792.3
+  collect 235645 x1 quest 86925.1
+
+step Legashi Hellraiser
+  kill 236874 x6 quest 86792.1
+
+step Korsa
+  turnin 86792
+
+step Later, Satyr
+  turnin 86796
+
+step Master Feardred
+  collect 235334 x1 quest 86777.1
+
+step Korsa
+  turnin 86777
+
+step Korsa
+  accept 86797
+
+step Legashi Cauldron
+  turnin 86925
+  accept 86926
+
+step Satyrweed Bramble
+  collect 235470 x5 quest 86926.1
+
+step Fel Mote
+  collect 235471 x1 quest 86926.2
+
+step Legashi Cauldron
+  turnin 86926
+  accept 86927
+
+step Gatekeeper Rageroar
+  turnin 86797
+  accept 86798
+  turnin 86927
+
+step Transmuted Tincture
+  tip The arrow leads to one of the places where this can be done.
+  accept 86812
+  complete 86812 @59.5,18.5
+
+step Transmuted Tincture
+  turnin 86812
+
+step Potential Panacea
+  tip The arrow leads to one of the places where this can be done.
+  accept 86813
+  complete 86813 @45.3,22.3
+
+step Potential Panacea
+  turnin 86813
+
+step Berdun Cliffbrew
+  turnin 89001
+  accept 89013
+  turnin 88807
+  turnin 88857
+  accept 88809
+  accept 88812
+  accept 88821
+  turnin 88812
+
+step Winter Frontier Fishery
+  when skill Fishing 1
+  tip The reference data does not place this quest's objective: follow the quest text.
+  zone map 1447
+  accept 89228 optional
+  complete 89228 @12.6,77.4 optional
+
+step Honey Wasp
+  zone map 1447
+  collect 238503 x5 quest 89013.1
+
+step Spitelash Serpent Guard
+  collect 280608 x12 quest 88809.1
+
+step Lord Sarthiss
+  collect 280610 x1 quest 88809.2
+
+step Saria Fairmoon
+  turnin 88821
+  accept 88917
+
+step Sesspira's Hoard
+  collect 238347 x1 quest 88917.1
+
+step Saria Fairmoon
+  turnin 88917
+  accept 88884
+
+step Highborne Tablet
+  collect 238244 x1 quest 88884.1
+
+step Highborne Tablet
+  collect 238245 x1 quest 88884.2
+
+step Level 55
+  level 55
+
+step Loramus Thalipedes
+  accept 91877
+
+step Highborne Tablet
+  collect 238246 x1 quest 88884.3
+
+step Saria Fairmoon
+  turnin 88884
+  accept 89037
+
+step Razorgill
+  collect 238385 x1 quest 89037.1
+
+step Saria Fairmoon
+  turnin 89037
+  accept 89038
+
+step Mark of the Queen
+  collect 238517 x1 quest 89038.1
+
+step Saria Fairmoon
+  turnin 89038
+  accept 89053
+
+step Saria Fairmoon
+  kill 239831 x1 quest 89053.1
+
+step Saria's Knapsack
+  turnin 89053
+  accept 89470
+
+step Berdun Cliffbrew
+  turnin 89013
+  turnin 88809
+  turnin 89470
+
+step Winter Frontier Fishery
+  when skill Fishing 1
+  zone map 1447
+  turnin 89228 optional
+
+step Commander Truesong
+  zone map 1447
+  accept 88813
+
+step Deadliest Catch
+  when skill Fishing 1
+  tip The reference data does not place this objective: the arrow leads to one of the places where what it asks for is found.
+  zone map 1447
+  accept 89015 optional
+  complete 89015 @81.9,80.8 optional
+
+step Warlord Krellian
+  zone map 1447
+  collect 238057 x1 quest 88813.1
+
+step Commander Truesong
+  turnin 88813
+
+step Deadliest Catch
+  when skill Fishing 1
+  zone map 1447
+  turnin 89015 optional
+
+step Gorn One Eye
+  zone map 1448
+  turnin 86798
+  accept 87346
+
+step Chieftain Bloodmaw
+  collect 236631 x1 quest 87346.1
+
+step Gorn One Eye
+  turnin 87346
+
+step Gorn One Eye
+  when group 86814
+  zone map 1448
+  accept 86814
+
+step Prince Halanox
+  when group 86814
+  tip Blackmaw Counter-Offensive is group work: elites. Grouping up is advised.
+  zone map 1447
+  kill 235892 x1 quest 86814.1
+
+step Gatekeeper Rageroar
+  when group 86814
+  zone map 1447
+  turnin 86814
+
+step Commander Truesong
+  zone map 1447
+  turnin 98096
+
+step Rune of Jin'yael
+  tip Spitelash naga guard the Ruins of Eldarath.
+  tip The Spitelash naga of the Ruins of Eldarath carry Some Rune. Tymor's runes stand among the ruins: use his Drawing Kit on each. The naga here are the ones the top-up below asks for, so these kills count towards it.
+  use 10445 quest 3449.2 @39.6,50.2 map 1447
+  collect 10564 x1 quest 3449.2
+
+step Rune of Beth'Amara
+  use 10445 quest 3449.1 @36.9,53.2 map 1447
+  collect 10563 x1 quest 3449.1
+
+step Rune of Markri
+  use 10445 quest 3449.3 @39.4,55.5 map 1447
+  collect 10565 x1 quest 3449.3
+
+step Rune of Sael'hai
+  use 10445 quest 3449.4 @42.4,64.2 map 1447
+  collect 10566 x1 quest 3449.4
+
+step Pilot Xiggs Fuselighter
+  tip Swim to the small island off the southern tip of Azshara. If Pilot Xiggs Fuselighter isn't there, fire your Standard Issue Flare Gun to signal him, and wait for him to land.
+  turnin 3449
+  accept 3461
+
+step Pay Dirt!
+  tip Humongous Crystal drops from Cliff Breaker, Cliff Thunderer, Cliff Walker: it starts this quest. The data gives it a low drop rate: take it if it comes, and move on if it does not.
+  collect 243203 x1 optional
+  accept 90813 item 243203 optional
+  complete 90813 @12.6,77.4
+
+step A Crew Under Fire
+  tip A repeatable quest: hand it in once, with what it asks for.
+  turnin 3382 direct optional
+
+step Dragonscale Leatherworking
+  when available 5141
+  tip One of several exclusive quests; the route takes Elemental Leatherworking (5144). This one shows for a character the game offers it to instead.
+  when skill Leatherworking 225
+  zone map 1447
+  accept 5141 optional
+
+step Dragonscale Leatherworking
+  when onquest 5141
+  tip The objective is inside Dire Maul: the arrow leads to its entrance.
+  zone map 1444
+  complete 5141 @62.3,25.5 optional
+
+step Dragonscale Leatherworking
+  when onquest 5141
+  zone map 1447
+  turnin 5141 optional
+
+step Pay Dirt!
+  when onquest 90813
+  zone map 1447
+  turnin 90813
+
+# Loose ends: quests taken in an earlier guide and handed in in this one, once more, for whoever skipped the step.
+
+step Felbound Ancients
+  when onquest 4441
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1448
+  turnin 4441 optional
+
+step Further Corruption
+  when onquest 4906
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1448
+  turnin 4906 optional
+
+step Collection of the Corrupt Water
+  when onquest 5157
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1448
+  turnin 5157 optional
+
+step The Brokering of Peace
+  when onquest 8484
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1455
+  turnin 8484 optional

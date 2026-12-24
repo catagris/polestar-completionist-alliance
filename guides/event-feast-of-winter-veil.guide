@@ -1,8 +1,8 @@
 guide completionist-alliance/event-feast-of-winter-veil
 title Feast of Winter Veil
 faction Alliance
-category Miscellaneous
-folder Completionist events and extras
+category Events
+folder Completionist: Feast of Winter Veil
 levels 1-60
 zone Stormwind City
 pitch The quests of Feast of Winter Veil, as far as the reference data places them.
@@ -61,6 +61,32 @@ step Stolen Winter Veil Treats
   when onquest 7042
   zone map 1416
   turnin 7042 optional
+
+step You're a Mean One...
+  when turnedin 7042
+  zone map 1416
+  accept 7043 optional
+
+step You're a Mean One...
+  when onquest 7043
+  tip The reference data does not place this objective: the arrow leads to where it is usually done.
+  zone map 1416
+  complete 7043 @40.8,67.8 optional
+
+step You're a Mean One...
+  when onquest 7043
+  zone map 1455
+  turnin 7043 optional
+
+step A Smokywood Pastures' Thank You!
+  when turnedin 7043
+  zone map 1455
+  accept 7045 optional
+
+step A Smokywood Pastures' Thank You!
+  when onquest 7045
+  zone map 1455
+  turnin 7045 optional
 
 step The Reason for the Season
   zone map 1455
@@ -129,13 +155,22 @@ step A Gaily Wrapped Present
   zone map 1454
   turnin 8768 optional
 
+step Level 40
+  level 40
+
+step A Ticking Present
+  zone map 1454
+  accept 8769 optional
+
+step A Ticking Present
+  when onquest 8769
+  zone map 1454
+  turnin 8769 optional
+
 step The Feast of Winter Veil
   when turnedin 7062
   zone map 1455
   accept 7063 optional
-
-step Level 40
-  level 40
 
 step Metzen the Reindeer
   zone map 1455
@@ -159,9 +194,9 @@ step The Hero of the Day
 
 step The Hero of the Day
   when onquest 8763
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1455
-  complete 8763 @33.7,67.2 optional
+  tip The objective is inside Dire Maul: the arrow leads to its entrance.
+  zone map 1444
+  complete 8763 @62.3,25.5 optional
 
 step The Hero of the Day
   when onquest 8763
@@ -172,38 +207,3 @@ step The Feast of Winter Veil
   when onquest 7063
   zone map 1455
   turnin 7063 optional
-
-step You're a Mean One...
-  when turnedin 7042
-  zone map 1416
-  accept 7043 optional
-
-step A Ticking Present
-  zone map 1454
-  accept 8769 optional
-
-step A Ticking Present
-  when onquest 8769
-  zone map 1454
-  turnin 8769 optional
-
-step You're a Mean One...
-  when onquest 7043
-  tip The reference data does not place this objective: the arrow leads to where it is usually done.
-  zone map 1416
-  complete 7043 @40.8,67.8 optional
-
-step You're a Mean One...
-  when onquest 7043
-  zone map 1455
-  turnin 7043 optional
-
-step A Smokywood Pastures' Thank You!
-  when turnedin 7043
-  zone map 1455
-  accept 7045 optional
-
-step A Smokywood Pastures' Thank You!
-  when onquest 7045
-  zone map 1455
-  turnin 7045 optional

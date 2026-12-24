@@ -1,0 +1,378 @@
+guide completionist-alliance/11-ashenvale
+title 11 Ashenvale
+faction Alliance
+levels 15-30
+category Leveling
+folder Completionist 11-20
+zone Ashenvale
+next completionist-alliance/dungeon-blackfathom-deeps
+pitch On along the line: Ashenvale, quests of level 15 to 30.
+# Generated from the reference data: change the planner, not this file.
+# Routed 24 quests; estimated level at the end 18.0 (heuristic XP, class quests not counted).
+
+step Sara Balloo
+  when onquest 637
+  zone map 1455
+  turnin 637
+
+step Sara Balloo
+  zone map 1455
+  accept 683
+
+step Knowledge in the Deeps
+  tip For Blackfathom Deeps: taken here because the route passes its giver. Leave it if you will not run the dungeon.
+  accept 971 optional
+
+step Jemma Quikswitch
+  when onquest 95041
+  zone map 1455
+  turnin 95041
+
+step Golnir Bouldertoe
+  when onquest 6391
+  zone map 1455
+  turnin 6391 only Dwarf,Gnome
+  accept 6388 only Dwarf,Gnome
+
+step Gryth Thurden
+  when onquest 6388
+  zone map 1455
+  getfp "Ironforge"
+  turnin 6388 only Dwarf,Gnome
+  accept 6392 only Dwarf,Gnome
+
+step King Magni Bronzebeard
+  when onquest 683
+  zone map 1455
+  turnin 683
+  accept 686
+
+step Grand Mason Marblesten
+  when onquest 686
+  zone map 1455
+  turnin 686
+
+step The Powers Below
+  when onquest 968
+  zone map 1455
+  turnin 968
+
+step Inside The Hall of Thanes
+  when complete 96395
+  zone map 1455
+  accept 96395 @28.3,47.6
+  collect 281030 @28.3,47.6
+  accept 98423 item 281030
+  complete 96394 @28.3,47.6
+  complete 96395 @28.3,47.6
+  turnin 96395 @28.3,47.6
+  complete 96403 @28.3,47.6
+  complete 96393 @28.3,47.6
+
+step Afadra Dunwall
+  when complete 96394
+  zone map 1455
+  turnin 96394
+
+step King Magni Bronzebeard
+  when complete 96393
+  zone map 1455
+  turnin 96393
+  turnin 98423
+
+step Thom Filch
+  when complete 96403
+  zone map 1455
+  turnin 96403
+
+step Me Brother, Nipsy
+  when onquest 6662
+  zone map 1453
+  turnin 6662 @64.5,7.5 map 1453
+
+step Shoni the Shilent
+  when onquest 2041
+  zone map 1453
+  turnin 2041
+
+step Brock Stoneseeker
+  when onquest 6392
+  zone map 1432
+  turnin 6392 only Dwarf,Gnome
+
+step Shindrell Swiftfire
+  zone map 1440
+  sethome "Astranaar"
+  getfp "Astranaar"
+  accept 1008
+  turnin 990
+
+step Wrathtail Myrmidon
+  zone map 1439
+  collect 5490 x20 quest 1008.1
+
+step Sentinel Onaeya
+  complete 5713 @45.9,90.4 map 1439
+  turnin 5713
+  complete 5321 @41.6,89.9 map 1439
+  turnin 5321
+
+step Level 17
+  zone map 1440
+  level 17
+
+step Sentinel Thenysil
+  accept 1070
+
+step Level 18
+  level 18
+
+step Faldreas Goeth'Shael
+  accept 1056
+
+step Raene Wolfrunner
+  accept 1054
+
+step Dal Bloodclaw
+  tip North from Mystral Lake, past Astranaar's east side, to the Thistlefur camp: Dal Bloodclaw leads the furbolgs there. Then south to Astranaar. Careful: Dal is level 25, and the furbolgs near him usually join in when he is pulled. Kill the ones along his path first so you fight him alone.
+  collect 5544 x1 quest 1054.1
+
+step Level 19
+  level 19
+
+step Talen
+  accept 1007
+
+step Ancient Statuette
+  collect 5424 x1 quest 1007.1
+
+step Talen
+  turnin 1007
+
+step Delgren the Purifier
+  turnin 967
+  accept 970
+
+step Dark Strand Cultist
+  collect 5366 x1 quest 970.1
+
+step Delgren the Purifier
+  turnin 970
+  accept 973
+
+step Ilkrud Magthrull
+  tip From the Ruins of Stardust head north-west to the Fire Scar Shrine and go in from the east side: Ilkrud and his guards hold a hill inside it. Careful: two Felslayers (22-23) stand right beside Ilkrud (24), a caster who summons voidwalkers once he is below half health. Pull the Felslayers away one at a time first, then interrupt Ilkrud or kill him fast. If your class struggles at this level, bring a friend.
+  collect 5533 x1 quest 973.1
+
+step Therysil
+  complete 945 @40.5,87.1 map 1439
+  turnin 945
+
+step Delgren the Purifier
+  turnin 973
+  accept 1140
+
+step Level 20
+  zone map 1439
+  level 20
+
+step Orendil Broadleaf
+  accept 1010
+
+step Plant Bundle
+  zone map 1440
+  collect 5437 x5 quest 1010.1
+
+step Orendil Broadleaf
+  turnin 1010
+
+step Orendil Broadleaf
+  accept 1020
+  accept 976
+
+step Circle of Imprisonment
+  interact 19901 quest 1140.1
+
+step Talen
+  zone map 1439
+  accept 1009
+
+step Ruuzel
+  collect 5445 x1 quest 1009.1
+
+step Talen
+  zone map 1440
+  turnin 1009
+
+step Circle of Imprisonment
+  interact 20352 quest 1140.2
+
+step Delgren the Purifier
+  complete 976 @29.5,16.8 map 1440
+  turnin 976
+  turnin 1140
+  accept 1167
+
+step Shindrell Swiftfire
+  turnin 1008
+  accept 1134
+
+step Pridewing Skyhunter
+  tip Careful: Sorrow Wing, a rare elite wyvern (27), flies over the Pridewing slopes and the road north: leave it alone.
+  zone map 1442
+  collect 5808 x12 quest 1134.1
+
+step Shindrell Swiftfire
+  zone map 1440
+  turnin 1134
+  turnin 1054
+
+step Pelturas Whitemoon
+  turnin 1020
+  accept 1033
+
+step Elune's Tear
+  collect 5493 x1 quest 1033.1
+
+step Pelturas Whitemoon
+  turnin 1033
+  accept 1034
+
+step Stardust Covered Bush
+  tip South-west from Astranaar: west of Mystral Lake, the stardust bushes grow among the ruins. Careful: Shadethicket Raincallers and Wood Shapers (22–24) stand among the bushes. Clear one bush at a time; don’t run through the camp.
+  collect 5494 x5 quest 1034.1
+
+step Pelturas Whitemoon
+  turnin 1034
+  accept 1035
+
+step Shadethicket Oracle
+  collect 5508 x1 quest 1035.1
+
+step Level 22
+  level 22
+
+step Gleaming Crescent Pendant
+  accept 98027
+
+step Pelturas Whitemoon
+  turnin 1035
+  turnin 98027
+
+step Elemental Bracers
+  tip The place is where players were recorded finishing it.
+  accept 1016
+  use 5456 quest 1016.1 @49.6,71.3
+  complete 1016 @49.6,71.3
+
+step Elemental Bracers
+  turnin 1016
+
+step Sentinel Velene Starstrike
+  accept 1017
+
+step Sarilus Foulborne's Head
+  zone map 1413
+  collect 5537 x1 quest 1017.1
+
+step Sentinel Velene Starstrike
+  zone map 1440
+  turnin 1017
+
+step Mark of Honor
+  tip The reference data does not place this quest's objective: follow the quest text.
+  accept 8296
+  complete 8296 @61.9,83.9
+
+step Mark of Honor
+  turnin 8296
+
+step Balthule Shadowstrike
+  zone map 1439
+  turnin 1167
+
+# Loose ends: quests taken in an earlier guide and handed in in this one, once more, for whoever skipped the step.
+
+step Sully Balloo's Letter
+  when onquest 637
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1455
+  turnin 637 optional
+
+step Therylune's Escape
+  when onquest 945
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1440
+  turnin 945 optional
+
+step The Tower of Althalaxx
+  when onquest 967
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1440
+  turnin 967 optional
+
+step The Powers Below
+  when onquest 968
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1455
+  turnin 968 optional
+
+step Trek to Ashenvale
+  when onquest 990
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1440
+  turnin 990 optional
+
+step Speak with Shoni
+  when onquest 2041
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1453
+  turnin 2041 optional
+
+step The Sleeper Has Awakened
+  when onquest 5321
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1440
+  turnin 5321 optional
+
+step One Shot.  One Kill.
+  when onquest 5713
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1440
+  turnin 5713 optional
+
+step Ride to Ironforge
+  when onquest 6391
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1455
+  turnin 6391 optional
+
+step Me Brother, Nipsy
+  when onquest 6662
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1453
+  turnin 6662 @64.5,7.5 map 1453 optional
+
+step Data Hoarders
+  when onquest 95041
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1455
+  turnin 95041 optional
+
+step Old Ironforge Incursion
+  when onquest 96393
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1455
+  turnin 96393 optional
+
+step The Restless Dead
+  when onquest 96394
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1455
+  turnin 96394 optional
+
+step Important Heirlooms
+  when onquest 96403
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1455
+  turnin 96403 optional

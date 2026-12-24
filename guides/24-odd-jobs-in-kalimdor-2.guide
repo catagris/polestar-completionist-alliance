@@ -1,0 +1,271 @@
+guide completionist-alliance/24-odd-jobs-in-kalimdor-2
+title 24 Odd jobs in Kalimdor, visit 2
+faction Alliance
+levels 30-40
+category Leveling
+folder Completionist 21-30
+zone The Barrens
+next completionist-alliance/25-dustwallow-marsh
+pitch On along the line: errands across Kalimdor, quests of level 30 to 40.
+# Generated from the reference data: change the planner, not this file.
+# Routed 11 quests; estimated level at the end 30.6 (heuristic XP, class quests not counted).
+# Skipped: 2 objective N (talk N) outside the zones.
+
+step Elling Trias
+  when onquest 1245
+  zone map 1453
+  turnin 1245
+  accept 1246
+
+step Dashel Stonefist
+  when onquest 1246
+  zone map 1453
+  turnin 1246
+  accept 1447
+
+step Dashel Stonefist
+  zone map 1453
+  kill 4961 x1 quest 1447.1
+
+step Dashel Stonefist
+  when onquest 1447
+  zone map 1453
+  turnin 1447
+  accept 1247
+
+step Elling Trias
+  when onquest 1247
+  zone map 1453
+  turnin 1247
+
+step Tyrion
+  when onquest 2746
+  zone map 1453
+  turnin 2746
+  accept 434
+
+step Lord Gregor Lescovar, Marzon the Silent Blade and Overhear Lescovar and Marzon's Conversation
+  zone map 1453
+  kill 1754 x1 quest 434.1
+  kill 1755 x1 quest 434.2
+  goto 68.7,14.4 "Overhear Lescovar and Marzon's Conversation" -- Explore for The Attack!
+
+step Elling Trias
+  when onquest 434
+  when onquest 394
+  zone map 1453
+  complete 434 @72.8,35.6 map 1453
+  turnin 434
+  accept 394
+  turnin 394
+  accept 395
+
+step Baros Alexston
+  when onquest 395
+  zone map 1453
+  turnin 395
+  accept 396
+
+step Lady Katrana Prestor
+  when onquest 396
+  zone map 1453
+  turnin 396
+
+step Level 28
+  zone map 1453
+  level 28
+
+step Elling Trias
+  accept 1248
+
+step Historian Karnik
+  when onquest 98313
+  zone map 1455
+  turnin 98313
+
+step High Explorer Magellas
+  when complete 98824
+  zone map 1455
+  turnin 98824
+
+step Thyn'tel Bladeweaver
+  zone map 1457
+  accept 1038
+
+step Velinde's Locker
+  collect 5520 x1 quest 1038.1
+
+step Thyn'tel Bladeweaver
+  turnin 1038
+  accept 1039
+
+step Level 40
+  level 40
+
+step Learning to Ride
+  only NightElf
+  zone map 1457
+  accept 97074
+
+step Learning to Ride
+  only NightElf
+  when onquest 97074
+  tip The arrow leads to one of the places where this can be done.
+  zone map 1457
+  complete 97074 @38.7,15.8
+
+step Learning to Ride
+  only NightElf
+  when onquest 97074
+  zone map 1457
+  turnin 97074
+
+step Your First Feline Friend
+  only NightElf
+  when turnedin 97074
+  zone map 1457
+  accept 95511
+
+step Your First Feline Friend
+  only NightElf
+  when onquest 95511
+  tip The arrow leads to one of the places where this can be done.
+  zone map 1457
+  complete 95511 @38.7,15.6
+
+step Your First Feline Friend
+  only NightElf
+  when onquest 95511
+  zone map 1457
+  turnin 95511
+
+step Mikhail
+  when onquest 1248
+  tip Tapoke Jahn (34) slips out of the tavern once you take The Missing Diplomat: stay close behind him. He turns on you outside, a friend joins him, and he gives up once badly hurt. If you lose him the quest fails: abandon it and take it again from Mikhail.
+  zone map 1437
+  sethome "Deepwater Tavern"
+  turnin 1248
+  accept 1249
+  turnin 1301
+  accept 1302
+
+step Tapoke "Slim" Jahn
+  zone map 1437
+  kill 4962 x1 quest 1249.1
+
+step Mikhail
+  when onquest 1249
+  zone map 1437
+  turnin 1249
+  accept 1250
+
+step Mikhail
+  when onquest 1250
+  zone map 1437
+  turnin 1250
+  accept 1264
+
+step Gazlowe
+  zone map 1413
+  accept 1180
+  accept 1112
+
+step Fiora Longears
+  zone map 1445
+  accept 1135
+
+step Highperch Wyvern
+  zone map 1441
+  collect 5809 x10 quest 1135.1
+
+step Fiora Longears
+  zone map 1445
+  turnin 1135
+
+step Kravel Koalbeard
+  zone map 1441
+  turnin 1112
+  accept 1114
+  turnin 1114
+  accept 1115
+
+step Balthule Shadowstrike
+  zone map 1439
+  accept 1143
+
+step Athrikus Narassin
+  collect 5383 x1 quest 1143.1
+
+step Balthule Shadowstrike
+  turnin 1143
+  accept 981
+
+step Delgren the Purifier
+  zone map 1440
+  turnin 981
+
+step Wharfmaster Dizzywig
+  zone map 1413
+  turnin 1039
+  accept 1040
+
+step Caravaneer Ruzzgot
+  zone map 1434
+  turnin 1040
+  turnin 1180
+
+step Level 32
+  zone map 1413
+  level 32
+
+step Mudcrush Durtfeet
+  accept 1177
+
+step Mirefin Muckdweller
+  collect 5847 x12 quest 1177.1
+
+step Mudcrush Durtfeet
+  turnin 1177
+
+step Krazek
+  turnin 1115
+
+step The Battle for Darkspear Islands!
+  tip The reference data does not place this quest's objective: follow the quest text.
+  accept 98903
+  complete 98903 @63.3,58.8
+
+step The Battle for Darkspear Islands!
+  turnin 98903
+
+# Loose ends: quests taken in an earlier guide and handed in in this one, once more, for whoever skipped the step.
+
+step The Missing Diplomat
+  when onquest 1245
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1453
+  turnin 1245 optional
+
+step James Hyal
+  when onquest 1301
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1437
+  turnin 1301 optional
+
+step Items of Some Consequence
+  when onquest 2746
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1453
+  turnin 2746 optional
+
+step For Further Study
+  when onquest 98313
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1455
+  turnin 98313 optional
+
+step Prehistoric Prism
+  when onquest 98824
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1455
+  turnin 98824 optional

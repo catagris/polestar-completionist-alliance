@@ -1,0 +1,48 @@
+guide completionist-alliance/66-last-hand-ins
+title 66 Last hand-ins
+faction Alliance
+levels 55-60
+category Leveling
+folder Completionist 61-66
+zone Eastern Plaguelands
+next completionist-alliance/dungeon-blackrock-spire
+pitch The last hand-ins in the capitals, for the work of the guide before.
+# Generated from the reference data: change the planner, not this file.
+# Routed 25 quests; estimated level at the end 55.7 (heuristic XP, class quests not counted).
+# Skipped: 3 prerequisite N not in this route; 1 exclusive with N (done).
+
+step Highlord Bolvar Fordragon
+  when onquest 6187
+  when group 6187
+  zone map 1453
+  turnin 6187
+
+step Stormwind's High Order
+  when onquest 97987
+  zone map 1453
+  turnin 97987
+
+step Arch Druid Fandral Staghelm
+  when onquest 5253
+  zone map 1457
+  turnin 5253
+
+# Loose ends: quests taken in an earlier guide and handed in in this one, once more, for whoever skipped the step.
+
+step The Crystal of Zin-Malor
+  when onquest 5253
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1457
+  turnin 5253 optional
+
+step Order Must Be Restored
+  when onquest 6187
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1453
+  turnin 6187 optional
+
+step Stormwind's High Order
+  when onquest 97987
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1453
+  turnin 97987 optional

@@ -1,137 +1,182 @@
 guide completionist-alliance/22-elwynn-forest-and-stormwind-3
 title 22 Elwynn Forest and Stormwind, visit 3
 faction Alliance
-levels 28-41
+levels 28-40
 category Leveling
 folder Completionist 21-30
 zone Elwynn Forest
 next completionist-alliance/dungeon-gnomeregan
-next completionist-alliance/23-odd-jobs-in-kalimdor-2
-pitch On along the line: Elwynn Forest and Stormwind, quests of level 28 to 41.
+pitch On along the line: Elwynn Forest and Stormwind, quests of level 28 to 40.
 # Generated from the reference data: change the planner, not this file.
-# Routed 35 quests; estimated level at the end 28.9 (heuristic XP, class quests not counted).
-# Skipped: 1 exclusive with N (done).
+# Routed 36 quests; estimated level at the end 28.7 (heuristic XP, class quests not counted).
+# Skipped: 1 objective N (item N) outside the zones.
 
-step Grimand Elmore
-  when onquest 322
+step Kimberly Grant
+  when onquest 98156
   zone map 1453
-  turnin 322
-  accept 325
+  turnin 98156
+
+step Collin Mauren
+  when onquest 1078
+  zone map 1453
+  turnin 1078
+
+step Thomas
+  zone map 1453
+  accept 1274
 
 step Gyrodrillmatic Excavationators
   tip For Gnomeregan: taken here because the route passes its giver. Leave it if you will not run the dungeon.
-  zone map 1453
   accept 2928 optional
 
 step Tinkmaster Overspark
   tip For Gnomeregan: taken here because the route passes its giver. Leave it if you will not run the dungeon.
   accept 2923 optional
 
-step Level 37
-  level 37
+step Zardeth of the Black Claw
+  accept 336
 
-step Mazen Mac'Nadir
-  accept 1363
+step Lord Baurles K. Wishock
+  turnin 336
+  turnin 1274
+  accept 1241
 
-step Acolyte Dellis
-  turnin 1363
+step Jorgen
+  turnin 1241
+  accept 1242
 
 step Level 40
   level 40
 
 step The Origins of Smithing
+  when available 80241
+  tip One of several exclusive quests; the route takes The Origins of Smithing (2758). This one shows for a character the game offers it to instead.
+  zone map 1453
+  accept 80241 optional
+
+step The Origins of Smithing
+  when onquest 80241
   tip The reference data does not place this quest's objective: follow the quest text.
-  accept 80241
-  complete 80241 @62.9,36.8
+  zone map 1453
+  complete 80241 @62.9,36.8 optional
 
 step The Origins of Smithing
-  turnin 80241
+  when onquest 80241
+  zone map 1453
+  turnin 80241 optional
 
 step The Origins of Smithing
-  when skill Blacksmithing 1
-  tip The reference data does not place this objective: the arrow leads to where it is usually done.
+  when available 2758
+  tip One of several exclusive quests; the route takes The Origins of Smithing (80241). This one shows for a character the game offers it to instead.
+  when skill Blacksmithing 210
   zone map 1453
   accept 2758 optional
 
-step Historian Karnik
-  when onquest 98313
-  zone map 1455
-  turnin 98313
-
-step High Explorer Magellas
-  when complete 98824
-  zone map 1455
-  turnin 98824
+step The Origins of Smithing
+  when onquest 2758
+  tip The reference data does not place this quest's objective: follow the quest text.
+  zone map 1453
+  complete 2758 @62.9,36.8 optional
 
 step The Origins of Smithing
-  when skill Blacksmithing 1
-  tip The reference data does not place this objective: the arrow leads to where it is usually done.
-  zone map 1455
-  complete 2758 @49.8,44.1 optional
-
-step Sven Yorgen
-  when onquest 325
-  zone map 1431
-  turnin 325
+  when onquest 2758
+  zone map 1453
+  turnin 2758 optional
 
 step Innkeeper Farley
   zone map 1429
   sethome "Goldshire"
-  turnin 69
   accept 70
 
 step Storage Chest
   collect 910 x1 quest 70.1
 
+step Garion Wendell
+  zone map 1453
+  accept 79535
+  accept 79536
+  accept 79947
+  accept 79948
+  accept 79949
+  accept 79950
+  accept 79951
+  accept 79952
+  turnin 79536
+
+step A Ludite's Guide to Caring for Your Demonic Pet
+  tip The reference data does not place this quest's objective: follow the quest text.
+  accept 79953
+
+step Research Notes
+  zone map 1434
+  collect 213165 x1 quest 79535.1
+
+step Mysterious Book
+  zone map 1443
+  collect 215817 x1 quest 79950.1
+
+step Scrolls
+  zone map 1441
+  collect 215683 x1 quest 79947.1
+
+step Waterlogged Book
+  zone map 1445
+  collect 215822 x1 quest 79952.1
+
+step Manual
+  zone map 1416
+  collect 215815 x1 quest 79948.1
+
+step Scrolls
+  zone map 1417
+  collect 215816 x1 quest 79949.1
+
+step Scrolls
+  zone map 1418
+  collect 215820 x1 quest 79951.1
+
+step Garion Wendell
+  zone map 1453
+  turnin 79535
+  turnin 79947
+  turnin 79948
+  turnin 79949
+  turnin 79950
+  turnin 79951
+  turnin 79952
+
 step Silk Cloth
-  tip Dropped by 545 kinds of mob in 30 zones: bring it from wherever you are. The arrow leads to no one for it.
+  tip Dropped by 544 kinds of mob in 30 zones: bring it from wherever you are. The arrow leads to no one for it.
+  zone map 1429
   collect 4306 x3 anywhere
 
-step Level 40
-  level 40
-
-step Randal Hunter
-  accept 97170 only Human
+step Your First Horse
+  tip The reference data does not place this objective: the arrow leads to where it is usually done.
+  accept 97045 only Human
+  complete 97045 @84.0,64.8 only Human
 
 step Your First Horse
-  only Human
-  when available 97045
-  tip One of several exclusive quests; the route takes Your First Horse (97171). This one shows for a character the game offers it to instead.
-  zone map 1429
-  accept 97045 optional
+  turnin 97045 only Human
 
-step Katie Hunter
+step Learning to Ride
+  tip The reference data does not place this objective: the arrow leads to where it is usually done.
+  accept 97170 only Human
+  complete 97170 @84.3,64.9 only Human
+
+step Learning to Ride
   zone map 1453
   turnin 97170 only Human
 
-step Your First Horse
-  only Human
-  when onquest 97045
-  zone map 1429
-  turnin 97045 optional
-
 # Loose ends: quests taken in an earlier guide and handed in in this one, once more, for whoever skipped the step.
 
-step The Legend of Stalvan
-  when onquest 69
-  tip Still in your log from an earlier guide: hand it in now.
-  zone map 1429
-  turnin 69 optional
-
-step Blessed Arm
-  when onquest 322
+step Retrieval for Mauren
+  when onquest 1078
   tip Still in your log from an earlier guide: hand it in now.
   zone map 1453
-  turnin 322 optional
+  turnin 1078 optional
 
-step For Further Study
-  when onquest 98313
+step Packaged Pristine Pelts
+  when onquest 98156
   tip Still in your log from an earlier guide: hand it in now.
-  zone map 1455
-  turnin 98313 optional
-
-step Prehistoric Prism
-  when onquest 98824
-  tip Still in your log from an earlier guide: hand it in now.
-  zone map 1455
-  turnin 98824 optional
+  zone map 1453
+  turnin 98156 optional

@@ -1,0 +1,144 @@
+guide completionist-alliance/61-odd-jobs-in-the-eastern-kingdoms-4
+title 61 Odd jobs in the Eastern Kingdoms, visit 4
+faction Alliance
+levels 58-62
+category Leveling
+folder Completionist 61-66
+zone Stranglethorn Vale
+next completionist-alliance/62-swamp-of-sorrows-2
+pitch On along the line: errands across the Eastern Kingdoms, quests of level 58 to 62.
+# Generated from the reference data: change the planner, not this file.
+# Routed 4 quests; estimated level at the end 58.2 (heuristic XP, class quests not counted).
+# Skipped: 3 prerequisite N not in this route; 1 exclusive with N (done).
+
+step Pix Xizzix
+  when group 83934
+  zone map 1434
+  accept 83934
+
+step Azuregos
+  when group 83934
+  tip Show Me the Money! is group work: elites. Grouping up is advised.
+  zone map 1447
+  collect 226404 x1 quest 83934.1
+
+step Pix Xizzix
+  when group 83934
+  zone map 1434
+  turnin 83934
+
+step Night Watch Guard
+  zone map 1431
+  accept 98372
+  accept 99267
+  turnin 98372
+  turnin 99267
+
+step Veteran of the Third War
+  zone map 1433
+  accept 93551 only Human,Dwarf,Gnome,Skyborne
+
+step Rotgath Stonebeard
+  when turnedin 95816
+  zone map 1433
+  accept 95817
+
+step Shipping Label
+  when has 280179
+  tip Started by an item you may have found on the way; the reference data does not say where it comes from.
+  zone map 1433
+  accept 98247 item 280179
+  complete 98247 @9.7,70.9
+
+step Shipping Label
+  when onquest 98247
+  zone map 1433
+  turnin 98247
+
+step You're Hired!
+  when turnedin 98247
+  zone map 1433
+  accept 100360
+  complete 100360 @9.7,70.9
+
+step You're Hired!
+  when onquest 100360
+  zone map 1433
+  turnin 100360
+
+step Special Deliveries
+  when turnedin 100360
+  zone map 1433
+  accept 100362
+  complete 100362 @9.7,70.9
+
+step Special Deliveries
+  when onquest 100362
+  zone map 1433
+  turnin 100362
+
+step Veteran of the Third War
+  zone map 2482
+  kill 265375 x1 quest 93551.1 only Human,Dwarf,Gnome,Skyborne
+
+step Veteran of the Third War
+  turnin 93551 only Human,Dwarf,Gnome,Skyborne
+
+step Level 60
+  zone map 1417
+  level 60
+
+# Written in: quests the drafter could not route and the route does not pass. Each is taken once what it follows is handed in.
+
+step Arathi Basin Resources!
+  tip Not seen on Forever yet: the data keeps this quest, but no player's recording or report shows it offered. Move on if nobody offers it.
+  tip The reference data does not place this quest's objective: follow the quest text.
+  accept 8297
+  complete 8297 @45.9,45.3
+
+step Arathi Basin Resources!
+  turnin 8297
+
+step Swift as the Wind
+  tip The arrow leads to one of the places where this can be done.
+  zone map 2521
+  accept 99203 only Skyborne
+  complete 99203 @53.8,81.3 only Skyborne
+
+step Swift as the Wind
+  turnin 99203 only Skyborne
+
+step An Epic Ride
+  tip The reference data does not place this objective: the arrow leads to one of the places where what it asks for is found.
+  accept 99216 only Skyborne
+  complete 99216 @54,80.4 only Skyborne
+
+step An Epic Ride
+  turnin 99216 only Skyborne
+
+step A Special Gift
+  when available 60870
+  tip One of several exclusive quests; the route takes Your Reward has Arrived! (60860). This one shows for a character the game offers it to instead.
+  zone map 1434
+  accept 60870 optional
+
+step A Special Gift
+  when onquest 60870
+  zone map 1434
+  turnin 60870 optional
+
+step Rift Away
+  when turnedin 84212
+  zone map 1414
+  accept 84213
+
+step Rift Away
+  when onquest 84213
+  tip The arrow leads to one of the places where this can be done.
+  zone map 1420
+  complete 84213 @53.6,57.2
+
+step Rift Away
+  when onquest 84213
+  zone map 1420
+  turnin 84213

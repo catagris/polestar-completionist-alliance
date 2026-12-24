@@ -2,7 +2,7 @@ guide completionist-alliance/pvp-battlegrounds
 title Battleground and world PvP quests
 faction Alliance
 category Miscellaneous
-folder Completionist events and extras
+folder Completionist extras
 levels 1-60
 zone Stormwind City
 pitch The battleground and world PvP quests that are done once.
@@ -263,18 +263,6 @@ step Darkspear Islands Clash
   collect 274895 x1 anywhere optional
   turnin 98898 direct optional
 
-step Irondeep Supplies
-  tip A repeatable quest: hand it in once, with what it asks for.
-  zone map 1459
-  collect 17522 x10 anywhere optional
-  turnin 5892 direct optional
-
-step Coldtooth Supplies
-  tip A repeatable quest: hand it in once, with what it asks for.
-  zone map 1459
-  collect 17542 x10 anywhere optional
-  turnin 6982 direct optional
-
 step Level 40
   level 40
 
@@ -329,6 +317,36 @@ step Darkspear Islands Clash
   zone map 1413
   turnin 98897 optional
 
+step Irondeep Supplies
+  tip A repeatable quest: hand it in once, with what it asks for.
+  zone map 1459
+  collect 17522 x10 anywhere optional
+  turnin 5892 direct optional
+
+step Coldtooth Supplies
+  tip A repeatable quest: hand it in once, with what it asks for.
+  zone map 1459
+  collect 17542 x10 anywhere optional
+  turnin 6982 direct optional
+
+step Level 54
+  level 54
+
+step CLUCK! CLUCK!
+  zone map 2482
+  accept 96601 optional
+
+step CLUCK! CLUCK!
+  when onquest 96601
+  tip The arrow leads to one of the places where what this quest asks for is found.
+  zone map 2482
+  complete 96601 @13.5,44.3 optional
+
+step CLUCK! CLUCK!
+  when onquest 96601
+  zone map 2482
+  turnin 96601 optional
+
 step Claiming Arathi Basin
   when turnedin 8374
   tip A repeatable quest: hand it in once, with what it asks for.
@@ -337,27 +355,28 @@ step Claiming Arathi Basin
   turnin 8397 direct optional
 
 step Fight for Warsong Gulch
+  when available 8402
+  tip One of several exclusive quests; the route takes Fight for Warsong Gulch (8372). This one shows for a character the game offers it to instead.
+  zone map 1413
+  accept 8402 optional
+
+step Fight for Warsong Gulch
+  when onquest 8402
+  tip The reference data does not place this quest's objective: follow the quest text.
+  zone map 1413
+  complete 8402 @63.6,58.6 optional
+
+step Fight for Warsong Gulch
+  when onquest 8402
+  zone map 1413
+  turnin 8402 optional
+
+step Fight for Warsong Gulch
   when turnedin 8372
   tip A repeatable quest: hand it in once, with what it asks for.
   zone map 1413
   collect 20558 x3 anywhere optional
   turnin 8407 direct optional
-
-step Darkspear Islands Clash
-  when turnedin 98895
-  tip A repeatable quest: hand it in once, with what it asks for.
-  zone map 1413
-  collect 274895 x1 anywhere optional
-  turnin 98900 direct optional
-
-step Begin the Attack!
-  tip A repeatable quest: hand it in once, with what it asks for.
-  zone map 1459
-  collect 17353 x1 anywhere optional
-  turnin 6846 direct optional
-
-step Level 50
-  level 50
 
 step Claiming Arathi Basin
   when available 8395
@@ -393,27 +412,23 @@ step Darkspear Islands Clash
   zone map 1413
   turnin 98899 optional
 
+step Darkspear Islands Clash
+  when turnedin 98895
+  tip A repeatable quest: hand it in once, with what it asks for.
+  zone map 1413
+  collect 274895 x1 anywhere optional
+  turnin 98900 direct optional
+
+step Begin the Attack!
+  tip A repeatable quest: hand it in once, with what it asks for.
+  zone map 1459
+  collect 17353 x1 anywhere optional
+  turnin 6846 direct optional
+
 step Master Ryson's All Seeing Eye
   tip A repeatable quest: hand it in once, with what it asks for.
   zone map 1459
   turnin 6848 direct optional
-
-step Fight for Warsong Gulch
-  when available 8402
-  tip One of several exclusive quests; the route takes Fight for Warsong Gulch (8372). This one shows for a character the game offers it to instead.
-  zone map 1413
-  accept 8402 optional
-
-step Fight for Warsong Gulch
-  when onquest 8402
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1413
-  complete 8402 @63.6,58.6 optional
-
-step Fight for Warsong Gulch
-  when onquest 8402
-  zone map 1413
-  turnin 8402 optional
 
 step Zinfizzlex's Portable Shredder Unit
   tip A repeatable quest: hand it in once, with what it asks for.
@@ -459,9 +474,6 @@ step Empty Stables
   zone map 1459
   turnin 7027 direct optional
 
-step Level 51
-  level 51
-
 step The Quartermaster
   zone map 1459
   accept 7121 optional
@@ -477,9 +489,9 @@ step Armor Scraps
 
 step Armor Scraps
   when onquest 7223
-  tip The reference data does not place this quest's objective: follow the quest text.
+  tip The reference data does not place this objective: the arrow leads to one of the places where what it asks for is found.
   zone map 1459
-  complete 7223 @43.5,15.5 optional
+  complete 7223 @50.8,33 optional
 
 step Armor Scraps
   when onquest 7223
@@ -492,6 +504,7 @@ step Brotherly Love
 
 step Brotherly Love
   when onquest 7282
+  tip The arrow leads to one of the places where this can be done.
   zone map 1459
   complete 7282 @50.7,65.7 optional
 
@@ -506,6 +519,7 @@ step Fallen Sky Lords
 
 step Fallen Sky Lords
   when onquest 7301
+  tip The arrow leads to one of the places where this can be done.
   zone map 1459
   complete 7301 @48,84 optional
 
@@ -558,9 +572,9 @@ step Wanted: ORCS!
 
 step Wanted: ORCS!
   when onquest 7402
-  tip The reference data does not place this quest's objective: follow the quest text.
+  tip The arrow leads to one of the places where what this quest asks for is found.
   zone map 1459
-  complete 7402 @43.3,16.5 optional
+  complete 7402 @45.6,16.4 optional
 
 step Wanted: ORCS!
   when onquest 7402

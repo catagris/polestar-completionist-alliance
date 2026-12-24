@@ -8,19 +8,33 @@ zone Durotar
 why Every Hunter class quest from level 10 on, in level order. The earlier ones are in the starting zone guides.
 reward text What the Hunter quests give, quest by quest: abilities, forms, pets, totems or gear.
 # Generated from the reference data: change the planner, not this file.
-# Routed 24 quests; estimated level at the end 15.2 (heuristic XP).
-# Skipped: 7 exclusive with N; 3 prerequisite N not in this route; 1 exclusive with N (done).
+# Routed 13 quests; estimated level at the end 14.1 (heuristic XP).
+# Skipped: 10 exclusive with N; 10 prerequisite N not in this route; 1 exclusive with N (done).
 
 step Jocaste
-  zone Darnassus
+  zone map 1457
   accept 6071 only NightElf
 
+step Taming the Beast
+  only Hunter,Human
+  zone map 1429
+  accept 94792 optional only Human
+  tip A class quest, done from the quest text: the reference data does not route it.
+  use 266158 quest 94792.1 only Human
+  complete 94792 @41.1,66.2 optional only Human
+
+step Taming the Beast
+  only Hunter,Human
+  zone map 1429
+  turnin 94792 optional only Human
+
 step Dazalar
-  zone Teldrassil
+  zone map 1438
   turnin 6071 only NightElf
   accept 6063 only NightElf
 
 step Webwood Lurker
+  use 15921 quest 6063.1 only Hunter,NightElf
   kill 1998 x1 quest 6063.1 only NightElf
 
 step Dazalar
@@ -28,6 +42,7 @@ step Dazalar
   accept 6101 only NightElf
 
 step Nightsaber Stalker
+  use 15922 quest 6101.1 only Hunter,NightElf
   kill 2043 x1 quest 6101.1 only NightElf
 
 step Dazalar
@@ -35,6 +50,7 @@ step Dazalar
   accept 6102 only NightElf
 
 step Strigid Screecher
+  use 15923 quest 6102.1 only Hunter,NightElf
   kill 1996 x1 quest 6102.1 only NightElf
 
 step Dazalar
@@ -55,51 +71,49 @@ step The Hunter's Path
   turnin 6072 optional
 
 step Jocaste
-  zone Darnassus
+  zone map 1457
   turnin 6103 only NightElf
 
 step Level 50
   level 50
 
 step Dorion
-  zone Darnassus
   accept 8151 npc 4205 only Hunter
 
 step Ogtinc
-  zone Azshara
+  zone map 1447
   turnin 8151 only Hunter
 
 step Ogtinc
-  zone Azshara
   accept 8153 only Hunter
 
 step Mosshoof Courser
-  zone Azshara
   collect 20017 x2 quest 8153.1 only Hunter
 
 step Ogtinc
-  zone Azshara
   turnin 8153 only Hunter
 
 step Ogtinc
-  zone Darnassus
+  zone map 1457
   accept 8231 only Hunter
 
 step Young Wavethrasher
-  zone Darnassus
   collect 20087 x6 quest 8231.1 only Hunter
 
-step Pratt McGrubben
-  zone Feralas
-  accept 82657 only Hunter,Rogue,Druid
-  turnin 82657 only Hunter,Rogue,Druid
-
 step Ogtinc
-  zone Darnassus
   turnin 8231 only Hunter
 
+step Level 58
+  level 58
+
+step Geologist Larksbane
+  when turnedin 8315
+  zone map 1451
+  accept 8377 only Hunter
+  turnin 8377 only Hunter
+
 step Olmin Burningbeard
-  zone Ironforge
+  zone map 1455
   accept 6074 only Dwarf
 
 step The Hunter's Path
@@ -116,9 +130,8 @@ step The Hunter's Path
   turnin 6721 optional
 
 step Grif Wildheart
-  zone Dun Morogh
+  zone map 1426
   turnin 6074 only Dwarf
-  accept 6064 only Dwarf
 
 step The Hunter's Path
   only Hunter,NightElf
@@ -133,35 +146,54 @@ step The Hunter's Path
   zone map 1438
   turnin 6722 optional
 
-step Large Crag Boar
-  kill 1126 x1 quest 6064.1 only Dwarf
+step Taming the Beast
+  only Hunter,Dwarf
+  zone map 1426
+  accept 6064 optional
+  tip A class quest, done from the quest text: the reference data does not route it.
+  use 15911 quest 6064.1
+  complete 6064 @45.8,53.0 optional
 
-step Grif Wildheart
-  turnin 6064 only Dwarf
-  accept 6084 only Dwarf
+step Taming the Beast
+  only Hunter,Dwarf
+  zone map 1426
+  turnin 6064 optional
 
-step Snow Leopard
-  kill 1201 x1 quest 6084.1 only Dwarf
+step Taming the Beast
+  only Hunter,Dwarf
+  zone map 1426
+  accept 6084 optional
+  tip A class quest, done from the quest text: the reference data does not route it.
+  use 15913 quest 6084.1
+  complete 6084 @45.8,53.0 optional
 
-step Grif Wildheart
-  turnin 6084 only Dwarf
-  accept 6085 only Dwarf
+step Taming the Beast
+  only Hunter,Dwarf
+  zone map 1426
+  turnin 6084 optional
 
-step Ice Claw Bear
-  kill 1196 x1 quest 6085.1 only Dwarf
+step Taming the Beast
+  only Hunter,Dwarf
+  zone map 1426
+  accept 6085 optional
+  tip A class quest, done from the quest text: the reference data does not route it.
+  use 15908 quest 6085.1
+  complete 6085 @45.8,53.0 optional
 
-step Level 58
-  level 58
+step Taming the Beast
+  only Hunter,Dwarf
+  zone map 1426
+  turnin 6085 optional
 
-step Geologist Larksbane
-  when turnedin 8315
-  zone Silithus
-  accept 8377 only Hunter
-  turnin 8377 only Hunter
+step Training the Beast
+  only Hunter,Dwarf
+  zone map 1426
+  accept 6086 optional
 
-step Grif Wildheart
-  turnin 6085 only Dwarf
-  accept 6086 only Dwarf
+step Training the Beast
+  only Hunter,Dwarf
+  zone map 1426
+  turnin 6086 optional
 
 step The Hunter's Path
   only Hunter,Dwarf
@@ -176,85 +208,97 @@ step The Hunter's Path
   zone map 1426
   turnin 6075 optional
 
-step Belia Thundergranite
-  zone Ironforge
-  turnin 6086 only Dwarf
-
-step Josephine Carson
-  zone Elwynn Forest
-  accept 94792 only Hunter
-
-step Rockhide Boar
-  kill 524 x1 quest 94792.1 only Hunter
-
-step Josephine Carson
-  turnin 94792 only Hunter
-  accept 94863 only Hunter
-
-step Gray Forest Wolf
-  kill 1922 x1 quest 94863.1 only Hunter
-
-step Josephine Carson
-  turnin 94863 only Hunter
-  accept 94864 only Hunter
-
-step Young Forest Bear
-  kill 822 x1 quest 94864.1 only Hunter
-
-step Josephine Carson
-  turnin 94864 only Hunter
-  accept 94793 only Hunter
-  turnin 94793 only Hunter
-
-step Bloodmage Lynnore
-  zone Blasted Lands
-  accept 81919 only Hunter,Druid
-
-step Calefactus the Unleashed
-  collect 220213 x1 quest 81919.1 only Hunter,Druid
-
-step Bloodmage Lynnore
-  turnin 81919 only Hunter,Druid
-
-step Quel'ana Quickgale
-  zone map 2521
-  accept 94978 only Skyborne
-
-step Windsong Crawler
-  kill 254588 x1 quest 94978.1 only Skyborne
-
 step Elayaa Easewind
+  zone map 2521
   accept 94007 only Skyborne
 
 step Quel'ana Quickgale
   turnin 94007 only Skyborne
-  turnin 94978 only Skyborne
-  accept 94979 only Skyborne
-
-step Ornery Galestrider
-  kill 251707 x1 quest 94979.1 only Skyborne
-
-step Quel'ana Quickgale
-  turnin 94979 only Skyborne
 
 step Taming the Beast
   only Hunter,Skyborne
   zone map 2521
-  accept 94013 optional
+  accept 94978 optional
   tip A class quest, done from the quest text: the reference data does not route it.
+  complete 94978 @59.6,72.6 optional
+
+step Taming the Beast
+  tip Quel'ana Quickgale takes back the first Taming Rod and hands you two more, one at a time: Ornery Galestriders and Vuldren Alphas roam the fields just north of her. Tame each with its rod and bring the rod back to her. Quel'dora Quickgale, beside her, teaches Beast Training.
+  only Hunter,Skyborne
+  zone map 2521
+  turnin 94978 optional
+
+step Taming the Beast
+  only Hunter,Skyborne
+  zone map 2521
+  accept 94979 optional
+  tip A class quest, done from the quest text: the reference data does not route it.
+  complete 94979 @59.6,72.6 optional
+
+step Taming the Beast
+  only Hunter,Skyborne
+  zone map 2521
+  turnin 94979 optional
+
+step Taming the Beast
+  only Hunter,Skyborne
+  tip A class quest, done from the quest text: the reference data does not route it.
+  zone map 2521
+  accept 94013 optional
   complete 94013 @59.6,72.6 optional
 
 step Taming the Beast
   only Hunter,Skyborne
+  zone map 2521
   turnin 94013 optional
+
+# Written in: quests the drafter could not route and the route does not pass. Each is taken once what it follows is handed in.
 
 step Training the Beast
   only Hunter,Skyborne
   zone map 2521
   accept 94050 optional
+
+step Training the Beast
+  only Hunter,Skyborne
+  zone map 2521
   turnin 94050 optional
 
-# Written in: quests the drafter could not route and the route does not pass. Each is taken once what it follows is handed in.
+step Taming the Beast
+  only Hunter
+  zone map 1429
+  accept 94863 optional
+  tip A class quest, done from the quest text: the reference data does not route it.
+  use 266253 quest 94863.1
+  complete 94863 @41.1,66.2 optional
+
+step Taming the Beast
+  only Hunter
+  zone map 1429
+  turnin 94863 optional
+
+step Taming the Beast
+  only Hunter
+  zone map 1429
+  accept 94864 optional
+  tip A class quest, done from the quest text: the reference data does not route it.
+  use 266254 quest 94864.1
+  complete 94864 @41.1,66.2 optional
+
+step Taming the Beast
+  only Hunter
+  zone map 1429
+  turnin 94864 optional
+
+step Training the Beast
+  only Hunter
+  zone map 1429
+  accept 94793 optional
+
+step Training the Beast
+  only Hunter
+  zone map 1429
+  turnin 94793 optional
 
 step The Hunter's Path
   only Hunter,NightElf
@@ -282,6 +326,19 @@ step The Hunter's Path
   zone map 1426
   turnin 6076 optional
 
+step Wild Leather Vest
+  only Hunter,Rogue,Druid
+  when available 82657
+  tip One of several exclusive quests; the route takes Wild Leather Vest (2849). This one shows for a character the game offers it to instead.
+  zone map 1444
+  accept 82657 optional
+
+step Wild Leather Vest
+  only Hunter,Rogue,Druid
+  when onquest 82657
+  zone map 1444
+  turnin 82657 optional
+
 step Components of Importance
   only Hunter,Rogue
   when turnedin 8961
@@ -291,9 +348,9 @@ step Components of Importance
 step Components of Importance
   only Hunter,Rogue
   when onquest 8964
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1427
-  complete 8964 @39.8,96.5 optional
+  tip The reference data does not place this objective: the arrow leads to one of the places where what it asks for is found.
+  zone map 1423
+  complete 8964 @84,83.2 optional
 
 step Components of Importance
   only Hunter,Rogue
@@ -310,11 +367,12 @@ step More Components of Importance
 step More Components of Importance
   only Hunter,Warlock
   when onquest 8988
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1427
-  complete 8988 @39.8,96.5 optional
+  tip The arrow leads to one of the places where what this quest asks for is found.
+  zone map 1424
+  complete 8988 @17.1,80.7 optional
 
 step Level 60
+  zone map 1424
   level 60
 
 step Ancient Sinew Wrapped Lamina
@@ -326,9 +384,9 @@ step Ancient Sinew Wrapped Lamina
 step Ancient Sinew Wrapped Lamina
   only Hunter
   when onquest 7634
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1448
-  complete 7634 @46.7,24.1 optional
+  tip The arrow leads to one of the places where what this quest asks for is found.
+  zone map 1452
+  complete 7634 @56.7,51.9 optional
 
 step Ancient Sinew Wrapped Lamina
   only Hunter

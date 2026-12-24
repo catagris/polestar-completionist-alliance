@@ -5,20 +5,17 @@ category Dungeons
 folder Completionist dungeons and raids
 levels 34-45
 zone The Barrens
-next completionist-alliance/37-thousand-needles-2
+next completionist-alliance/35-elwynn-forest-and-stormwind-4
 pitch Razorfen Downs, in The Barrens.
 why Every Alliance quest of Razorfen Downs: the chains that lead to it, the pick-ups before the run and the hand-ins after it.
 
-step Level 39
-  zone map 1453
-  level 39
-
 step Archbishop Benedictus
+  zone map 1453
   accept 3636
 
-step Getting there
+step Without a group
   zone map 1413
-  note The entrance is in The Barrens: the arrow leads to it.
+  note No group for this dungeon yet? Open "35 Elwynn Forest and Stormwind, visit 4" from the guide menu: the route goes on there, and this guide keeps your place.
 
 step Myriam Moonsinger
   accept 6626
@@ -27,8 +24,12 @@ step Archmage Lan'dalock
   zone map 1416
   accept 96773
 
-step Inside Razorfen Downs
+step Enter Razorfen Downs
+  tip The entrance is in The Barrens: the arrow leads to it.
   zone map 1413
+  enter "Razorfen Downs" @49.8,93
+
+step Inside Razorfen Downs
   accept 3523 @49.8,93
   complete 6626 @49.8,93
   turnin 3523 @49.8,93
@@ -49,10 +50,12 @@ step Rot and Regret
   accept 93404
 
 step Rot and Regret
-  tip The reference data does not place this quest's objective: follow the quest text.
-  complete 93404 @69.66,71.78
+  tip The reference data does not place this objective: it is inside Maraudon, and the arrow leads to the entrance.
+  zone map 1443
+  complete 93404 @31,60.8
 
 step Rot and Regret
+  zone map 2652
   turnin 93404
 
 step Passing the Blame
@@ -85,6 +88,28 @@ step Not on Squealing Terms
   when onquest 93606
   zone map 2652
   turnin 93606
+
+step Level 39
+  zone map 2652
+  level 39
+
+step Forlorn Necklace
+  when turnedin 93606
+  when has 260247
+  tip Forlorn Necklace is a reward of the quest Not on Squealing Terms.
+  zone map 2652
+  accept 93609 item 260247
+
+step Forlorn Necklace
+  when onquest 93609
+  tip The reference data does not place this quest's objective: follow the quest text.
+  zone map 2652
+  complete 93609 @53.3,76.0
+
+step Forlorn Necklace
+  when onquest 93609
+  zone map 2652
+  turnin 93609
 
 step Inside Razorfen Downs
   zone map 1413

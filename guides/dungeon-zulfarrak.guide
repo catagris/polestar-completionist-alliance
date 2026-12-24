@@ -5,12 +5,64 @@ category Dungeons
 folder Completionist dungeons and raids
 levels 40-50
 zone Tanaris
-next completionist-alliance/42-dun-morogh-and-ironforge-3
+next completionist-alliance/42-searing-gorge
 pitch Zul'Farrak, in Tanaris.
 why Every Alliance quest of Zul'Farrak: the chains that lead to it, the pick-ups before the run and the hand-ins after it.
 
-step Getting there
-  note The entrance is in Tanaris: the arrow leads to it.
+step Without a group
+  note No group for this dungeon yet? Open "42 Searing Gorge" from the guide menu: the route goes on there, and this guide keeps your place.
+
+step The Horn of Xelthos
+  only Rogue
+  zone Silverpine Forest
+  accept 78261
+
+step The Horn of Xelthos
+  only Rogue
+  tip The reference data does not place this objective: it is inside Shadowfang Keep, and the arrow leads to the entrance.
+  zone Silverpine Forest
+  complete 78261 @45,67.9
+
+step The Horn of Xelthos
+  only Rogue
+  zone Silverpine Forest
+  turnin 78261
+
+step The Horn of Xelthos
+  only Rogue
+  zone Silverpine Forest
+  accept 78307
+
+step The Horn of Xelthos
+  only Rogue
+  zone Silverpine Forest
+  turnin 78307
+
+step The Eye of Bhossca
+  only Rogue
+  zone Silverpine Forest
+  accept 78676
+
+step The Eye of Bhossca
+  only Rogue
+  tip The reference data does not place this objective: it is inside Scarlet Monastery, and the arrow leads to the entrance.
+  zone Tirisfal Glades
+  complete 78676 @85.2,31.3
+
+step The Eye of Bhossca
+  only Rogue
+  zone Silverpine Forest
+  turnin 78676
+
+step The Eye of Bhossca
+  only Rogue
+  zone Silverpine Forest
+  accept 78699
+
+step The Eye of Bhossca
+  only Rogue
+  zone Silverpine Forest
+  turnin 78699
 
 step Chief Engineer Bilgewhizzle
   zone Tanaris
@@ -44,6 +96,11 @@ step Anastasia Hartwell
   zone Undercity
   accept 2861
 
+step Enter Zul'Farrak
+  tip The entrance is in Tanaris: the arrow leads to it.
+  zone Tanaris
+  enter "Zul'Farrak" @39.8,21.8
+
 step Inside Zul'Farrak
   zone Tanaris
   collect 8623
@@ -74,6 +131,67 @@ step Archmage Lan'dalock
   zone Alterac Mountains
   turnin 96770
 
+step Level 45
+  level 45
+
+step Fool Me Twice
+  only Rogue
+  zone Alterac Mountains
+  accept 80526
+
+step Fool Me Twice
+  only Rogue
+  zone Alterac Mountains
+  turnin 80526
+
+step Fahrad
+  only Rogue
+  zone Alterac Mountains
+  accept 80411
+
+step Inside Zul'Farrak
+  only Rogue
+  zone Tanaris
+  complete 80411 @39.8,21.8
+
+step Owen Thadd
+  only Mage
+  zone Undercity
+  accept 82084
+
+step Inside Zul'Farrak
+  only Mage
+  zone Tanaris
+  complete 82084 @39.8,21.8
+
+step Fahrad
+  only Rogue
+  zone Alterac Mountains
+  turnin 80411
+
+step Inside Zul'Farrak
+  zone Tanaris
+  accept 351 item 8623
+
+step Homing Robot OOX-17/TN
+  zone Tanaris
+  turnin 351
+
+step Rescue OOX-17/TN!
+  zone map 1446
+  accept 648
+
+step Rescue OOX-17/TN!
+  when onquest 648
+  tip The arrow leads to one of the places where this can be done.
+  zone map 1446
+  complete 648 @67.1,23.2
+
+step Rescue OOX-17/TN!
+  when onquest 648
+  zone map 1434
+  turnin 648
+
 step Thadius Grimshade
   zone Blasted Lands
   turnin 2991
@@ -85,6 +203,11 @@ step Wizzle Brassbolts
 step Tabetha
   zone Dustwallow Marsh
   turnin 2861
+
+step Owen Thadd
+  only Mage
+  zone Undercity
+  turnin 82084
 
 step Tran'rek
   zone Tanaris
@@ -103,49 +226,22 @@ step Tran'rek
   zone Tanaris
   turnin 2865
 
-step Level 43
-  level 43
-
-step Inside Zul'Farrak
-  zone Tanaris
-  accept 351 item 8623
-
-step Homing Robot OOX-17/TN
-  zone Tanaris
-  turnin 351
-
-step Rescue OOX-17/TN!
-  zone map 1446
-  accept 648
-
-step Owen Thadd
-  only Mage
-  zone Undercity
-  accept 82084
-
-step Inside Zul'Farrak
-  only Mage
-  zone Tanaris
-  complete 82084 @39.8,21.8
-
-step Owen Thadd
-  only Mage
-  zone Undercity
-  turnin 82084
-
-step Rescue OOX-17/TN!
-  when onquest 648
-  zone map 1446
-  complete 648 @67.1,23.2
-
-step Rescue OOX-17/TN!
-  when onquest 648
-  zone map 1434
-  turnin 648
-
 step Tabetha
   zone Dustwallow Marsh
   turnin 2846
+
+# Written in: quests the drafter could not route and the route does not pass. Each is taken once what it follows is handed in.
+
+step Wildmane the Elder
+  tip The giver stands inside the instance: the arrow leads to its entrance.
+  zone map 1446
+  accept 8676 @39.8,21.8
+
+step Wildmane the Elder
+  when onquest 8676
+  tip The hand-in is inside the instance: the arrow leads to its entrance.
+  zone map 1446
+  turnin 8676 @39.8,21.8
 
 # Loose ends: quests taken in an earlier guide and handed in in this one, once more, for whoever skipped the step.
 

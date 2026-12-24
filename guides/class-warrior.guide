@@ -2,14 +2,14 @@ guide completionist-alliance/class-warrior
 title Warrior class quests
 faction Alliance
 class Warrior
-levels 10-62
+levels 10-60
 category Class
 zone Durotar
 why Every Warrior class quest from level 10 on, in level order. The earlier ones are in the starting zone guides.
 reward text What the Warrior quests give, quest by quest: abilities, forms, pets, totems or gear.
 # Generated from the reference data: change the planner, not this file.
-# Routed 34 quests; estimated level at the end 17.8 (heuristic XP).
-# Skipped: 6 prerequisite N not in this route; 5 exclusive with N; 4 objective N (item N) outside the zones; 1 profession.
+# Routed 35 quests; estimated level at the end 18.2 (heuristic XP).
+# Skipped: 6 prerequisite N not in this route; 5 exclusive with N; 5 objective N (item N) outside the zones; 1 profession.
 
 step Bartleby the Drunk
   only Warrior,Human,Skyborne
@@ -23,6 +23,7 @@ step Bartleby the Drunk
   turnin 1639 optional only Human,Skyborne
 
 step A Warrior's Training
+  tip Ilsa Corbin trains warriors in Old Town, near Osric's shop; the tram from Ironforge arrives in the Dwarven District, north of it. Harry Burlguard and Bartleby stand together by the Pig and Whistle Tavern there. Bartleby fights you for his mug. If Ilsa doesn't offer A Warrior's Training, go straight to Harry: he gives Bartleby the Drunk without it.
   only Warrior,Human,Skyborne
   zone map 1429
   accept 1638 optional only Human,Skyborne
@@ -106,32 +107,7 @@ step Alonso
   zone map 1440
   accept 78134 only Warrior
 
-step Level 15
-  level 15
-
-step Dragonslayer's Shield
-  only Warrior
-  zone map 1440
-  accept 78133 optional
-  tip A class quest, done from the quest text: the reference data does not route it.
-  complete 78133 @42,69.2 optional
-
-step Level 15
-  level 15
-
-step Dragonslayer's Helm
-  only Warrior
-  zone map 1440
-  accept 78132 optional
-  tip A class quest, done from the quest text: the reference data does not route it.
-  complete 78132 @42,69.2 optional
-
-step Dragonslayer's Shield
-  only Warrior
-  zone map 1440
-  turnin 78133 optional
-
-step Dark Iron Entrepreneur
+step Buy Dragonslayer's Lance
   zone map 1437
   buy 209874 x1 nearest -- for Dragonslayer's Lance
 
@@ -157,13 +133,12 @@ step Alonso
   zone map 1440
   turnin 78134 only Warrior
 
-step Dragonslayer's Helm
-  only Warrior
-  zone map 1440
-  turnin 78132 optional
+step Innkeeper Wiley
+  zone map 1413
+  accept 96383 only Warrior,Paladin,Hunter
+  turnin 96383 only Warrior,Paladin,Hunter
 
 step Level 50
-  zone map 1440
   level 50
 
 step Darnath Bladesinger
@@ -175,84 +150,38 @@ step Kelv Sternhammer
   accept 1718 npc 5113 only Warrior
 
 step Klannoc Macleod
-  zone map 1413
   turnin 1718 only Warrior
-
-step Klannoc Macleod
   accept 1719 only Warrior
+
+step Level 60
+  level 60
+
+step Rhylin Stonethorn
+  zone map 2482
+  accept 96351 only Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid
+
+step Aisarra Nightmeadow
+  turnin 96351 only Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid
+
+step Aisarra Nightmeadow
+  zone map 1457
+  accept 96414 only Warrior,Paladin,Hunter
+  turnin 96414 only Warrior,Paladin,Hunter
+
+step Darnath Bladesinger
+  accept 1698 npc 7315 only Warrior
+
+step Aisarra Nightmeadow
+  accept 96344 only Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid
+  turnin 96344 only Warrior,Paladin,Hunter,Priest,Shaman,Mage,Warlock,Druid
 
 step Big Will and Step on the grate to begin the Affray
   kill 6238 x1 quest 1719.1 only Warrior
+  goto 68.6,48.7 "Step on the grate to begin the Affray" -- Explore for The Affray
 
 step Klannoc Macleod
-  zone map 1457
   turnin 1719 only Warrior
-
-step Klannoc Macleod
-  zone map 1440
   accept 1791 only Warrior
-
-step Level 58
-  level 58
-
-step Darnath Bladesinger
-  zone map 1457
-  accept 1698 npc 7315 only Warrior
-
-step Sebastian Jurgens
-  zone map 1446
-  accept 84213 only Warrior
-
-step Half-Buried Mech
-  accept 84135 only Warrior
-  turnin 84135 only Warrior
-
-step Red Bag
-  zone map 1428
-  accept 84211 npc 218236 only Warrior
-
-step Sulfuron Smuggler
-  zone map 1427
-  collect 226698 x1 quest 84211.1 only Warrior
-  collect 226699 x1 quest 84211.2 only Warrior
-
-step More Components of Importance
-  only Warrior,Rogue
-  when turnedin 8970
-  zone map 1427
-  accept 8985 optional
-
-step More Components of Importance
-  only Warrior,Rogue
-  when onquest 8985
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1427
-  complete 8985 @39.8,96.5 optional
-
-step More Components of Importance
-  only Warrior,Rogue
-  when onquest 8985
-  zone map 1427
-  turnin 8985 optional
-
-step Components of Importance
-  only Warrior,Mage
-  when turnedin 8961
-  zone map 1427
-  accept 8962 optional
-
-step Components of Importance
-  only Warrior,Mage
-  when onquest 8962
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1427
-  complete 8962 @39.8,96.5 optional
-
-step Components of Importance
-  only Warrior,Mage
-  when onquest 8962
-  zone map 1427
-  turnin 8962 optional
 
 step Geologist Larksbane
   when turnedin 8315
@@ -298,10 +227,6 @@ step Fallen Hero of the Horde
   zone map 1435
   turnin 8424 only Warrior
 
-step Mech Arm
-  zone map 1436
-  turnin 84213 only Warrior
-
 step Furen Longbeard
   zone map 1453
   turnin 1702 only Warrior
@@ -327,9 +252,9 @@ step Sunscorched Shells
 step Sunscorched Shells
   only Warrior
   when onquest 1710
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1457
-  complete 1710 @59.5,45.4 optional
+  tip The arrow leads to one of the places where what this quest asks for is found.
+  zone map 1441
+  complete 1710 @11.4,36.8 optional
 
 step Sunscorched Shells
   only Warrior
@@ -358,9 +283,9 @@ step Iron Coral
 step Iron Coral
   only Warrior
   when onquest 1708
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1455
-  complete 1708 @67.9,46.1 optional
+  tip The arrow leads to one of the places where what this quest asks for is found.
+  zone map 1437
+  complete 1708 @8.9,70.2 optional
 
 step Iron Coral
   only Warrior
@@ -379,6 +304,20 @@ step Klockmort's Creation
   when onquest 1709
   zone map 1455
   turnin 1709 optional
+
+step Bath'rah the Windwatcher
+  zone map 1416
+  turnin 1791 only Warrior
+
+step Seena Skybreaker
+  zone map 2521
+  accept 94003 only Skyborne
+
+step Zaal Stormshield
+  collect 263993 x1 quest 94003.1 only Skyborne
+
+step Seena Skybreaker
+  turnin 94003 only Skyborne
 
 step Beat Bartleby
   only Warrior
@@ -417,9 +356,9 @@ step Burning Blood
 step Burning Blood
   only Warrior
   when onquest 1705
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1453
-  complete 1705 @59.7,33.8 optional
+  tip The arrow leads to one of the places where what this quest asks for is found.
+  zone map 1431
+  complete 1705 @64.1,72.7 optional
 
 step Burning Blood
   only Warrior
@@ -487,9 +426,29 @@ step Dead-tooth Jack
   zone map 1429
   turnin 1667 optional
 
-step Bath'rah the Windwatcher
-  zone map 1416
-  turnin 1791 only Warrior
+step Dragonslayer's Helm
+  only Warrior
+  zone map 1440
+  accept 78132 optional
+  tip A class quest, done from the quest text: the reference data does not route it.
+  complete 78132 @42,69.2 optional
+
+step Dragonslayer's Helm
+  only Warrior
+  zone map 1440
+  turnin 78132 optional
+
+step Dragonslayer's Shield
+  only Warrior
+  zone map 1440
+  accept 78133 optional
+  tip A class quest, done from the quest text: the reference data does not route it.
+  complete 78133 @42,69.2 optional
+
+step Dragonslayer's Shield
+  only Warrior
+  zone map 1440
+  turnin 78133 optional
 
 step Cyclonian
   only Warrior
@@ -531,10 +490,6 @@ step Whirlwind Weapon
   accept 1792 optional
   turnin 1792 optional
 
-step Nami
-  zone map 1452
-  turnin 84211 only Warrior
-
 step Lorax's Tale
   only Warrior,Paladin,Shaman
   zone map 1452
@@ -547,17 +502,67 @@ step Lorax's Tale
   zone map 1452
   turnin 5126 optional
 
-step Seena Skybreaker
-  zone map 2521
-  accept 94003 only Skyborne
+step Secret of the Barrow Deeps
+  only Warrior,Paladin,Rogue,Shaman,Druid
+  zone map 1452
+  accept 96265 optional
 
-step Zaal Stormshield
-  collect 263993 x1 quest 94003.1 only Skyborne
+step Secret of the Barrow Deeps
+  only Warrior,Paladin,Rogue,Shaman,Druid
+  zone map 1452
+  turnin 96265 optional
 
-step Seena Skybreaker
-  turnin 94003 only Skyborne
+step Secret of the Barrow Deeps
+  only Warrior,Paladin,Hunter,Rogue,Shaman,Druid
+  zone map 1452
+  accept 96266 optional
+  tip A class quest, done from the quest text: the reference data does not route it.
+  complete 96266 @53.0,40.4 optional
+
+step Secret of the Barrow Deeps
+  only Warrior,Paladin,Hunter,Rogue,Shaman,Druid
+  zone map 1452
+  turnin 96266 optional
 
 # Written in: quests the drafter could not route and the route does not pass. Each is taken once what it follows is handed in.
+
+step Components of Importance
+  only Warrior,Mage
+  when turnedin 8961
+  zone map 1427
+  accept 8962 optional
+
+step Components of Importance
+  only Warrior,Mage
+  when onquest 8962
+  tip The arrow leads to one of the places where what this quest asks for is found.
+  zone map 1451
+  complete 8962 @61.2,77.0 optional
+
+step Components of Importance
+  only Warrior,Mage
+  when onquest 8962
+  zone map 1427
+  turnin 8962 optional
+
+step More Components of Importance
+  only Warrior,Rogue
+  when turnedin 8970
+  zone map 1427
+  accept 8985 optional
+
+step More Components of Importance
+  only Warrior,Rogue
+  when onquest 8985
+  tip The reference data does not place this objective: the arrow leads to one of the places where what it asks for is found.
+  zone map 1452
+  complete 8985 @61.8,68.6 optional
+
+step More Components of Importance
+  only Warrior,Rogue
+  when onquest 8985
+  zone map 1427
+  turnin 8985 optional
 
 step Anthion's Parting Words
   only Warrior
@@ -568,12 +573,18 @@ step Anthion's Parting Words
 step Anthion's Parting Words
   only Warrior
   when onquest 84186
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1423
-  complete 84186 @26.1,11.3 optional
+  tip The objective is inside Scholomance: the arrow leads to its entrance.
+  zone map 1422
+  complete 84186 @69.9,74 optional
 
 step Anthion's Parting Words
   only Warrior
   when onquest 84186
-  zone map 1426
+  zone map 1455
   turnin 84186 optional
+
+step Legacy of Valor
+  only Warrior
+  tip The reference data has no giver for this quest: it is handed in here once the game offers it.
+  zone map 1428
+  turnin 84124 direct @39.5,27.8 map 1428 optional

@@ -1,0 +1,331 @@
+guide completionist-alliance/23-wetlands-2
+title 23 Wetlands, visit 2
+faction Alliance
+levels 27-40
+category Leveling
+folder Completionist 21-30
+zone Wetlands
+next completionist-alliance/dungeon-excavation-site-wetlands
+pitch On along the line: Wetlands, quests of level 27 to 40.
+# Generated from the reference data: change the planner, not this file.
+# Routed 13 quests; estimated level at the end 28.1 (heuristic XP, class quests not counted).
+# Skipped: 1 objective N (talk N) outside the zones.
+
+step A Ludite's Guide to Caring for Your Demonic Pet
+  tip The reference data does not place this quest's objective: follow the quest text.
+  zone map 1453
+  complete 79953 @48.9,86.5
+
+step Warden Thelwater
+  when onquest 70
+  zone map 1453
+  accept 392
+  turnin 70
+  accept 72
+  turnin 72
+  accept 74
+
+step Baros Alexston
+  when onquest 392
+  zone map 1453
+  turnin 392
+  accept 393
+
+step Master Mathias Shaw
+  when onquest 393
+  zone map 1453
+  turnin 393
+  accept 350
+
+step Elling Trias
+  when onquest 350
+  zone map 1453
+  turnin 350
+  turnin 1242
+  accept 1243
+  accept 2745
+
+step Tyrion
+  when onquest 2745
+  zone map 1453
+  turnin 2745
+  accept 2746
+
+step Fire Hardened Mail
+  only Warrior
+  when onquest 1701
+  zone map 1453
+  turnin 1701 optional
+
+step Level 30
+  zone map 1453
+  level 30
+
+step Connor Rivers
+  accept 1301
+
+step Klockmort Spannerspan
+  when complete 2924
+  zone map 1455
+  turnin 2924
+
+step Master Mechanic Castpipe
+  when complete 2930
+  zone map 1455
+  turnin 2930
+
+step Tinkmaster Overspark
+  when complete 2922
+  zone map 1455
+  turnin 2922
+
+step Talvash del Kissel
+  when complete 2948
+  zone map 1455
+  turnin 2948
+
+step Treshala Fallowbrook
+  when complete 1142
+  zone map 1457
+  turnin 1142
+
+step A Ludite's Guide to Caring for Your Demonic Pet
+  when onquest 79953
+  zone map 1453
+  turnin 79953
+
+step Clara's Fresh Apples
+  zone map 1429
+  collect 8683 x2 quest 2746.2
+
+step Marshal Haggard
+  when onquest 74
+  zone map 1429
+  turnin 74
+  accept 75
+
+step Marshal Haggard's Chest
+  zone map 1429
+  collect 921 x1 quest 75.1
+
+step Marshal Haggard
+  when onquest 75
+  zone map 1429
+  turnin 75
+  accept 78
+
+step Watcher Backus
+  when onquest 78
+  zone map 1431
+  turnin 1243
+  accept 1244
+  turnin 78
+  accept 79
+  turnin 79
+  accept 80
+
+step Clerk Daltry
+  when onquest 80
+  zone map 1431
+  turnin 80
+  accept 97
+  turnin 97
+  accept 98
+
+step Defias Strongbox
+  zone map 1453
+  collect 5947 x1 quest 1244.1
+
+step Stalvan Mistmantle
+  collect 3629 x1 quest 98.1
+
+step Watcher Backus
+  when onquest 98
+  zone map 1453
+  turnin 1244
+  accept 1245
+  turnin 98
+
+step Prospector Whelgar
+  zone map 1437
+  accept 299
+
+step Ancient Relic and Loose Soil
+  tip Goaz Warders (elite, 32) stand among the relics and the Loose Soil: work around them; don't pull them.
+  collect 2658 x1 quest 299.1
+  collect 2659 x1 quest 299.2
+  collect 2660 x1 quest 299.3
+  collect 2661 x1 quest 299.4
+
+step Prospector Whelgar
+  turnin 299
+
+step Prospector Whelgar
+  when group 98216
+  zone map 1437
+  accept 98216
+
+step Goaz Warder
+  when group 98216
+  tip Understanding Our Present is group work: elites. Grouping up is advised.
+  zone map 1437
+  use 279996 quest 98216.1
+  collect 279993 x1 quest 98216.1
+
+step Prospector Whelgar
+  when group 98216
+  zone map 1437
+  turnin 98216
+
+step Prospector Whelgar
+  when group 98310
+  zone map 1437
+  accept 98310
+
+step Longbraid the Grim
+  when group 304
+  zone map 1437
+  accept 304
+
+step Rhag Garmason
+  tip Bring Back a Bang is a group quest: the Stolen Explosives lie in the Dark Iron camp on Direforge Hill, south-east of Dun Modr, among the same elite dwarves. Skip it if you are alone.
+  zone map 1437
+  accept 631
+  accept 88756
+
+step Modr
+  when group 98310
+  tip Gleaning Our Future is group work: elites. Grouping up is advised.
+  zone map 1437
+  collect 280396 x1 quest 98310.2
+
+step Neru
+  when group 98310
+  tip Gleaning Our Future is group work: elites. Grouping up is advised.
+  zone map 1437
+  collect 280398 x1 quest 98310.4
+
+step Stolen Explosives
+  zone map 1437
+  collect 280806 x3 quest 88756.1
+
+step Balgaras the Foul
+  when group 304
+  tip A Grim Task is group work: elites. Grouping up is advised.
+  zone map 1437
+  collect 3639 x1 quest 304.1
+
+step Ados
+  when group 98310
+  tip Gleaning Our Future is group work: elites. Grouping up is advised.
+  zone map 1437
+  collect 280395 x1 quest 98310.1
+
+step Golm
+  when group 98310
+  tip Gleaning Our Future is group work: elites. Grouping up is advised.
+  zone map 1437
+  collect 280397 x1 quest 98310.3
+
+step Prospector Whelgar
+  when group 98310
+  zone map 1437
+  turnin 98310
+
+step Prospector Whelgar
+  zone map 1437
+  accept 98313
+
+step Longbraid the Grim
+  when group 304
+  zone map 1437
+  turnin 304
+
+step Ashlan Stonesmirk
+  zone map 1437
+  turnin 88756
+
+step Ebenezer Rustlocke's Corpse
+  tip Two elite Dark Iron Saboteurs stand by the corpse inside the span: pull them one at a time, or loot the corpse and run out.
+  zone map 1417
+  turnin 631
+
+step Level 40
+  zone map 1437
+  level 40
+
+step Your First Horse
+  only Human
+  when available 97171
+  tip One of several exclusive quests; the route takes Your First Horse (97045). This one shows for a character the game offers it to instead.
+  zone map 1437
+  accept 97171 optional
+
+step Your First Horse
+  only Human
+  when onquest 97171
+  tip The arrow leads to one of the places where this can be done.
+  zone map 1437
+  complete 97171 @8.2,54.4 optional
+
+step Your First Horse
+  only Human
+  when onquest 97171
+  zone map 1437
+  turnin 97171 optional
+
+# Loose ends: quests taken in an earlier guide and handed in in this one, once more, for whoever skipped the step.
+
+step The Legend of Stalvan
+  when onquest 70
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1453
+  turnin 70 optional
+
+step Mortality Wanes
+  when onquest 1142
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1457
+  turnin 1142 optional
+
+step The Missing Diplomat
+  when onquest 1242
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1453
+  turnin 1242 optional
+
+step Fire Hardened Mail
+  when onquest 1701
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1453
+  turnin 1701 optional
+
+step Save Techbot's Brain!
+  when onquest 2922
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1455
+  turnin 2922 optional
+
+step Essential Artificials
+  when onquest 2924
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1455
+  turnin 2924 optional
+
+step Data Rescue
+  when onquest 2930
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1455
+  turnin 2930 optional
+
+step Gnome Improvement
+  when onquest 2948
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1455
+  turnin 2948 optional
+
+step A Ludite's Guide to Caring for Your Demonic Pet
+  when onquest 79953
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1453
+  turnin 79953 optional

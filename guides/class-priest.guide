@@ -8,26 +8,26 @@ zone Durotar
 why Every Priest class quest from level 10 on, in level order. The earlier ones are in the starting zone guides.
 reward text What the Priest quests give, quest by quest: abilities, forms, pets, totems or gear.
 # Generated from the reference data: change the planner, not this file.
-# Routed 14 quests; estimated level at the end 14.6 (heuristic XP).
-# Skipped: 30 exclusive with N; 1 exclusive with N (done); 1 objective N (kill N) outside the zones.
+# Routed 16 quests; estimated level at the end 15.1 (heuristic XP).
+# Skipped: 30 exclusive with N; 1 objective N (kill N) outside the zones.
 
 step High Priestess Mims
   zone Dun Morogh
-  accept 94817 only Gnome @55.0,22.4 map 1426
-  turnin 94817 only Gnome @55.0,22.4 map 1426
+  accept 94817 only Gnome
+  turnin 94817 only Gnome
 
 step High Priestess Laurena
   zone Stormwind City
   accept 5634 only Dwarf
-  accept 94773 only Human @49.5,44.6 map 1453
-  turnin 94773 only Human @49.5,44.6 map 1453
+  accept 94773 only Human
+  turnin 94773 only Human
 
 step Confounding Flash
   only Priest,Gnome
   when available 94821
   tip One of several exclusive quests; the route takes Confounding Flash (94817). This one shows for a character the game offers it to instead.
   zone map 1453
-  accept 94821 @49.5,44.6 map 1453 optional
+  accept 94821 optional
 
 step Returning Home
   only Priest,NightElf
@@ -35,6 +35,17 @@ step Returning Home
   tip One of several exclusive quests; the route takes Stars of Elune (5627). This one shows for a character the game offers it to instead.
   zone map 1453
   accept 5631 optional
+
+step Level 15
+  level 15
+
+step Mouse
+  zone Westfall
+  accept 93928 only Priest,Shaman,Mage
+
+step Hemet Nesingwary
+  zone Stranglethorn Vale
+  turnin 93928 only Priest,Shaman,Mage
 
 step High Priest Rohan
   zone Ironforge
@@ -45,7 +56,7 @@ step Divine Grace
   when available 94778
   tip One of several exclusive quests; the route takes Divine Grace (94773). This one shows for a character the game offers it to instead.
   zone map 1455
-  accept 94778 @24.7,8.2 map 1455 optional
+  accept 94778 optional
 
 step Desperate Prayer
   only Priest,Dwarf
@@ -89,23 +100,30 @@ step Elune's Grace
   zone map 1457
   turnin 5673 optional
 
-step A Lack of Fear
+step Chastise
   only Priest,Dwarf
   when available 5645
-  tip One of several exclusive quests; the route takes A Lack of Fear (5641). This one shows for a character the game offers it to instead.
+  tip One of several exclusive quests; the route takes Chastise (5641). This one shows for a character the game offers it to instead.
   zone map 1453
   accept 5645 optional
 
-step A Lack of Fear
+step Chastise
   only Priest,Dwarf
   when onquest 5645
   zone map 1455
   turnin 5645 optional
 
-step A Lack of Fear
+step Arcane Feedback
+  only Priest,Human
+  when available 5678
+  tip One of several exclusive quests; the route takes Arcane Feedback (5676). This one shows for a character the game offers it to instead.
+  zone map 1457
+  accept 5678 optional
+
+step Chastise
   only Priest,Dwarf
   when available 5647
-  tip One of several exclusive quests; the route takes A Lack of Fear (5641). This one shows for a character the game offers it to instead.
+  tip One of several exclusive quests; the route takes Chastise (5641). This one shows for a character the game offers it to instead.
   zone map 1457
   accept 5647 optional
 
@@ -135,13 +153,6 @@ step Elune's Grace
   when onquest 5675
   zone map 1457
   turnin 5675 optional
-
-step Arcane Feedback
-  only Priest,Human
-  when available 5678
-  tip One of several exclusive quests; the route takes Arcane Feedback (5676). This one shows for a character the game offers it to instead.
-  zone map 1457
-  accept 5678 optional
 
 step Desperate Prayer
   only Priest,Dwarf
@@ -185,30 +196,21 @@ step Divine Grace
   only Priest,Human
   when onquest 94778
   zone map 1453
-  turnin 94778 @49.5,44.6 map 1453 optional
+  turnin 94778 optional
 
 step Ogtinc
   zone Azshara
   turnin 8254 only Priest
 
-step Ogtinc
-  zone Azshara
-  accept 8255 only Priest
-
-step Mosshoof Courser
-  zone Azshara
-  collect 20027 x4 quest 8255.1 only Priest
-
-step Ogtinc
-  zone Azshara
-  turnin 8255 only Priest
+step Level 58
+  level 58
 
 step High Priest Rohan
   zone Ironforge
   accept 5641 only Dwarf
   turnin 5641 only Dwarf
 
-step A Lack of Fear
+step Chastise
   only Priest,Dwarf
   when onquest 5647
   zone map 1455
@@ -245,49 +247,9 @@ step Contingency Plan
 
 step Confounding Flash
   only Priest,Gnome
-  when available 94824
-  tip One of several exclusive quests; the route takes Confounding Flash (94817). This one shows for a character the game offers it to instead.
-  zone map 1426
-  accept 94824 @47.3,52.2 map 1426 optional
-
-step Confounding Flash
-  only Priest,Gnome
-  when onquest 94824
-  zone map 1426
-  turnin 94824 @55.0,22.4 map 1426 optional
-
-step Confounding Flash
-  only Priest,Gnome
   when onquest 94821
   zone map 1426
-  turnin 94821 @55.0,22.4 map 1426 optional
-
-step Divine Grace
-  only Priest,Human
-  when available 94776
-  tip One of several exclusive quests; the route takes Divine Grace (94773). This one shows for a character the game offers it to instead.
-  zone map 1426
-  accept 94776 optional
-
-step Desperate Prayer
-  only Priest,Dwarf
-  when available 5637
-  tip One of several exclusive quests; the route takes Desperate Prayer (5634). This one shows for a character the game offers it to instead.
-  zone map 1426
-  accept 5637 optional
-
-step Desperate Prayer
-  only Priest,Dwarf
-  when onquest 5637
-  zone map 1455
-  turnin 5637 optional
-
-step Returning Home
-  only Priest,NightElf
-  when available 5630
-  tip One of several exclusive quests; the route takes Stars of Elune (5627). This one shows for a character the game offers it to instead.
-  zone map 1426
-  accept 5630 optional
+  turnin 94821 optional
 
 step High Priestess Laurena
   zone Stormwind City
@@ -314,12 +276,6 @@ step Divine Grace
   zone map 1453
   turnin 94777 optional
 
-step Divine Grace
-  only Priest,Human
-  when onquest 94776
-  zone map 1453
-  turnin 94776 optional
-
 step Desperate Prayer
   only Priest,Dwarf
   when available 5638
@@ -340,10 +296,6 @@ step Returning Home
   zone map 1453
   accept 5632 optional
 
-step Ogtinc
-  zone Darnassus
-  accept 8256 only Priest
-
 step Priestess Alathea
   zone Darnassus
   accept 5672 only NightElf
@@ -361,11 +313,89 @@ step Returning Home
   zone map 1457
   turnin 5632 optional
 
+step Level 60
+  level 60
+
+step Eris Havenfire
+  zone Dun Morogh
+  accept 7621 only Priest
+  turnin 7621 only Priest
+
+step Eris Havenfire
+  zone Dun Morogh
+  accept 7622 only Priest
+
+step Eris Havenfire
+  zone Dun Morogh
+  turnin 7622 only Priest
+
+step Ogtinc
+  zone Azshara
+  accept 8255 only Priest
+
+step Mosshoof Courser
+  zone Azshara
+  collect 20027 x4 quest 8255.1 only Priest
+
+step Ogtinc
+  zone Dun Morogh
+  turnin 8255 only Priest
+
+step Confounding Flash
+  only Priest,Gnome
+  when available 94824
+  tip One of several exclusive quests; the route takes Confounding Flash (94817). This one shows for a character the game offers it to instead.
+  zone map 1426
+  accept 94824 optional
+
+step Confounding Flash
+  only Priest,Gnome
+  when onquest 94824
+  zone map 1426
+  turnin 94824 optional
+
+step Divine Grace
+  only Priest,Human
+  when available 94776
+  tip One of several exclusive quests; the route takes Divine Grace (94773). This one shows for a character the game offers it to instead.
+  zone map 1426
+  accept 94776 optional
+
+step Divine Grace
+  only Priest,Human
+  when onquest 94776
+  zone map 1453
+  turnin 94776 optional
+
+step Desperate Prayer
+  only Priest,Dwarf
+  when available 5637
+  tip One of several exclusive quests; the route takes Desperate Prayer (5634). This one shows for a character the game offers it to instead.
+  zone map 1426
+  accept 5637 optional
+
+step Desperate Prayer
+  only Priest,Dwarf
+  when onquest 5637
+  zone map 1455
+  turnin 5637 optional
+
+step Returning Home
+  only Priest,NightElf
+  when available 5630
+  tip One of several exclusive quests; the route takes Stars of Elune (5627). This one shows for a character the game offers it to instead.
+  zone map 1426
+  accept 5630 optional
+
 step Returning Home
   only Priest,NightElf
   when onquest 5630
   zone map 1457
   turnin 5630 optional
+
+step Ogtinc
+  zone Darnassus
+  accept 8256 only Priest
 
 step Anguished Highborne
   zone Winterspring
@@ -374,22 +404,6 @@ step Anguished Highborne
 step Ogtinc
   zone Azshara
   turnin 8256 only Priest
-
-step Level 60
-  level 60
-
-step Eris Havenfire
-  zone Eastern Plaguelands
-  accept 7621 only Priest
-  turnin 7621 only Priest
-
-step Eris Havenfire
-  zone Eastern Plaguelands
-  accept 7622 only Priest
-
-step Eris Havenfire
-  zone Eastern Plaguelands
-  turnin 7622 only Priest
 
 step Geologist Larksbane
   when turnedin 8315
@@ -470,6 +484,7 @@ step Desperate Prayer
   turnin 5636 optional
 
 step Divine Grace
+  tip Follow the road west back to Goldshire; Helene and Jason stand on the lake shore before town. Priestess Josetta (priests), Zaldimar Wefhellt (mages) and Keryn Sylvius (rogues) stand upstairs in the inn: take the stairs inside, the arrow cannot tell the floors apart.
   only Priest,Human
   when available 94774
   tip One of several exclusive quests; the route takes Divine Grace (94773). This one shows for a character the game offers it to instead.
@@ -477,6 +492,7 @@ step Divine Grace
   accept 94774 optional
 
 step Divine Grace
+  tip Walk to Stormwind. High Priestess Laurena is in the Cathedral of Light.
   only Priest,Human
   when onquest 94774
   zone map 1453
@@ -500,26 +516,26 @@ step Confounding Flash
   when available 94822
   tip One of several exclusive quests; the route takes Confounding Flash (94817). This one shows for a character the game offers it to instead.
   zone map 1429
-  accept 94822 @43.3,65.7 map 1429 optional
+  accept 94822 optional
 
 step Confounding Flash
   only Priest,Gnome
   when onquest 94822
   zone map 1426
-  turnin 94822 @55.0,22.4 map 1426 optional
+  turnin 94822 optional
 
 step Confounding Flash
   only Priest,Gnome
   when available 94823
   tip One of several exclusive quests; the route takes Confounding Flash (94817). This one shows for a character the game offers it to instead.
   zone map 1438
-  accept 94823 @55.6,56.8 map 1438 optional
+  accept 94823 optional
 
 step Confounding Flash
   only Priest,Gnome
   when onquest 94823
   zone map 1426
-  turnin 94823 @55.0,22.4 map 1426 optional
+  turnin 94823 optional
 
 step Atiesh, Greatstaff of the Guardian
   only Priest
@@ -530,9 +546,9 @@ step Atiesh, Greatstaff of the Guardian
 step Atiesh, Greatstaff of the Guardian
   only Priest
   when onquest 9257
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1446
-  complete 9257 @65.3,50.0 optional
+  tip The reference data does not place this objective: it is inside Stratholme, and the arrow leads to the entrance.
+  zone map 1423
+  complete 9257 @26.6,10.6 optional
 
 step Atiesh, Greatstaff of the Guardian
   only Priest
@@ -549,9 +565,9 @@ step More Components of Importance
 step More Components of Importance
   only Priest,Mage
   when onquest 8987
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1427
-  complete 8987 @39.8,96.5 optional
+  tip The reference data does not place this objective: the arrow leads to one of the places where what it asks for is found.
+  zone map 1423
+  complete 8987 @84,83.2 optional
 
 step More Components of Importance
   only Priest,Mage

@@ -2,7 +2,7 @@ guide completionist-alliance/unplaced-quests
 title Quests the data cannot place
 faction Alliance
 category Miscellaneous
-folder Completionist events and extras
+folder Completionist extras
 levels 1-60
 zone Stormwind City
 pitch A checklist: the quests Polestar's reference data names but cannot lead to.
@@ -10,26 +10,8 @@ pitch A checklist: the quests Polestar's reference data names but cannot lead to
 step About this guide
   note The reference data has no giver, hand-in, level or zone for these quests, so no guide can lead to them. Each is listed by its title for you to find and tick off. Some may not be in the game.
 
-step Darkspear Islands
-  task "Darkspear's Standard Care Package, level 49" optional -- quest 98914
-  task "Darkspear's Advanced Care Package, level 60" optional -- quest 98915
-
-step Dun Morogh
-  task "An Epic Ride, level 60" optional only Gnome -- quest 99212
-
-step Dustwallow Marsh
-  task "Your First Horse, level 40" optional only Human -- quest 98166
-
-step Eastern Plaguelands
-  task "Argent Arbiter, level 57" optional -- quest 97986
-  task "Stormwind's High Order, level 57" optional -- quest 97987
-  task "Bleeding Edge, level 57" optional -- quest 98109
-
-step Hillsbrad Foothills
-  task "Your First Horse, level 40" optional only Human -- quest 99326
-
-step Western Plaguelands
-  task "Rapid Escape" optional -- quest 8152
+step Ironforge
+  task "Metzen the Reindeer, level 60" optional -- quest 79492
 
 step No zone in the data
   task "Camping 101: Engineering, level 6" optional -- quest 98287
@@ -38,7 +20,3 @@ step No zone in the data
   task "Message from the Supreme Magister, level 35" optional only Skyborne -- quest 98471
   task "A Ticking Present, level 40" optional -- quest 79637
   task "Krol'dok No More!, level 42" optional -- quest 94969
-  task "Saving the Best for Last, level 60" optional -- quest 84198
-  task "Anthion's Parting Words, level 60" optional -- quest 97413
-  task "Conquering the Island, level 60" optional -- quest 98919
-  task "Brawl at the Maul, level 60" optional -- quest 99234

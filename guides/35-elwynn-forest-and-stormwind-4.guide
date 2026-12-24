@@ -1,0 +1,110 @@
+guide completionist-alliance/35-elwynn-forest-and-stormwind-4
+title 35 Elwynn Forest and Stormwind, visit 4
+faction Alliance
+levels 41-50
+category Leveling
+folder Completionist 31-40
+zone Elwynn Forest
+next completionist-alliance/36-dun-morogh-and-ironforge-3
+pitch On along the line: Elwynn Forest and Stormwind, quests of level 41 to 50.
+# Generated from the reference data: change the planner, not this file.
+# Routed 11 quests; estimated level at the end 41.1 (heuristic XP, class quests not counted).
+
+step Archbishop Benedictus
+  when complete 3636
+  zone map 1453
+  turnin 3636
+
+step Mazen Mac'Nadir
+  zone map 1453
+  accept 1363
+  turnin 1363
+
+step Level 47
+  level 47
+
+step Innkeeper Allison
+  accept 3789
+
+step Gnome Engineering
+  when skill Engineering 1
+  tip The reference data does not place this quest's objective: follow the quest text.
+  zone map 1453
+  accept 3630 optional
+
+step Gnome Engineering
+  when skill Engineering 1
+  zone map 1455
+  turnin 3630 optional
+
+step Arch Druid Fandral Staghelm
+  zone map 1457
+  turnin 3789
+
+step Goldshire
+  zone map 1429
+  sethome "Goldshire"
+
+step Garion Wendell
+  zone map 1453
+  accept 81947
+  accept 81949
+  accept 81951
+  accept 81952
+  accept 81953
+  accept 81954
+  accept 81955
+  accept 81956
+  accept 82208
+  turnin 82208
+
+step Book
+  zone map 1419
+  collect 220353 x1 quest 81956.1
+
+step Book
+  zone map 1435
+  collect 220345 x1 quest 81947.1
+
+step Book
+  zone map 1447
+  collect 220348 x1 quest 81952.1
+
+step Book
+  zone map 1444
+  collect 220347 x1 quest 81951.1
+
+step Book
+  zone map 1446
+  collect 220346 x1 quest 81949.1
+
+step Book
+  zone map 1425
+  collect 220350 x1 quest 81954.1
+
+step Book
+  zone map 1427
+  collect 220352 x1 quest 81955.1
+
+step Book
+  zone map 1428
+  collect 220349 x1 quest 81953.1
+
+step Garion Wendell
+  zone map 1453
+  turnin 81947
+  turnin 81949
+  turnin 81951
+  turnin 81952
+  turnin 81953
+  turnin 81954
+  turnin 81955
+  turnin 81956
+
+# Loose ends: quests taken in an earlier guide and handed in in this one, once more, for whoever skipped the step.
+
+step Bring the Light
+  when onquest 3636
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1453
+  turnin 3636 optional

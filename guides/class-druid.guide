@@ -25,6 +25,7 @@ step Level 14
   level 14
 
 step Dendrite Starblaze
+  tip Cast Teleport: Moonglade. Dendrite Starblaze is in Nighthaven; the Great Bear Spirit sits in the woods to the north-west. Learn Moonglade's flight path from Sindrayl, south of the lake, for later trips. Then Silva Fil'naveth in Nighthaven flies Druids straight to Rut'theran Village from her gossip: hers is no flight path to learn. Dendrite stands upstairs in his building: go up inside, the arrow cannot tell the floors apart.
   zone Moonglade
   turnin 5921 only NightElf
   turnin 6121 only NightElf,Skyborne
@@ -39,6 +40,7 @@ step Great Bear Spirit
 
 step Cliffspring Falls Cave Mouth
   zone Darkshore
+  use 15844 quest 6122.1 @54.9,33.3 map 1439 only NightElf,Skyborne,Druid
   collect 15845 x1 quest 6122.1 only NightElf,Skyborne
 
 step Level 20
@@ -49,6 +51,7 @@ step Mathrengyl Bearwalker
   accept 98393 only NightElf,Skyborne
 
 step Dendrite Starblaze
+  tip Cast Teleport: Moonglade. Dendrite Starblaze stands upstairs in his building in Nighthaven: go up inside, the arrow cannot tell the floors apart. No Moonglade flight path yet? Learn it from Sindrayl, south of the lake: the flight master in Nighthaven flies only Druids, from her gossip, and has none to learn.
   zone Moonglade
   turnin 98393 only NightElf,Skyborne
 
@@ -114,10 +117,6 @@ step Mathrengyl Bearwalker
   zone Darnassus
   accept 9063 npc 4217 only Druid
 
-step Mathrengyl Bearwalker
-  zone Darnassus
-  accept 26 only NightElf,Skyborne
-
 step Back to Darnassus
   only Druid,NightElf
   turnin 5931 optional
@@ -127,9 +126,19 @@ step Body and Heart
   zone map 1457
   accept 6001 optional
   tip A class quest, done from the quest text: the reference data does not route it.
+  talk 12144 quest 6001.1
   complete 6001 @35.4,8.4 optional
 
+step Mathrengyl Bearwalker
+  zone Darnassus
+  accept 26 only NightElf,Skyborne
+
+step Body and Heart
+  only Druid,NightElf
+  turnin 6001 optional
+
 step Dendrite Starblaze
+  tip Dendrite Starblaze stands upstairs in his building in Nighthaven: go up inside, the arrow cannot tell the floors apart. Shrine Baubles lie in the containers on the floor of Lake Elune'ara, below Nighthaven: take one to the Shrine of Remulos in the north-west, use it there and speak to Tajarri. Trial of the Lake runs on a timer: no teleport or Hearthstone until Tajarri has it. Then fly back to Auberdine from Nighthaven.
   zone Moonglade
   turnin 26 only NightElf,Skyborne
 
@@ -151,9 +160,11 @@ step Tajarri
 
 step Shrine Of Remulos
   zone Darkshore
+  use 15883 quest 272.1 @36.0,41.4 only Druid,NightElf,Skyborne
   collect 15885 x1 quest 272.1 only NightElf,Skyborne
 
 step Dendrite Starblaze
+  tip Cast Teleport: Moonglade. With both half pendants in your bags, stand by the Shrine of Remulos on the north-west shore of the lake and use a half to join them, then go to Dendrite Starblaze in Nighthaven. Dendrite stands upstairs in his building: go up inside, the arrow cannot tell the floors apart.
   zone Darkshore
   turnin 272 only NightElf,Skyborne
 
@@ -169,6 +180,7 @@ step Great Cat Spirit
   accept 98731 only NightElf
 
 step Dendrite Starblaze
+  tip Back to Dendrite Starblaze in Nighthaven, then Silva Fil'naveth there flies Druids straight to Rut'theran Village. Dendrite stands upstairs in his building: go up inside, the arrow cannot tell the floors apart.
   turnin 98731 only NightElf
   accept 98397 only NightElf,Skyborne
 
@@ -186,8 +198,69 @@ step Earthroot
 
 step Tyrisius
   zone Feralas
-  accept 81924 only NightElf
-  turnin 81924 only NightElf
+  accept 81924 only Druid
+
+step Treant Avatar
+  kill 221935 x1 quest 81924.1 only Druid
+
+step Hippogryph Avatar
+  zone Azshara
+  kill 221928 x1 quest 81924.3 only Druid
+
+step Moonkin Avatar
+  zone The Hinterlands
+  kill 221933 x1 quest 81924.2 only Druid
+
+step Alfina Nightgaze
+  zone Alterac Mountains
+  accept 94912 only Skyborne
+
+step Sheldras Moontree
+  zone Stormwind City
+  turnin 94912 only Skyborne
+  accept 94914 only Skyborne
+
+step Heeding the Call
+  only Druid,NightElf
+  when available 5924
+  tip One of several exclusive quests; the route takes Heeding the Call (5923). This one shows for a character the game offers it to instead.
+  zone map 1453
+  accept 5924 optional
+
+step Dendrite Starblaze
+  tip Dendrite Starblaze stands upstairs in his building in Nighthaven: go up inside, the arrow cannot tell the floors apart.
+  zone Moonglade
+  turnin 94914 only Skyborne
+
+step Alanndarian Nightsong
+  zone Darkshore
+  turnin 6123 only NightElf,Skyborne
+  accept 6124 only NightElf,Skyborne
+
+step Sickly Deer
+  use 15826 quest 6124.1 @43.5,83.4 map 1439 only NightElf,Skyborne,Druid
+  kill 12298 x10 quest 6124.1 only NightElf,Skyborne
+
+step Dendrite Starblaze
+  zone Moonglade
+  turnin 6124 only NightElf,Skyborne
+  accept 6125 only NightElf,Skyborne
+
+step Mathrengyl Bearwalker
+  zone Darnassus
+  turnin 5061 only NightElf,Skyborne
+  turnin 6125 only NightElf,Skyborne
+  turnin 98397 only NightElf,Skyborne
+
+step Heeding the Call
+  only Druid,NightElf
+  when onquest 5924
+  zone map 1457
+  turnin 5924 optional
+
+step Tyrisius
+  zone Feralas
+  turnin 81924 only Druid
 
 step Torwa Pathfinder
   zone Tanaris
@@ -214,28 +287,27 @@ step Torwa Pathfinder
   zone Tanaris
   turnin 9051 only Druid
 
-step Alanndarian Nightsong
-  zone Darkshore
-  turnin 6123 only NightElf,Skyborne
-  accept 6124 only NightElf,Skyborne
+step Level 60
+  level 60
 
-step Sickly Deer
-  kill 12298 x10 quest 6124.1 only NightElf,Skyborne
+step Atiesh, Greatstaff of the Guardian
+  only Druid
+  when turnedin 9251
+  zone map 1446
+  accept 9269 optional
 
-step Dendrite Starblaze
-  zone Moonglade
-  turnin 6124 only NightElf,Skyborne
-  accept 6125 only NightElf,Skyborne
+step Atiesh, Greatstaff of the Guardian
+  only Druid
+  when onquest 9269
+  tip The reference data does not place this objective: it is inside Stratholme, and the arrow leads to the entrance.
+  zone map 1423
+  complete 9269 @26.6,10.6 optional
 
-step Mathrengyl Bearwalker
-  zone Darnassus
-  turnin 5061 only NightElf,Skyborne
-  turnin 6125 only NightElf,Skyborne
-  turnin 98397 only NightElf,Skyborne
-
-step Body and Heart
-  only Druid,NightElf
-  turnin 6001 optional
+step Atiesh, Greatstaff of the Guardian
+  only Druid
+  when onquest 9269
+  zone map 1446
+  turnin 9269 optional
 
 step Lotheluum Starbreeze
   zone map 2521
@@ -251,36 +323,7 @@ step Ur'endra
 step Urs'endris
   turnin 94638 only Skyborne
 
-step Archmage Ansirem Runeweaver
-  zone Alterac Mountains
-  accept 94912 npc 2543 only Skyborne
-
-step Sheldras Moontree
-  zone Stormwind City
-  turnin 94912 only Skyborne
-  accept 94914 only Skyborne
-
-step Heeding the Call
-  only Druid,NightElf
-  when available 5924
-  tip One of several exclusive quests; the route takes Heeding the Call (5923). This one shows for a character the game offers it to instead.
-  zone map 1453
-  accept 5924 optional
-
-step Heeding the Call
-  only Druid,NightElf
-  when onquest 5924
-  zone map 1457
-  turnin 5924 optional
-
-step Dendrite Starblaze
-  zone Moonglade
-  turnin 94914 only Skyborne
-
 # Written in: quests the drafter could not route and the route does not pass. Each is taken once what it follows is handed in.
-
-step Level 58
-  level 58
 
 step Geologist Larksbane
   when turnedin 8315
@@ -294,28 +337,6 @@ step Heeding the Call
   tip One of several exclusive quests; the route takes Heeding the Call (5923). This one shows for a character the game offers it to instead.
   zone map 1438
   accept 5925 optional
-
-step Level 60
-  level 60
-
-step Atiesh, Greatstaff of the Guardian
-  only Druid
-  when turnedin 9251
-  zone map 1446
-  accept 9269 optional
-
-step Atiesh, Greatstaff of the Guardian
-  only Druid
-  when onquest 9269
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1446
-  complete 9269 @65.3,50.0 optional
-
-step Atiesh, Greatstaff of the Guardian
-  only Druid
-  when onquest 9269
-  zone map 1446
-  turnin 9269 optional
 
 step Heeding the Call
   only Druid,NightElf

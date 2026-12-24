@@ -1,0 +1,645 @@
+guide completionist-alliance/28-desolace
+title 28 Desolace
+faction Alliance
+levels 33-42
+category Leveling
+folder Completionist 21-30
+zone Desolace
+next completionist-alliance/29-stonetalon-mountains-2
+pitch On along the line: Desolace, quests of level 33 to 42.
+# Generated from the reference data: change the planner, not this file.
+# Routed 17 quests; estimated level at the end 33.9 (heuristic XP, class quests not counted).
+
+step Delivering Closure
+  when onquest 94893
+  zone map 1453
+  turnin 94893
+
+step Highlord Bolvar Fordragon
+  when onquest 94894
+  zone map 1453
+  turnin 94894
+
+step Malem Chest
+  zone map 1443
+  accept 1465
+
+step Bibbly F'utzbuckle
+  accept 5501
+
+step Kodo Bones
+  collect 13703 x10 quest 5501.1
+
+step Smeed Scrabblescrew
+  accept 5561
+
+step Aged Kodo
+  tip Use Smeed's Kodo Kombobulator on an Aged, Dying or Ancient Kodo: it becomes a tamed kodo that follows you. Walk it back to Smeed's camp; there, talk to the kodo: that counts it and lets you tame the next. Five kodos, one at a time; Aged Kodos also drop the hides, and the Scorpashi Lashers that hunt around the graveyard carry the venom. Careful: the Ancient Kodos (36-37) hit hard: tame them, and fight only the Aged Kodos for the hides.
+  tip Use Smeed's Kodo Kombobulator on an Aged, Dying or Ancient Kodo: it becomes a tamed kodo that follows you. Walk it back to Smeed's camp; there, talk to the kodo: that counts it and lets you tame the next. Five kodos, one at a time. Careful: the Ancient Kodos (36-37) hit hard: tame them, don't fight them.
+  kill 4700 x5 quest 5561.1
+
+step Extinguished Campfire
+  accept 79229
+
+step Rigger Gizelton
+  accept 5943
+
+step Raid on the Kolkar
+  when turnedin 1382
+  tip Needs Friendly standing (3000) with Gelkis Clan Centaur; without it the quest is not offered.
+  zone map 1443
+  accept 1384 optional
+
+step Raid on the Kolkar
+  when onquest 1384
+  tip The reference data does not place this objective: the arrow leads to where it is usually done.
+  zone map 1443
+  complete 1384 @71.0,45.8 optional
+
+step Raid on the Kolkar
+  when onquest 1384
+  zone map 1443
+  turnin 1384 optional
+
+step Smeed Scrabblescrew
+  zone map 1443
+  turnin 5561
+  complete 5943 @55.7,67.8 map 1443
+  turnin 5943
+
+step Bibbly F'utzbuckle
+  turnin 5501
+  turnin 79229
+  accept 79235
+
+step Cork Gizelton
+  accept 5821
+
+step Smeed Scrabblescrew
+  complete 5821 @67.2,56.6 map 1443
+  turnin 5821
+
+step Rackmore's Log
+  accept 6161
+
+step Level 36
+  level 36
+
+step Lost Shipping Crate
+  sethome "Nijel's Point"
+  getfp "Nijel's Point"
+  accept 94841
+
+step Melizza Brimbuzzle
+  accept 6132
+
+step Hornizz Brimbuzzle
+  complete 6132 @40.1,61.6 map 1443
+  turnin 6132
+
+step Drysnap Crawler
+  tip Rackmore's Log lies beside Karnitol's Chest, if you didn't take it on your first Desolace visit. His silver key drops from the Drysnap crabs around the wreck; the golden one comes from the Slitherblade naga on the north-west coast, next.
+  collect 15878 x1 quest 6161.1
+
+step Hornizz Brimbuzzle
+  accept 6134
+
+step Centaur Spectre
+  collect 15849 x8 quest 6134.1
+
+step Hornizz Brimbuzzle
+  turnin 6134
+
+step A Cleansing Cry
+  when turnedin 93041
+  tip Needs Friendly standing (3000) with Gelkis Clan Centaur; without it the quest is not offered.
+  zone map 1443
+  accept 93044 optional
+
+step A Cleansing Cry
+  when onquest 93044
+  tip The arrow leads to one of the places where this can be done.
+  zone map 1443
+  complete 93044 @38.9,95.6 optional
+
+step A Cleansing Cry
+  when onquest 93044
+  zone map 1443
+  turnin 93044 optional
+
+step Slitherblade Naga
+  zone map 1443
+  collect 15881 x1 quest 6161.2
+
+step Umarak
+  when group 96222
+  zone map 1443
+  accept 96222
+
+step Khan Hratha
+  when group 96222
+  tip Khan Hratha is group work: elites. Grouping up is advised.
+  zone map 1443
+  collect 6077 x1 quest 96222.1
+
+step Umarak
+  when group 96222
+  zone map 1443
+  turnin 96222
+
+step Azore Aldamort
+  zone map 1443
+  accept 5741
+  turnin 93464
+  accept 93465
+
+step Burning Blade Seer
+  collect 15750 x1 quest 5741.1
+
+step Gimashi
+  collect 258774 x1 quest 93465.1
+
+step Azore Aldamort
+  turnin 5741
+  turnin 93465
+  accept 6027
+  accept 93678
+
+step Rackmore's Chest
+  tip Rackmore's chest lies just south-east of the Serpent Statue.
+  turnin 6161
+
+step Lord Kragaru
+  tip The Slitherblade naga hold the north-west coast north of Azore's tower, on the shore and out in the water. Karnitol's satchel drops now and then from their Tidehunters and Sea Witches, most of them underwater (Water Breathing helps): take it if it comes, it is optional. Any naga can drop Rackmore's golden key. Swim out to Ranazjar Isle off the far northern tip and use the Gem of the Serpent on the Serpent Statue: Lord Kragaru (38) rises; kill him for the Book of the Ancients.
+  collect 15803 x1 quest 6027.1
+
+step Azore Aldamort
+  turnin 6027
+
+step Khan Jehn
+  when turnedin 93188
+  tip Needs Friendly standing (3000) with Magram Clan Centaur; without it the quest is not offered.
+  zone map 1443
+  accept 93196 optional
+
+step Khan Jehn
+  when onquest 93196
+  tip The arrow leads to one of the places where this can be done.
+  zone map 1443
+  complete 93196 @73.8,73.9 optional
+
+step Khan Jehn
+  when onquest 93196
+  zone map 1443
+  turnin 93196 optional
+
+step Test Your Theory
+  when turnedin 93044
+  tip Needs Friendly standing (3000) with Gelkis Clan Centaur; without it the quest is not offered.
+  zone map 1443
+  accept 93045 optional
+
+step Test Your Theory
+  when onquest 93045
+  zone map 1443
+  complete 93045 @42.5,82.0 optional
+
+step Test Your Theory
+  when onquest 93045
+  zone map 2652
+  turnin 93045 optional
+
+step Economic Warfare
+  when turnedin 93227
+  tip A repeatable quest: hand it in once, with what it asks for.
+  zone map 1443
+  collect 254432 x5 anywhere optional
+  turnin 92812 direct optional
+
+step Economic Warfare
+  when turnedin 93226
+  tip A repeatable quest: hand it in once, with what it asks for.
+  zone map 1443
+  collect 254432 x1 anywhere optional
+  turnin 92811 direct optional
+
+step Stealing Supplies
+  when turnedin 1384
+  tip Needs Friendly standing (3000) with Gelkis Clan Centaur; without it the quest is not offered.
+  zone map 1443
+  accept 1370 optional
+
+step Stealing Supplies
+  when onquest 1370
+  tip The reference data does not place this objective: the arrow leads to where it is usually done.
+  zone map 1443
+  complete 1370 @70.8,75.2 optional
+
+step Stealing Supplies
+  when onquest 1370
+  zone map 1443
+  turnin 1370 optional
+
+step Ongeku
+  when turnedin 1370
+  tip Needs Friendly standing (3000) with Gelkis Clan Centaur; without it the quest is not offered.
+  zone map 1443
+  accept 1373 optional
+
+step Ongeku
+  when onquest 1373
+  tip The reference data does not place this objective: the arrow leads to where it is usually done.
+  zone map 1435
+  complete 1373 @61.3,23.2 optional
+
+step Ongeku
+  when onquest 1373
+  zone map 1443
+  turnin 1373 optional
+
+step Valley of Bones
+  when turnedin 1373
+  tip Needs Friendly standing (3000) with Gelkis Clan Centaur; without it the quest is not offered.
+  zone map 1443
+  accept 93034 optional
+
+step Valley of Bones
+  when onquest 93034
+  zone map 2652
+  turnin 93034 optional
+
+step Khan Jehn
+  when turnedin 1373
+  tip Needs Friendly standing (3000) with Gelkis Clan Centaur; without it the quest is not offered.
+  zone map 1443
+  accept 1374 optional
+
+step Khan Jehn
+  when onquest 1374
+  tip The arrow leads to one of the places where what this quest asks for is found.
+  zone map 1443
+  complete 1374 @66.0,80.4 optional
+
+step Khan Jehn
+  when onquest 1374
+  zone map 1443
+  turnin 1374 optional
+
+step Khan Hratha
+  when turnedin 1374
+  tip Needs Friendly standing (3000) with Gelkis Clan Centaur; without it the quest is not offered.
+  zone map 1443
+  accept 1380 optional
+
+step Khan Hratha
+  when onquest 1380
+  tip The arrow leads to one of the places where what this quest asks for is found.
+  zone map 1443
+  complete 1380 @29.6,52 optional
+
+step Khan Hratha
+  when onquest 1380
+  zone map 1443
+  turnin 1380 optional
+
+step Leather Technique
+  when turnedin 1370
+  tip Needs Friendly standing (3000) with Gelkis Clan Centaur; without it the quest is not offered.
+  zone map 1443
+  accept 92817 optional
+
+step Leather Technique
+  when onquest 92817
+  tip The reference data does not place this quest's objective: follow the quest text.
+  zone map 1443
+  complete 92817 @34.5,86.9 optional
+
+step Leather Technique
+  when onquest 92817
+  zone map 1443
+  turnin 92817 optional
+
+step I Need a Tailor
+  when turnedin 1370
+  tip Needs Friendly standing (3000) with Gelkis Clan Centaur; without it the quest is not offered.
+  zone map 1443
+  accept 92814 optional
+
+step I Need a Tailor
+  when onquest 92814
+  tip The reference data does not place this quest's objective: follow the quest text.
+  zone map 1443
+  complete 92814 @35.7,92.2 optional
+
+step I Need a Tailor
+  when onquest 92814
+  zone map 1443
+  turnin 92814 optional
+
+step Mysterious Mysticism
+  when turnedin 1370
+  tip Needs Friendly standing (3000) with Gelkis Clan Centaur; without it the quest is not offered.
+  zone map 1443
+  accept 92755 optional
+
+step Mysterious Mysticism
+  when onquest 92755
+  tip The reference data does not place this quest's objective: follow the quest text.
+  zone map 1443
+  complete 92755 @35.5,92.2 optional
+
+step Mysterious Mysticism
+  when onquest 92755
+  zone map 1443
+  turnin 92755 optional
+
+step Assault on the Kolkar
+  when turnedin 1385
+  tip Needs Friendly standing (3000) with Magram Clan Centaur; without it the quest is not offered.
+  zone map 1443
+  accept 1386 optional
+
+step Assault on the Kolkar
+  when onquest 1386
+  zone map 1443
+  complete 1386 @68.5,52.2 optional
+
+step Assault on the Kolkar
+  when onquest 1386
+  zone map 1443
+  turnin 1386 optional
+
+step Broken Tears
+  when turnedin 1386
+  tip Needs Friendly standing (3000) with Magram Clan Centaur; without it the quest is not offered.
+  zone map 1443
+  accept 1369 optional
+
+step Broken Tears
+  when onquest 1369
+  tip The arrow leads to one of the places where what this quest asks for is found.
+  zone map 1443
+  complete 1369 @38.5,93.3 optional
+
+step Broken Tears
+  when onquest 1369
+  zone map 1443
+  turnin 1369 optional
+
+step A Conqueror's Crown
+  when turnedin 1369
+  tip Needs Friendly standing (3000) with Magram Clan Centaur; without it the quest is not offered.
+  zone map 1443
+  accept 92743 optional
+
+step A Conqueror's Crown
+  when onquest 92743
+  tip The arrow leads to one of the places where what this quest asks for is found.
+  zone map 1418
+  complete 92743 @57.1,40.1 optional
+
+step A Conqueror's Crown
+  when onquest 92743
+  zone map 1443
+  turnin 92743 optional
+
+step Valley of Bones
+  when turnedin 92743
+  tip Needs Friendly standing (3000) with Magram Clan Centaur; without it the quest is not offered.
+  zone map 1443
+  accept 92841 optional
+
+step Valley of Bones
+  when onquest 92841
+  zone map 1443
+  turnin 92841 optional
+
+step Mountain of Bones
+  when turnedin 92841
+  tip Needs Friendly standing (3000) with Magram Clan Centaur; without it the quest is not offered.
+  zone map 1443
+  accept 92844 optional
+
+step Mountain of Bones
+  when onquest 92844
+  tip The arrow leads to one of the places where what this quest asks for is found.
+  zone map 2652
+  complete 92844 @31.3,26.6 optional
+
+step Mountain of Bones
+  when onquest 92844
+  zone map 1443
+  turnin 92844 optional
+
+step Outcast Necromancers
+  when turnedin 92841
+  tip Needs Friendly standing (3000) with Magram Clan Centaur; without it the quest is not offered.
+  zone map 1443
+  accept 92846 optional
+
+step Outcast Necromancers
+  when onquest 92846
+  zone map 1443
+  complete 92846 @59.9,89.9 optional
+
+step Outcast Necromancers
+  when onquest 92846
+  zone map 1443
+  turnin 92846 optional
+
+step Corrupting Tears
+  when turnedin 92844
+  when turnedin 92846
+  tip Needs Friendly standing (3000) with Magram Clan Centaur; without it the quest is not offered.
+  zone map 1443
+  accept 92847 optional
+
+step Corrupting Tears
+  when onquest 92847
+  tip The arrow leads to one of the places where what this quest asks for is found.
+  zone map 2652
+  complete 92847 @42.2,28.5 optional
+
+step Corrupting Tears
+  when onquest 92847
+  zone map 1443
+  turnin 92847 optional
+
+step Proof of Concept
+  when turnedin 92847
+  tip Needs Friendly standing (3000) with Magram Clan Centaur; without it the quest is not offered.
+  zone map 1443
+  accept 92873 optional
+
+step Proof of Concept
+  when onquest 92873
+  tip The arrow leads to one of the places where what this quest asks for is found.
+  zone map 1443
+  complete 92873 @68.4,84.9 optional
+
+step Proof of Concept
+  when onquest 92873
+  zone map 1443
+  turnin 92873 optional
+
+step Bone Raising
+  when turnedin 92873
+  tip Needs Friendly standing (3000) with Magram Clan Centaur; without it the quest is not offered.
+  zone map 1443
+  accept 92894 optional
+
+step Bone Raising
+  when onquest 92894
+  zone map 2652
+  complete 92894 @34.5,27.7 optional
+
+step Bone Raising
+  when onquest 92894
+  zone map 1443
+  turnin 92894 optional
+
+step No Mercy for the Weak
+  when turnedin 92873
+  tip Needs Friendly standing (3000) with Magram Clan Centaur; without it the quest is not offered.
+  zone map 1443
+  accept 92893 optional
+
+step No Mercy for the Weak
+  when onquest 92893
+  zone map 2652
+  complete 92893 @43,31.2 optional
+
+step No Mercy for the Weak
+  when onquest 92893
+  zone map 1443
+  turnin 92893 optional
+
+step Bristleback Retreat
+  when turnedin 92893
+  when turnedin 92894
+  tip Needs Friendly standing (3000) with Magram Clan Centaur; without it the quest is not offered.
+  zone map 1443
+  accept 93066 optional
+
+step Bristleback Retreat
+  when onquest 93066
+  zone map 2652
+  complete 93066 @59.3,19.5 optional
+
+step Bristleback Retreat
+  when onquest 93066
+  zone map 2652
+  turnin 93066 optional
+
+step Big, No, MASSIVE Iron Axes
+  when turnedin 1369
+  tip Needs Friendly standing (3000) with Magram Clan Centaur; without it the quest is not offered.
+  zone map 1443
+  accept 92818 optional
+
+step Big, No, MASSIVE Iron Axes
+  when onquest 92818
+  tip The reference data does not place this quest's objective: follow the quest text.
+  zone map 1443
+  complete 92818 @69.8,77.9 optional
+
+step Big, No, MASSIVE Iron Axes
+  when onquest 92818
+  zone map 1443
+  turnin 92818 optional
+
+step A New Need for Shadow Protection
+  when turnedin 1369
+  tip Needs Friendly standing (3000) with Magram Clan Centaur; without it the quest is not offered.
+  zone map 1443
+  accept 92754 optional
+
+step A New Need for Shadow Protection
+  when onquest 92754
+  tip The reference data does not place this quest's objective: follow the quest text.
+  zone map 1443
+  complete 92754 @70.5,70.4 optional
+
+step A New Need for Shadow Protection
+  when onquest 92754
+  zone map 1443
+  turnin 92754 optional
+
+step Gizmo for Warug
+  when turnedin 1369
+  tip Needs Friendly standing (3000) with Magram Clan Centaur; without it the quest is not offered.
+  zone map 1443
+  accept 1371 optional
+
+step Gizmo for Warug
+  when onquest 1371
+  tip The reference data does not place this quest's objective: follow the quest text.
+  zone map 1443
+  complete 1371 @75.0,68.2 optional
+
+step Gizmo for Warug
+  when onquest 1371
+  zone map 1443
+  turnin 1371 optional
+
+step Khan Shaka
+  when turnedin 1371
+  tip Needs Friendly standing (3000) with Magram Clan Centaur; without it the quest is not offered.
+  zone map 1443
+  accept 1375 optional
+
+step Khan Shaka
+  when onquest 1375
+  tip The arrow leads to one of the places where what this quest asks for is found.
+  zone map 1443
+  complete 1375 @40.5,95.5 optional
+
+step Khan Shaka
+  when onquest 1375
+  zone map 1443
+  turnin 1375 optional
+
+step Khan Hratha
+  when turnedin 1375
+  tip Needs Friendly standing (3000) with Magram Clan Centaur; without it the quest is not offered.
+  zone map 1443
+  accept 1381 optional
+
+step Khan Hratha
+  when onquest 1381
+  tip The arrow leads to one of the places where what this quest asks for is found.
+  zone map 1443
+  complete 1381 @29.6,52 optional
+
+step Khan Hratha
+  when onquest 1381
+  zone map 1443
+  turnin 1381 optional
+
+step Magtoor
+  zone map 1435
+  turnin 93678
+
+step Friz Frazzlespark
+  zone map 2548
+  turnin 94841
+
+# Loose ends: quests taken in an earlier guide and handed in in this one, once more, for whoever skipped the step.
+
+step The Visiting Mage
+  when onquest 93464
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1443
+  turnin 93464 optional
+
+step Delivering Closure
+  when onquest 94893
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1453
+  turnin 94893 optional
+
+step The Twilight Threat
+  when onquest 94894
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1453
+  turnin 94894 optional

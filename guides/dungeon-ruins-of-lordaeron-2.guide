@@ -1,0 +1,47 @@
+guide completionist-alliance/dungeon-ruins-of-lordaeron-2
+title Ruins of Lordaeron, part 2 of 2
+faction Alliance
+category Dungeons
+folder Completionist dungeons and raids
+levels 15-22
+zone Tirisfal Glades
+next completionist-alliance/dungeon-shadowfang-keep
+pitch Ruins of Lordaeron, in Tirisfal Glades.
+why Every Alliance quest of Ruins of Lordaeron: the chains that lead to it, the pick-ups before the run and the hand-ins after it.
+
+step General Marcus Jonathan
+  zone map 1453
+  turnin 95195
+
+step Lady Dena Kennedy
+  turnin 95189
+
+step Orphan Matron Nightingale
+  turnin 92415
+
+step Orphan Matron Nightingale
+  accept 95161
+
+step Avette Fellwood
+  zone map 1431
+  turnin 95161
+
+# Loose ends: quests taken in an earlier guide and handed in in this one, once more, for whoever skipped the step.
+
+step Remember That I Love You
+  when onquest 92415
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1453
+  turnin 92415 optional
+
+step Crest of Lordaeron
+  when onquest 95189
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1453
+  turnin 95189 optional
+
+step Bloodied Insignia
+  when onquest 95195
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1453
+  turnin 95195 optional

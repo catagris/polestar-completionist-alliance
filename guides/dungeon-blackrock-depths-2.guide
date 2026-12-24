@@ -1,42 +1,119 @@
 guide completionist-alliance/dungeon-blackrock-depths-2
-title Blackrock Depths, part 2 of 2
+title Blackrock Depths, part 2 of 3
 faction Alliance
 category Dungeons
 folder Completionist dungeons and raids
 levels 1-60
 zone Searing Gorge
-next completionist-alliance/46-blasted-lands
+next completionist-alliance/dungeon-blackrock-depths-3
 pitch Blackrock Depths, in Searing Gorge.
 why Every Alliance quest of Blackrock Depths: the chains that lead to it, the pick-ups before the run and the hand-ins after it.
 
-step Return to Deliana
+step An Earnest Proposition
+  only Druid
   zone map 1455
-  turnin 8977
+  turnin 84147
 
-step Deliana
+step An Earnest Proposition
+  only Hunter
+  zone map 1455
+  turnin 84148
+
+step An Earnest Proposition
+  only Mage
+  zone map 1455
+  turnin 84149
+
+step An Earnest Proposition
   only Paladin
   zone map 1455
-  accept 84166
+  turnin 84150
+
+step An Earnest Proposition
+  only Priest
+  zone map 1455
+  turnin 84151
+
+step An Earnest Proposition
+  only Warrior
+  zone map 1455
+  turnin 84154
+
+step An Earnest Proposition
+  only Shaman
+  zone map 1455
+  turnin 97447
+
+step A Supernatural Device
+  zone map 1455
+  accept 8922
 
 step King Magni Bronzebeard
-  zone map 1455
   turnin 4361
 
 step King Magni Bronzebeard
   accept 4362
 
-step Inside Blackrock Depths
-  only Paladin
-  zone map 1427
-  complete 84166 @34.8,85.3
+step A Supernatural Device
+  zone map 1446
+  turnin 8922
+
+step The Ectoplasmic Distiller
+  accept 8921
+
+step The Ectoplasmic Distiller
+  tip The reference data does not place this quest's objective: follow the quest text.
+  complete 8921 @52.47,27.23
+
+step The Ectoplasmic Distiller
+  turnin 8921
+
+step Hunting for Ectoplasm
+  accept 8924
+
+step Hunting for Ectoplasm
+  tip The arrow leads to one of the places where what this quest asks for is found.
+  zone map 1451
+  complete 8924 @61.7,54.2
+
+step Hunting for Ectoplasm
+  zone map 1446
+  turnin 8924
+
+step A Portable Power Source
+  accept 8925
+
+step A Portable Power Source
+  tip The reference data does not place this objective: the arrow leads to one of the places where what it asks for is found.
+  zone map 1428
+  complete 8925 @35.3,57.7
+
+step A Portable Power Source
+  zone map 1446
+  turnin 8925
+
+step A Shifty Merchant
+  accept 8928
+
+step A Shifty Merchant
+  tip The arrow leads to one of the places where what this quest asks for is found.
+  zone map 1452
+  complete 8928 @58.9,78.4
+
+step A Shifty Merchant
+  zone map 1446
+  turnin 8928
+
+step Return to Deliana
+  accept 8977
 
 step Inside Blackrock Depths, again
   zone map 1427
-  complete 4362 @34.8,85.3
-  turnin 4362 @34.8,85.3
+  complete 4362 @26.8,72.6
+  turnin 4362 @26.8,72.6
 
 step Inside Blackrock Depths, again
-  accept 4363 @34.8,85.3
+  accept 4363 @26.8,72.6
 
 # Loose ends: quests taken in an earlier guide and handed in in this one, once more, for whoever skipped the step.
 
@@ -46,8 +123,44 @@ step The Bearer of Bad News
   zone map 1455
   turnin 4361 optional
 
-step Return to Deliana
-  when onquest 8977
+step An Earnest Proposition
+  when onquest 84147
   tip Still in your log from an earlier guide: hand it in now.
   zone map 1455
-  turnin 8977 optional
+  turnin 84147 optional
+
+step An Earnest Proposition
+  when onquest 84148
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1455
+  turnin 84148 optional
+
+step An Earnest Proposition
+  when onquest 84149
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1455
+  turnin 84149 optional
+
+step An Earnest Proposition
+  when onquest 84150
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1455
+  turnin 84150 optional
+
+step An Earnest Proposition
+  when onquest 84151
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1455
+  turnin 84151 optional
+
+step An Earnest Proposition
+  when onquest 84154
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1455
+  turnin 84154 optional
+
+step An Earnest Proposition
+  when onquest 97447
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1455
+  turnin 97447 optional

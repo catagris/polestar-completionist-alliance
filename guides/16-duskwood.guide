@@ -1,0 +1,705 @@
+guide completionist-alliance/16-duskwood
+title 16 Duskwood
+faction Alliance
+levels 18-31
+category Leveling
+folder Completionist 11-20
+zone Duskwood
+next completionist-alliance/17-wetlands
+pitch On along the line: Duskwood, quests of level 18 to 31.
+# Generated from the reference data: change the planner, not this file.
+# Routed 59 quests; estimated level at the end 25.2 (heuristic XP, class quests not counted).
+
+step General Marcus Jonathan
+  when onquest 120
+  zone map 1453
+  turnin 120
+  accept 121
+
+step Brother Kristoff
+  when onquest 346
+  zone map 1453
+  turnin 346
+
+step Grimand Elmore
+  when onquest 1097
+  zone map 1453
+  turnin 1097
+
+step Master Mathias Shaw
+  when onquest 135
+  zone map 1453
+  turnin 135
+  accept 141
+
+step Shoni the Shilent
+  when complete 2040
+  zone map 1453
+  turnin 2040
+
+step Wilder Thistlenettle
+  when complete 167
+  zone map 1453
+  turnin 168
+  turnin 167
+
+step Baros Alexston
+  when onquest 373
+  zone map 1453
+  turnin 373
+
+step Level 25
+  zone map 1453
+  level 25
+
+step Zardeth of the Black Claw
+  accept 335
+
+step The Color of Blood
+  tip For Stormwind Stockade: taken here because the route passes its giver. Leave it if you will not run the dungeon.
+  accept 388 optional
+
+step The Test of Righteousness
+  only Paladin,Human,Dwarf
+  when onquest 1654
+  zone map 1455
+  turnin 1654 optional
+
+step The Test of Righteousness
+  only Paladin,Human,Dwarf
+  when turnedin 1654
+  zone map 1455
+  accept 1806 optional
+
+step The Test of Righteousness
+  only Paladin,Human,Dwarf
+  when onquest 1806
+  zone map 1455
+  turnin 1806 optional
+
+step Gryan Stoutmantle
+  when onquest 141
+  zone map 1436
+  turnin 141
+  accept 142
+
+step Defias Messenger
+  zone map 1436
+  collect 1381 x1 quest 142.1
+
+step Gryan Stoutmantle
+  when onquest 142
+  zone map 1436
+  turnin 142
+  accept 155
+
+step Gryan Stoutmantle
+  when onquest 155
+  zone map 1436
+  complete 155 @42.5,71.5 map 1436
+  turnin 155
+
+step Magistrate Solomon
+  when onquest 121
+  zone map 1433
+  turnin 121
+  accept 143
+
+step Gryan Stoutmantle
+  when onquest 143
+  zone map 1436
+  turnin 143
+  accept 144
+
+step Magistrate Solomon
+  when onquest 144
+  zone map 1433
+  turnin 144
+  accept 145
+
+step Madame Eva
+  zone map 1431
+  sethome "Darkshire"
+  getfp "Darkshire"
+  accept 101
+
+step Crime and Punishment
+  tip For Stormwind Stockade: taken here because the route passes its giver. Leave it if you will not run the dungeon.
+  accept 377 optional
+
+step Seasoned Wolf Kabobs
+  when skill Cooking 1
+  tip The reference data does not place this objective: the arrow leads to one of the places where what it asks for is found.
+  zone map 1431
+  accept 90 optional
+  complete 90 @16.6,28.1 optional
+
+step Elaine Carevin
+  zone map 1431
+  accept 163
+  accept 164
+  accept 165
+
+step Skeletal Warrior
+  tip Careful: Eliza, a level 31 elite, rises from her grave at the cemetery's north end: keep away from it.
+  collect 2378 x10 quest 101.3
+
+step Flesh Eater
+  collect 1129 x10 quest 101.1
+
+step Level 22
+  level 22
+
+step Madame Eva
+  accept 66
+
+step Seasoned Wolf Kabobs
+  when skill Cooking 1
+  zone map 1431
+  turnin 90 optional
+
+step Level 23
+  zone map 1431
+  level 23
+
+step Calor
+  accept 173
+
+step Nightbane Shadow Weaver
+  kill 533 x6 quest 173.1
+
+step Field Captain Palandar
+  tip Not seen on Forever yet: the data keeps this quest, but no player's recording or report shows it offered. Move on if nobody offers it.
+  accept 81730
+
+step Duskwood Mission XVIII: Rescue Elenora Marshwalker
+  tip The reference data does not place this objective: the arrow leads to one of the places where what it asks for is found.
+  accept 81747
+  complete 81747 @32.4,69.4
+
+step Duskwood Mission XVII: Rescue Alara Grovemender
+  tip The reference data does not place this objective: the arrow leads to one of the places where what it asks for is found.
+  accept 81746
+  complete 81746 @49,77.4
+
+step Duskwood Mission XVIII: Rescue Elenora Marshwalker
+  turnin 81747
+
+step Duskwood Mission XVI: Rescue Kroll Mountainshade
+  tip The reference data does not place this objective: the arrow leads to one of the places where what it asks for is found.
+  accept 81745
+  complete 81745 @65.6,67.4
+
+step Duskwood Mission XVII: Rescue Alara Grovemender
+  turnin 81746
+
+step Duskwood Mission XI: Cold Iron Ore
+  tip The reference data does not place this quest's objective: follow the quest text.
+  accept 81740
+  complete 81740 @45.4,51.2
+
+step Duskwood Mission XVI: Rescue Kroll Mountainshade
+  turnin 81745
+
+step Duskwood Mission X: Nightmare Moss
+  tip The reference data does not place this quest's objective: follow the quest text.
+  accept 81739
+  complete 81739 @45.4,51.2
+
+step Duskwood Mission XI: Cold Iron Ore
+  turnin 81740
+
+step Duskwood Mission VI: Dragon Intelligence
+  tip The reference data does not place this quest's objective: follow the quest text.
+  accept 81735
+  complete 81735 @45.4,51.2
+
+step Duskwood Mission X: Nightmare Moss
+  turnin 81739
+
+step Duskwood Mission V: Worgen Intelligence
+  tip The reference data does not place this quest's objective: follow the quest text.
+  accept 81734
+  complete 81734 @45.4,51.2
+
+step Duskwood Mission VI: Dragon Intelligence
+  turnin 81735
+
+step Duskwood Mission IV: Ogre Intelligence
+  tip The reference data does not place this quest's objective: follow the quest text.
+  accept 81733
+  complete 81733 @45.4,51.2
+
+step Duskwood Mission V: Worgen Intelligence
+  turnin 81734
+
+step Field Captain Palandar
+  accept 81737
+
+step Duskwood Mission IV: Ogre Intelligence
+  turnin 81733
+
+step Field Captain Palandar
+  accept 81741
+
+step Field Captain Palandar
+  when group 81742
+  zone map 1431
+  accept 81742
+
+step Field Captain Palandar
+  when group 81743
+  zone map 1431
+  accept 81743
+
+step Field Captain Palandar
+  when group 81744
+  zone map 1431
+  accept 81744
+
+step Wyrmkin Terrorwalker and Nightterror Whelp
+  zone map 1431
+  collect 219402 x10 quest 81741.1
+
+step Field Captain Palandar
+  accept 81738
+
+step Unhatched Green Dragon Egg and Ylanthrius
+  collect 219406 x1 quest 81738.1
+
+step Deranged Ogre, Demented Fire Weaver and Ogre Magi Text
+  collect 219405 x1 quest 81737.1
+
+step Field Captain Palandar
+  accept 81736
+
+step Field Captain Palandar
+  accept 81732
+
+step Wyrmkin Terrorwalker and Nightterror Whelp
+  kill 221200 x3 quest 81732.1
+  kill 221176 x10 quest 81732.2
+
+step Field Captain Palandar
+  accept 81731
+
+step Deranged Ogre, Demented Fire Weaver and Ogre Magi Text
+  kill 221174 x3 quest 81731.1
+  kill 221175 x3 quest 81731.2
+
+step Nightmare Runner and Nightmare Weaver
+  kill 221171 x10 quest 81730.1
+  kill 221172 x10 quest 81730.2
+
+step Mysterious Box
+  collect 219404 x1 quest 81736.1
+
+step Unhatched Green Dragon Egg and Ylanthrius
+  when group 81742
+  tip Duskwood Mission XIII: Defeat Ylanthrius is group work: elites. Grouping up is advised.
+  zone map 1431
+  kill 221204 x1 quest 81742.1
+
+step Amokarok
+  when group 81744
+  tip Duskwood Mission XV: Defeat Amokarok is group work: elites. Grouping up is advised.
+  zone map 1431
+  kill 221207 x1 quest 81744.1
+
+step Vvarc' Zul
+  when group 81743
+  tip Duskwood Mission XIV: Defeat Vvarc'zul is group work: elites. Grouping up is advised.
+  zone map 1431
+  kill 221206 x1 quest 81743.1
+
+step Green Recluse
+  zone map 1431
+  collect 1130 x5 quest 101.2
+
+step Field Captain Palandar
+  turnin 81730
+  turnin 81731
+  turnin 81732
+  turnin 81736
+  turnin 81737
+  turnin 81738
+  turnin 81741
+
+step Field Captain Palandar
+  when group 81742
+  zone map 1431
+  turnin 81742
+
+step Field Captain Palandar
+  when group 81744
+  zone map 1431
+  turnin 81744
+
+step Field Captain Palandar
+  when group 81743
+  zone map 1431
+  turnin 81743
+
+step Watcher Dodds
+  zone map 1431
+  accept 245
+
+step Pygmy Venom Web Spider
+  tip Rabid Dire Wolves roam the woods around the cemetery and Abercrombie, Starving Dire Wolves the hills north-east of him. Pygmy Venom Web Spiders are the small spiders, and few: most crawl along the Hushed Bank west of Raven Hill, fewer up north towards Sven's camp; they drop the venom too. Every ghoul of the cemetery's northern half can drop a fang. Wolves and the bigger spiders share the Westfall border, so pull with care.
+  kill 539 x15 quest 245.1
+
+step Sven Yorgen
+  turnin 164
+  accept 95
+  accept 226
+
+step Ira's Dagger
+  tip Ira's Dagger drops from Lost Stalker: it starts this quest. The data gives it a low drop rate: take it if it comes, and move on if it does not.
+  collect 281143 x1 optional
+  accept 96137 item 281143 optional
+  complete 96137 @72.6,47.6
+
+step Rabid Dire Wolf
+  zone map 1429
+  kill 565 x8 quest 226.2
+
+step Starving Dire Wolf
+  zone map 1431
+  kill 213 x12 quest 226.1
+
+step Abercrombie
+  turnin 165
+  accept 148
+
+step Jitters
+  turnin 163
+  accept 5
+
+step Merrick's Bow
+  tip Merrick's Bow drops from Lost Watcher: it starts this quest. The data gives it a low drop rate: take it if it comes, and move on if it does not.
+  collect 281142 x1 optional
+  accept 96138 item 281142 optional
+  complete 96138 @72.6,47.6
+
+step Silvia's Sword
+  tip Silvia's Sword drops from Lost Defender: it starts this quest. The data gives it a low drop rate: take it if it comes, and move on if it does not.
+  collect 281145 x1 optional
+  accept 79363 item 281145 optional
+  complete 79363 @72.6,47.6
+
+step Grant's Shield
+  tip Grant's Shield drops from Lost Knight: it starts this quest. The data gives it a low drop rate: take it if it comes, and move on if it does not.
+  collect 281147 x1 optional
+  accept 79362 item 281147 optional
+  complete 79362 @72.6,47.6
+
+step Lars
+  turnin 226
+
+step Watcher Dodds
+  turnin 245
+
+step Mound of loose dirt
+  turnin 95
+  accept 230
+
+step Sirra Von'Indi
+  accept 96139
+  turnin 66
+  accept 67
+  turnin 145
+  accept 146
+  accept 56
+
+step Merrick's Bow
+  when onquest 96138
+  zone map 1431
+  turnin 96138
+
+step Ira's Dagger
+  when onquest 96137
+  zone map 1431
+  turnin 96137
+
+step Silvia's Sword
+  when onquest 79363
+  zone map 1431
+  turnin 79363
+
+step Grant's Shield
+  when onquest 79362
+  zone map 1431
+  turnin 79362
+
+step Chef Grual
+  zone map 1431
+  turnin 5
+  accept 93
+  turnin 101
+  turnin 148
+  accept 149
+
+step Calor
+  turnin 173
+  accept 221
+
+step Skeletal Warrior and Skeletal Mage
+  kill 48 x8 quest 56.1
+  kill 203 x6 quest 56.2
+
+step Nightbane Dark Runner
+  kill 205 x12 quest 221.1
+
+step Memory of Valor
+  collect 281046 x1 quest 96139.1
+
+step Giant Plains Creeper
+  zone map 1417
+  collect 2251 x6 quest 93.1
+
+step Magistrate Solomon
+  zone map 1433
+  turnin 146
+
+step What Comes Around...
+  tip For Stormwind Stockade: taken here because the route passes its giver. Leave it if you will not run the dungeon.
+  accept 386 optional
+
+step Viktori Prism'Antras
+  zone map 1431
+  accept 174
+
+step XT:4
+  zone map 1442
+  collect 4371 x1 quest 174.1
+
+step Sven Yorgen
+  zone map 1431
+  turnin 230
+  accept 262
+
+step Old Footlocker
+  zone map 1436
+  turnin 67
+
+step Sirra Von'Indi
+  zone map 1431
+  turnin 96139
+  turnin 56
+  accept 57
+
+step Chef Grual
+  turnin 93
+  accept 240
+
+step Skeletal Fiend
+  kill 531 x15 quest 57.1
+
+step Skeletal Horror
+  kill 202 x15 quest 57.2
+
+step Blind Mary
+  turnin 149
+  accept 154
+
+step Viktori Prism'Antras
+  turnin 174
+  accept 175
+
+step Calor
+  turnin 221
+  accept 222
+  turnin 154
+  turnin 262
+  accept 157
+  accept 265
+  turnin 57
+  accept 58
+
+step Clerk Daltry
+  turnin 265
+  accept 266
+  turnin 266
+  accept 453
+
+step Plague Spreader
+  kill 604 x20 quest 58.1
+
+step Nightbane Tainted One
+  tip Careful: Gutspill, a level 32 abomination, walks these woods: let it pass.
+  kill 920 x8 quest 222.2
+
+step Nightbane Vile Fang
+  kill 206 x8 quest 222.1
+
+step Blind Mary
+  turnin 175
+  accept 177
+
+step Insane Ghoul
+  collect 1946 x1 quest 177.1
+
+step Viktori Prism'Antras
+  turnin 177
+  accept 181
+
+step Calor
+  turnin 222
+  accept 223
+
+step Tear of Tilloa
+  collect 2779 x1 quest 335.1
+
+step Musquash Root
+  zone map 1437
+  collect 2784 x1 quest 335.2
+
+step Jonathan Carevin
+  zone map 1453
+  turnin 223
+  turnin 58
+
+step Zzarc' Vul
+  tip Head south-west from Darkshire to the ogre mound. Abercrombie's Crate sits in the camp at its entrance; Splinter Fist ogres guard it. Zzarc' Vul is inside the ogre mound's cave: go in by the cave mouth on the mound's west side.
+  collect 1968 x1 quest 181.1
+
+step Jitters
+  turnin 240
+  turnin 453
+  accept 268
+
+step Sven Yorgen
+  turnin 268
+  accept 323
+
+step Skeletal Raider, Skeletal Healer and Skeletal Warder
+  kill 1110 x15 quest 323.1
+  kill 787 x3 quest 323.2
+  kill 785 x3 quest 323.3
+
+step Sven Yorgen
+  turnin 323
+  accept 269
+
+step Abercrombie
+  turnin 157
+  accept 158
+
+step Tavernkeep Smitts
+  turnin 158
+  accept 156
+
+step Skeletal Horror
+  collect 1598 x8 quest 156.1
+
+step Viktori Prism'Antras
+  turnin 181
+
+step Tavernkeep Smitts
+  turnin 156
+  accept 159
+
+step Abercrombie
+  turnin 159
+  accept 133
+
+step Bone Chewer
+  collect 884 x7 quest 133.1
+
+step Abercrombie
+  turnin 133
+  accept 134
+
+step Abercrombie's Crate
+  collect 1349 x1 quest 134.1
+
+step Abercrombie
+  turnin 134
+  accept 160
+
+step Lord Ello Ebonlocke
+  turnin 160
+  accept 251
+  turnin 251
+  accept 401
+  turnin 401
+  accept 252
+  turnin 252
+
+step Lord Ello Ebonlocke
+  when group 253
+  zone map 1453
+  accept 253
+
+step Digging Through the Dirt
+  when onquest 253
+  tip A repeatable quest: hand it in once, with what it asks for.
+  zone map 1431
+  turnin 254 direct optional
+
+step Eliza
+  when group 253
+  tip Bride of the Embalmer is group work: elites. Grouping up is advised.
+  zone map 1453
+  collect 2382 x1 quest 253.1
+
+step Lord Ello Ebonlocke
+  when group 253
+  zone map 1453
+  turnin 253
+
+# Loose ends: quests taken in an earlier guide and handed in in this one, once more, for whoever skipped the step.
+
+step Messenger to Stormwind
+  when onquest 120
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1453
+  turnin 120 optional
+
+step The Defias Brotherhood
+  when onquest 135
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1453
+  turnin 135 optional
+
+step Oh Brother...
+  when onquest 167
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1453
+  turnin 167 optional
+
+step Collecting Memories
+  when onquest 168
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1453
+  turnin 168 optional
+
+step Return to Kristoff
+  when onquest 346
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1453
+  turnin 346 optional
+
+step The Unsent Letter
+  when onquest 373
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1453
+  turnin 373 optional
+
+step Elmore's Task
+  when onquest 1097
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1453
+  turnin 1097 optional
+
+step The Test of Righteousness
+  when onquest 1654
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1426
+  turnin 1654 optional
+
+step Underground Assault
+  when onquest 2040
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1453
+  turnin 2040 optional

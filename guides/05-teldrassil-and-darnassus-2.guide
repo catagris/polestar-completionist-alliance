@@ -26,6 +26,7 @@ step Dolanaar
   sethome "Dolanaar"
 
 step Timberling Mire Beast
+  tip Careful: Xethorr the Wicked, a level 12 elite, prowls the east edge of the Befouled Webwoods north-west of Dolanaar: if you are alone, keep clear of the webwoods and go round him.
   collect 5170 x5 quest 923.1
 
 step Lady Sathrah
@@ -37,17 +38,6 @@ step Crown of the Earth
   when turnedin 933
   zone map 1438
   accept 934 optional
-
-step Crown of the Earth
-  when onquest 934
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1438
-  complete 934 @56.1,61.7 optional
-
-step Crown of the Earth
-  when onquest 934
-  zone map 1438
-  turnin 934 optional
 
 step Nessa Shadowsong
   zone map 1438

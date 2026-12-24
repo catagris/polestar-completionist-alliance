@@ -1,5 +1,5 @@
 guide completionist-alliance/dungeon-blackrock-depths
-title Blackrock Depths, part 1 of 2
+title Blackrock Depths, part 1 of 3
 faction Alliance
 category Dungeons
 folder Completionist dungeons and raids
@@ -19,31 +19,9 @@ step An Earnest Proposition
   accept 84147
 
 step An Earnest Proposition
-  only Druid
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1455
-  complete 84147 @58.07,29.54
-
-step An Earnest Proposition
-  only Druid
-  zone map 1455
-  turnin 84147
-
-step An Earnest Proposition
   only Hunter
   zone map 1455
   accept 84148
-
-step An Earnest Proposition
-  only Hunter
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1455
-  complete 84148 @58.07,29.54
-
-step An Earnest Proposition
-  only Hunter
-  zone map 1455
-  turnin 84148
 
 step An Earnest Proposition
   only Mage
@@ -51,31 +29,9 @@ step An Earnest Proposition
   accept 84149
 
 step An Earnest Proposition
-  only Mage
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1455
-  complete 84149 @58.07,29.54
-
-step An Earnest Proposition
-  only Mage
-  zone map 1455
-  turnin 84149
-
-step An Earnest Proposition
   only Paladin
   zone map 1455
   accept 84150
-
-step An Earnest Proposition
-  only Paladin
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1455
-  complete 84150 @58.07,29.54
-
-step An Earnest Proposition
-  only Paladin
-  zone map 1455
-  turnin 84150
 
 step An Earnest Proposition
   only Priest
@@ -83,106 +39,65 @@ step An Earnest Proposition
   accept 84151
 
 step An Earnest Proposition
-  only Priest
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1455
-  complete 84151 @58.07,29.54
-
-step An Earnest Proposition
-  only Priest
-  zone map 1455
-  turnin 84151
-
-step An Earnest Proposition
   only Warrior
   zone map 1455
   accept 84154
-
-step An Earnest Proposition
-  only Warrior
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1455
-  complete 84154 @58.07,29.54
-
-step An Earnest Proposition
-  only Warrior
-  zone map 1455
-  turnin 84154
 
 step An Earnest Proposition
   only Shaman
   zone map 1455
   accept 97447
 
-step An Earnest Proposition
-  only Shaman
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1455
-  complete 97447 @58.07,29.54
-
-step An Earnest Proposition
-  only Shaman
-  zone map 1455
-  turnin 97447
-
-step A Supernatural Device
-  zone map 1455
-  accept 8922
-
 step King Magni Bronzebeard
   when turnedin 3701
+  zone map 1455
   accept 4341
 
-step Getting there
+step Without a group
   zone map 1427
-  note The entrance is in Searing Gorge: the arrow leads to it.
+  note No group for this dungeon yet? Open "48 Blasted Lands" from the guide menu: the route goes on there, and this guide keeps your place.
 
-step A Supernatural Device
-  zone map 1446
-  turnin 8922
+step An Earnest Proposition
+  only Druid
+  tip The arrow leads to one of the places where what this quest asks for is found.
+  zone map 1452
+  complete 84147 @56.3,13
 
-step The Ectoplasmic Distiller
-  accept 8921
+step An Earnest Proposition
+  only Hunter
+  tip The arrow leads to one of the places where what this quest asks for is found.
+  zone map 1452
+  complete 84148 @56.3,13
 
-step The Ectoplasmic Distiller
-  tip The reference data does not place this quest's objective: follow the quest text.
-  complete 8921 @52.47,27.23
+step An Earnest Proposition
+  only Mage
+  tip The arrow leads to one of the places where what this quest asks for is found.
+  zone map 1452
+  complete 84149 @56.3,13
 
-step The Ectoplasmic Distiller
-  turnin 8921
+step An Earnest Proposition
+  only Paladin
+  tip The arrow leads to one of the places where what this quest asks for is found.
+  zone map 1452
+  complete 84150 @56.3,13
 
-step Hunting for Ectoplasm
-  accept 8924
+step An Earnest Proposition
+  only Priest
+  tip The arrow leads to one of the places where what this quest asks for is found.
+  zone map 1452
+  complete 84151 @56.3,13
 
-step Hunting for Ectoplasm
-  tip The reference data does not place this quest's objective: follow the quest text.
-  complete 8924 @52.47,27.23
+step An Earnest Proposition
+  only Warrior
+  tip The arrow leads to one of the places where what this quest asks for is found.
+  zone map 1452
+  complete 84154 @56.3,13
 
-step Hunting for Ectoplasm
-  turnin 8924
-
-step A Portable Power Source
-  accept 8925
-
-step A Portable Power Source
-  tip The reference data does not place this quest's objective: follow the quest text.
-  complete 8925 @52.47,27.23
-
-step A Portable Power Source
-  turnin 8925
-
-step A Shifty Merchant
-  accept 8928
-
-step A Shifty Merchant
-  tip The reference data does not place this quest's objective: follow the quest text.
-  complete 8928 @52.47,27.23
-
-step A Shifty Merchant
-  turnin 8928
-
-step Return to Deliana
-  accept 8977
+step An Earnest Proposition
+  only Shaman
+  tip The arrow leads to one of the places where what this quest asks for is found.
+  zone map 1452
+  complete 97447 @56.3,13
 
 step Master Smith Burninate
   zone map 1427
@@ -216,40 +131,39 @@ step Yorba Screwspigot
   zone map 1446
   accept 4324
 
-step Inside Blackrock Depths
+step Enter Blackrock Depths
+  tip The entrance is in Searing Gorge: the arrow leads to it.
   zone map 1427
-  accept 4295 @34.8,85.3
-  accept 4201 @34.8,85.3
-  accept 4083 @34.8,85.3
-  collect 18628 @34.8,85.3
-  complete 4295 @34.8,85.3
-  turnin 4295 @34.8,85.3
-  complete 4201 @34.8,85.3
-  turnin 4201 @34.8,85.3
-  complete 4083 @34.8,85.3
-  turnin 4083 @34.8,85.3
-  complete 4123 @34.8,85.3
-  complete 4463 @34.8,85.3
-  complete 4481 @34.8,85.3
-  complete 4482 @34.8,85.3
-  complete 4483 @34.8,85.3
-  complete 4484 @34.8,85.3
-  complete 4263 @34.8,85.3
-  complete 4286 @34.8,85.3
-  complete 4024 @34.8,85.3
-  complete 7737 @34.8,85.3
+  enter "Blackrock Depths" @26.8,72.6
+
+step Inside Blackrock Depths
+  accept 4295 @26.8,72.6
+  accept 4201 @26.8,72.6
+  accept 4083 @26.8,72.6
+  collect 18628 @26.8,72.6
+  complete 4295 @26.8,72.6
+  turnin 4295 @26.8,72.6
+  complete 4201 @26.8,72.6
+  turnin 4201 @26.8,72.6
+  complete 4083 @26.8,72.6
+  turnin 4083 @26.8,72.6
+  complete 4123 @26.8,72.6
+  complete 4463 @26.8,72.6
+  complete 4481 @26.8,72.6
+  complete 4482 @26.8,72.6
+  complete 4483 @26.8,72.6
+  complete 4484 @26.8,72.6
+  complete 4263 @26.8,72.6
+  complete 4286 @26.8,72.6
+  complete 4024 @26.8,72.6
+  complete 7737 @26.8,72.6
 
 step Inside Blackrock Depths
   when turnedin 3701
-  zone map 1427
-  turnin 4341 @34.8,85.3
+  turnin 4341 @26.8,72.6
 
 step Master Smith Burninate
   turnin 7737
-
-step Yuka Screwspigot
-  zone map 1418
-  turnin 4324
 
 step Ragnar Thunderbrew
   zone map 1426
@@ -275,37 +189,36 @@ step Maxwort Uberglint
 step Oralius
   turnin 4286
 
-step Ever After
-  tip The reference data has no giver for this quest: it is handed in here once the game offers it.
-  turnin 82062 direct @35.8,19.8 map 1428
-
 step Yuka Screwspigot
-  zone map 1418
-  accept 4136
+  turnin 4324
 
 step Ragnar Thunderbrew
   zone map 1426
   accept 4126
 
+step Yuka Screwspigot
+  zone map 1428
+  accept 4136
+
 step Inside Blackrock Depths, again
   zone map 1427
-  accept 4342 @34.8,85.3
-  complete 4136 @34.8,85.3
-  complete 4126 @34.8,85.3
-  complete 4342 @34.8,85.3
-  turnin 4342 @34.8,85.3
-
-step Yuka Screwspigot
-  zone map 1418
-  turnin 4136
+  accept 4342 @26.8,72.6
+  complete 4136 @26.8,72.6
+  complete 4126 @26.8,72.6
+  complete 4342 @26.8,72.6
+  turnin 4342 @26.8,72.6
 
 step Ragnar Thunderbrew
   zone map 1426
   turnin 4126
 
+step Yuka Screwspigot
+  zone map 1428
+  turnin 4136
+
 step Inside Blackrock Depths, again
   zone map 1427
-  accept 4361 @34.8,85.3
+  accept 4361 @26.8,72.6
 
 step Level 60
   zone map 1434
@@ -316,50 +229,56 @@ step Pix Xizzix
 
 step Inside Blackrock Depths
   zone map 1427
-  complete 96075 @34.8,85.3
-
-step Three Kings of Flame
-  when turnedin 8960
-  zone map 1427
-  accept 8961
-
-step Three Kings of Flame
-  when onquest 8961
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1427
-  complete 8961 @39.8,96.5
-
-step Three Kings of Flame
-  when onquest 8961
-  zone map 1427
-  turnin 8961
+  complete 96075 @26.8,72.6
 
 step Pix Xizzix
   zone map 1434
   turnin 96075
 
+step Ever After
+  tip The giver stands inside the instance: the arrow leads to its entrance.
+  zone map 1427
+  accept 82062 @26.8,72.6
+
+step Ever After
+  when onquest 82062
+  tip The hand-in is inside the instance: the arrow leads to its entrance.
+  zone map 1427
+  turnin 82062 @26.8,72.6
+
 step Inside Blackrock Depths
   zone map 1427
   accept 7604 item 18628
-  complete 7604 @34.8,85.3
-  turnin 7604 @34.8,85.3
+  complete 7604 @26.8,72.6
+  turnin 7604 @26.8,72.6
 
 step The Challenge
   when turnedin 8950
   tip The giver stands inside the instance: the arrow leads to its entrance.
-  zone map 1427
-  accept 9015 @34.8,85.3
+  zone map 1444
+  accept 9015 @62.3,25.5
 
 step The Challenge
   when onquest 9015
-  tip The reference data does not place this quest's objective: follow the quest text.
+  tip The reference data does not place this objective: it is inside Blackrock Depths, and the arrow leads to the entrance.
   zone map 1427
-  complete 9015 @34.8,85.3
+  complete 9015 @26.8,72.6
 
 step The Challenge
   when onquest 9015
   zone map 1423
   turnin 9015
+
+step Morndeep the Elder
+  tip The giver stands inside the instance: the arrow leads to its entrance.
+  zone map 1427
+  accept 8619 @26.8,72.6
+
+step Morndeep the Elder
+  when onquest 8619
+  tip The hand-in is inside the instance: the arrow leads to its entrance.
+  zone map 1427
+  turnin 8619 @26.8,72.6
 
 # Loose ends: quests taken in an earlier guide and handed in in this one, once more, for whoever skipped the step.
 

@@ -8,19 +8,19 @@ zone Dustwallow Marsh
 pitch Drakefire Amulet: Everyone entering Onyxia's Lair carries the Drakefire Amulet.
 why Everyone entering Onyxia's Lair carries the Drakefire Amulet.
 # Generated from the reference data: change the planner, not this file.
-# Routed 6 quests; estimated level at the end 54.2 (heuristic XP, class quests not counted).
-# Skipped: 1 exclusive with N (done); 1 prerequisite N not in this route.
+# Routed 8 quests; estimated level at the end 54.3 (heuristic XP, class quests not counted).
+# Skipped: 1 exclusive with N.
 
 step Helendis Riverhorn
   zone Burning Steppes
   accept 4182
 
 step Black Wyrmkin
-  kill 7041 x4 quest 4182.4
+  kill 7041 x4 quest 4182.3
 
 step Black Dragonspawn and Black Drake
   kill 7040 x10 quest 4182.2
-  kill 7044 x1 quest 4182.3
+  kill 7044 x1 quest 4182.4
 
 step Black Broodling
   kill 7047 x15 quest 4182.1
@@ -43,6 +43,9 @@ step The True Masters
   tip The reference data does not place this objective: the arrow leads to where it is usually done.
   accept 4185
   complete 4185 @80.1,38.2
+
+step The True Masters
+  turnin 4185
 
 step Highlord Bolvar Fordragon
   zone Stormwind City
@@ -76,14 +79,14 @@ step Marshal Windsor
 step Marshal Windsor
   when onquest 4241
   tip The hand-in is inside the instance: the arrow leads to its entrance.
-  zone map 1445
-  turnin 4241 @52.6,76.8
+  zone map 1427
+  turnin 4241 @26.8,72.6
 
 step Abandoned Hope
   when turnedin 4241
   tip The giver stands inside the instance: the arrow leads to its entrance.
-  zone map 1445
-  accept 4242 @52.6,76.8
+  zone map 1427
+  accept 4242 @26.8,72.6
 
 step Abandoned Hope
   when onquest 4242
@@ -100,38 +103,38 @@ step A Crumpled Up Note
 step A Crumpled Up Note
   when onquest 4264
   tip The hand-in is inside the instance: the arrow leads to its entrance.
-  zone map 1445
-  turnin 4264 @52.6,76.8
+  zone map 1427
+  turnin 4264 @26.8,72.6
 
 step A Shred of Hope
   when turnedin 4264
   tip The giver stands inside the instance: the arrow leads to its entrance.
-  zone map 1445
-  accept 4282 @52.6,76.8
+  zone map 1427
+  accept 4282 @26.8,72.6
 
 step A Shred of Hope
   when onquest 4282
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1445
-  complete 4282 @52.6,76.8
+  tip The reference data does not place this objective: it is inside Blackrock Depths, and the arrow leads to the entrance.
+  zone map 1427
+  complete 4282 @26.8,72.6
 
 step A Shred of Hope
   when onquest 4282
   tip The hand-in is inside the instance: the arrow leads to its entrance.
-  zone map 1445
-  turnin 4282 @52.6,76.8
+  zone map 1427
+  turnin 4282 @26.8,72.6
 
 step Jail Break!
   when turnedin 4282
   tip The giver stands inside the instance: the arrow leads to its entrance.
-  zone map 1445
-  accept 4322 @52.6,76.8
+  zone map 1427
+  accept 4322 @26.8,72.6
 
 step Jail Break!
   when onquest 4322
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1445
-  complete 4322 @52.6,76.8
+  tip The reference data does not place this objective: it is inside Blackrock Depths, and the arrow leads to the entrance.
+  zone map 1427
+  complete 4322 @26.8,72.6
 
 step Jail Break!
   when onquest 4322
@@ -146,56 +149,43 @@ step Reginald Windsor
   zone Stormwind City
   turnin 6402
 
-step The Great Masquerade
-  zone map 1453
+step Reginald Windsor
+  zone Stormwind City
   accept 6403
 
-step The Great Masquerade
-  when onquest 6403
-  zone map 1453
-  complete 6403 @79.7,38.8
-
-step The Great Masquerade
-  when onquest 6403
-  zone map 1453
+step Highlord Bolvar Fordragon
+  zone Stormwind City
   turnin 6403
 
-step The Dragon's Eye
-  when turnedin 6403
-  zone map 1453
+step Highlord Bolvar Fordragon
+  zone Stormwind City
   accept 6501
 
-step The Dragon's Eye
-  when onquest 6501
-  zone map 1452
+step Haleh
+  zone Winterspring
   turnin 6501
 
-step The True Masters
-  turnin 4185
-
 step Drakefire Amulet
-  when turnedin 6501
-  zone map 1452
+  tip The reference data does not place this objective: it is inside Blackrock Spire, and the arrow leads to the entrance.
+  zone map 1427
   accept 6502
+  complete 6502 @34.8,85.3
 
 step Drakefire Amulet
-  when onquest 6502
-  tip The reference data does not place this objective: the arrow leads to where it is usually done.
-  zone map 1452
-  complete 6502 @54.6,51.3
-
-step Drakefire Amulet
-  when onquest 6502
-  zone map 1452
+  zone map 1427
   turnin 6502
-
-# Written in: quests the drafter could not route and the route does not pass. Each is taken once what it follows is handed in.
 
 step The Great Masquerade
   when available 99435
   tip One of several exclusive quests; the route takes The Great Masquerade (6403). This one shows for a character the game offers it to instead.
   zone map 1453
   accept 99435 optional
+
+step The Great Masquerade
+  when onquest 99435
+  tip The arrow leads to one of the places where this can be done.
+  zone map 1453
+  complete 99435 @79.2,39.6 optional
 
 step The Great Masquerade
   when onquest 99435

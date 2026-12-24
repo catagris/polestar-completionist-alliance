@@ -1,0 +1,153 @@
+guide completionist-alliance/47-burning-steppes
+title 47 Burning Steppes
+faction Alliance
+levels 50-60
+category Leveling
+folder Completionist 41-50
+zone Burning Steppes
+next completionist-alliance/dungeon-blackrock-depths
+pitch On along the line: Burning Steppes, quests of level 50 to 60.
+# Generated from the reference data: change the planner, not this file.
+# Routed 10 quests; estimated level at the end 50.6 (heuristic XP, class quests not counted).
+# Skipped: 1 exclusive with N (done).
+
+step Gnome Engineering
+  when onquest 3634
+  zone map 1455
+  turnin 3634 optional
+
+step Royal Historian Archesonus
+  zone map 1455
+  accept 3701
+
+step Oralius
+  zone map 1428
+  getfp "Morgan's Vigil"
+  accept 3823
+  accept 4283
+
+step The Good Stuff
+  tip For Blackrock Depths: taken here because the route passes its giver. Leave it if you will not run the dungeon.
+  accept 4286 optional
+
+step Jalinda Sprig
+  when group 4262
+  zone map 1428
+  accept 4262
+
+step Blackrock Worg
+  zone map 1428
+  collect 11467 x50 quest 4283.1
+
+step Firegut Ogre
+  tip Careful: Escaped Core Hounds (level 60) roam the Steppes, a few on the slopes west and south of Dreadmaul Rock: pull the ogres on the rock itself and look around before each pull.
+  kill 7033 x15 quest 3823.2
+
+step Firegut Brute
+  kill 7035 x7 quest 3823.3
+
+step Firegut Ogre Mage
+  kill 7034 x15 quest 3823.1
+
+step Oralius
+  turnin 3823
+  turnin 4283
+  accept 3824
+
+step Gor'tesh
+  tip Careful: Firesworn, level 60 fire elementals, wander the Steppes, some between the Blackrock camps: look before each pull and let them pass.
+  collect 11080 x1 quest 3824.1
+
+step Tinkee Steamboil
+  accept 4726
+  accept 4296
+
+step The Heart of the Mountain
+  tip For Blackrock Depths: taken here because the route passes its giver. Leave it if you will not run the dungeon.
+  accept 4123 optional
+
+step Tablet of the Seven
+  collect 11470 x1 quest 4296.1
+
+step Broodling Essence
+  tip Careful: a Malfunctioning Reaver (level 56, rare) walks the slopes by the broodlings, Volchan (60, a rare fire elemental) roams the hills east of Flame Crest, and the Black Dragonspawn and Wyrmkin around them are elite: use the Incarcinatrix on a broodling at the edge and look around before each pull.
+  collect 12283 x8 quest 4726.1
+
+step Tinkee Steamboil
+  turnin 4726
+  accept 4808
+  turnin 4296
+
+step Oralius
+  turnin 3824
+  accept 3825
+
+step Soft Dirt Mound
+  interact 160840 quest 3825.1
+
+step Overmaster Pyron
+  when group 4262
+  tip Overmaster Pyron is group work: elites. Grouping up is advised.
+  zone map 1427
+  kill 9026 x1 quest 4262.1
+
+step Jalinda Sprig
+  when group 4262
+  zone map 1428
+  turnin 4262
+
+step Oralius
+  zone map 1428
+  turnin 3825
+
+step Jennea Cannon
+  zone map 1453
+  accept 84396
+
+step Book
+  zone map 1428
+  collect 228133 x1 quest 84396.1
+
+step Jennea Cannon
+  zone map 1453
+  turnin 84396
+
+step Thaurissan Relic
+  tip Careful: the ruins' War Reavers and Thaurissan Firewalkers are 53-55, and Thauris Balgarr (57) holds the Dark Iron camp south-west of Flame Crest: take the relics at the edge of the ruins, pull one at a time, and keep away from the camp.
+  zone map 1428
+  interact 153556 quest 3701.1
+
+step Level 52
+  level 52
+
+step A Taste of Flame
+  tip The reference data does not place this objective: the arrow leads to where it is usually done.
+  accept 4022 either
+  accept 4023 either
+  complete 4022 @95.1,31.6
+
+step A Taste of Flame
+  turnin 4022
+
+step A Taste of Flame
+  when onquest 4023
+  tip The reference data does not place this objective: the arrow leads to one of the places where what it asks for is found.
+  zone map 1428
+  complete 4023 @93.2,32.6
+
+step A Taste of Flame
+  when onquest 4023
+  zone map 1428
+  turnin 4023
+
+step Felnok Steelspring
+  zone map 1452
+  turnin 4808
+
+# Loose ends: quests taken in an earlier guide and handed in in this one, once more, for whoever skipped the step.
+
+step Gnome Engineering
+  when onquest 3634
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1455
+  turnin 3634 optional

@@ -1,0 +1,160 @@
+guide completionist-alliance/64-elwynn-forest-and-stormwind-5
+title 64 Elwynn Forest and Stormwind, visit 5
+faction Alliance
+levels 55-60
+category Leveling
+folder Completionist 61-66
+zone Elwynn Forest
+next completionist-alliance/65-eastern-plaguelands
+pitch On along the line: Elwynn Forest and Stormwind, quests of level 55 to 60.
+# Generated from the reference data: change the planner, not this file.
+# Routed 9 quests; estimated level at the end 55.5 (heuristic XP, class quests not counted).
+# Skipped: 2 prerequisite N not in this route; 1 exclusive with N (done); 1 objective N (talk N) outside the zones.
+
+step Clavicus Knavingham
+  zone map 1453
+  accept 7791
+  accept 7793
+
+step The New Frontier
+  when available 1015
+  tip One of several exclusive quests; the route takes The New Frontier (1019). This one shows for a character the game offers it to instead.
+  zone map 1453
+  accept 1015 optional
+
+step Clavicus Knavingham
+  zone map 1453
+  turnin 7791
+  turnin 7793
+
+step Clavicus Knavingham
+  accept 7795
+
+step Clavicus Knavingham
+  turnin 7795
+
+step Additional Runecloth
+  tip A repeatable quest: hand it in once, with what it asks for.
+  collect 14047 x20 anywhere optional
+  turnin 7796 direct optional
+
+step Level 56
+  level 56
+
+step Highlord Bolvar Fordragon
+  accept 6182
+
+step Master Mathias Shaw
+  turnin 6182
+
+step Master Mathias Shaw
+  accept 6183
+  turnin 6183
+
+step Master Mathias Shaw
+  accept 6184
+
+step Level 60
+  level 60
+
+step Cracked Necrotic Crystal
+  tip The reference data has no giver for this quest: it is handed in here once the game offers it.
+  turnin 9292 direct @69.0,82.9 map 1453
+
+step The New Frontier
+  when onquest 1015
+  zone map 1457
+  turnin 1015 optional
+
+step Goldshire
+  zone map 1429
+  sethome "Goldshire"
+
+step Silk Cloth
+  tip Dropped by 544 kinds of mob in 30 zones: bring it from wherever you are. The arrow leads to no one for it.
+  zone map 1457
+  collect 4306 x60 anywhere
+
+step Wool Cloth
+  tip Dropped by 435 kinds of mob in 25 zones: bring it from wherever you are. The arrow leads to no one for it.
+  collect 2592 x60 anywhere
+
+step Runecloth
+  tip Dropped by 265 kinds of mob in 22 zones: bring it from wherever you are. The arrow leads to no one for it.
+  zone map 1429
+  collect 14047 x60 anywhere
+
+step Clavicus Knavingham
+  zone map 1453
+  accept 84394
+  turnin 84394
+
+step Flint Shadowmore
+  zone map 1422
+  turnin 6184
+
+step Flint Shadowmore
+  accept 6185
+
+step Mangled Human Remains and The Blightcaller Uncovered
+  zone map 1423
+  collect 16001 x1 quest 6185.2
+
+step Mangled Human Remains
+  collect 16002 x1 quest 6185.3
+
+step Mangled Human Remains
+  collect 16003 x1 quest 6185.1
+
+step Flint Shadowmore
+  zone map 1422
+  complete 6185 @22.5,63.6 map 1423
+  turnin 6185
+
+step Flint Shadowmore
+  accept 6186
+
+step Swift as the Wind
+  tip The arrow leads to one of the places where this can be done.
+  zone map 1429
+  accept 99206 only Human
+  complete 99206 @84.3,64.9 only Human
+
+step An Epic Ride
+  only Human
+  when available 99213
+  tip One of several exclusive quests; the route takes An Epic Ride (99367). This one shows for a character the game offers it to instead.
+  zone map 1429
+  accept 99213 optional
+
+step Your Fortune Awaits You...
+  tip A repeatable quest: hand it in once, with what it asks for.
+  zone map 1429
+  turnin 7937 direct optional
+
+step An Epic Ride
+  only Human
+  when onquest 99213
+  tip The arrow leads to one of the places where this can be done.
+  zone map 1429
+  complete 99213 @84.8,65.0 optional
+
+step An Epic Ride
+  only Human
+  when onquest 99213
+  zone map 1429
+  turnin 99213 optional
+
+step Palomino Exchange
+  tip A repeatable quest: hand it in once, with what it asks for.
+  zone map 1429
+  collect 12354 x1 anywhere optional
+  turnin 7678 direct optional
+
+step White Stallion Exchange
+  tip A repeatable quest: hand it in once, with what it asks for.
+  collect 12353 x1 anywhere optional
+  turnin 7677 direct optional
+
+step Swift as the Wind
+  turnin 99206 only Human

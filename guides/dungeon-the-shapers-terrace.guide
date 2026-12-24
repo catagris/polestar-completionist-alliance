@@ -3,15 +3,16 @@ title The Shaper's Terrace
 faction Alliance
 category Dungeons
 folder Completionist dungeons and raids
-levels 59-60
+levels 55-60
 zone Un'Goro Crater
+next completionist-alliance/55-silithus
 pitch The Shaper's Terrace, in Un'Goro Crater.
-why The Alliance quests of The Shaper's Terrace that the reference data can place.
+why Every Alliance quest of The Shaper's Terrace: the chains that lead to it, the pick-ups before the run and the hand-ins after it.
 
-step About this guide
-  note The reference data has no entrance for The Shaper's Terrace, in Un'Goro Crater: find the way in from the quest text. The quests below are taken and handed in outside.
-
-# Written in: quests the drafter could not route and the route does not pass. Each is taken once what it follows is handed in.
+step Curator Thorius
+  zone map 1455
+  accept 95924
+  accept 95925
 
 step Digestible Research
   when has 271972
@@ -19,26 +20,14 @@ step Digestible Research
   zone map 1455
   turnin 95790 direct @71.5,15.7 map 1455
 
-step Panic at the Digsite
-  zone map 1455
-  accept 95924
+step Without a group
+  zone map 1449
+  note No group for this dungeon yet? Open "55 Silithus" from the guide menu: the route goes on there, and this guide keeps your place.
 
-step Panic at the Digsite
-  when onquest 95924
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone map 1455
-  complete 95924 @71.5,15.7
+step Enter The Shaper's Terrace
+  tip The entrance is in Un'Goro Crater: the arrow leads to it.
+  enter "The Shaper's Terrace" @48.2,5.5
 
-step Panic at the Digsite
-  when onquest 95924
-  zone map 1455
-  turnin 95924
-
-step Mapping the Way Forward
-  zone map 1455
-  accept 95925
-
-step Mapping the Way Forward
-  when onquest 95925
-  zone map 1455
-  turnin 95925
+step Inside The Shaper's Terrace
+  complete 95924 @48.2,5.5
+  complete 95925 @48.2,5.5

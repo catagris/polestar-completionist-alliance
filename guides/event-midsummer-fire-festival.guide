@@ -1,8 +1,8 @@
 guide completionist-alliance/event-midsummer-fire-festival
 title Midsummer Fire Festival
 faction Alliance
-category Miscellaneous
-folder Completionist events and extras
+category Events
+folder Completionist: Midsummer Fire Festival
 levels 1-60
 zone Stormwind City
 pitch The quests of Midsummer Fire Festival, as far as the reference data places them.
@@ -18,6 +18,7 @@ step Flickering Flames in Kalimdor
 
 step Flickering Flames in Kalimdor
   when onquest 9388
+  tip The arrow leads to one of the places where this can be done.
   zone map 1440
   complete 9388 @64.8,71.6 optional
 
@@ -46,6 +47,7 @@ step Wild Fires in Kalimdor
 
 step Wild Fires in Kalimdor
   when onquest 9322
+  tip The arrow leads to one of the places where this can be done.
   zone map 1447
   complete 9322 @41.4,43.2 optional
 
@@ -60,6 +62,7 @@ step Wild Fires in the Eastern Kingdoms
 
 step Wild Fires in the Eastern Kingdoms
   when onquest 9323
+  tip The arrow leads to one of the places where this can be done.
   zone map 1419
   complete 9323 @54.1,31.1 optional
 
@@ -72,16 +75,13 @@ step Level 50
   level 50
 
 step A Thief's Reward
-  when turnedin 9324
-  when turnedin 9325
-  when turnedin 9326
   zone map 1438
-  accept 9365 optional
+  accept 9339 optional
 
 step A Thief's Reward
-  when onquest 9365
+  when onquest 9339
   zone map 1438
-  turnin 9365 optional
+  turnin 9339 optional
 
 step A Light in Dark Places
   zone map 1438
@@ -104,6 +104,7 @@ step The Festival of Fire
 
 step The Festival of Fire
   when onquest 9367
+  tip The arrow leads to one of the places where this can be done.
   zone map 1453
   complete 9367 @49.7,72.3 optional
 

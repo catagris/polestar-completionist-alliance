@@ -1,0 +1,219 @@
+guide completionist-alliance/12-the-barrens
+title 12 The Barrens
+faction Alliance
+levels 14-25
+category Leveling
+folder Completionist 11-20
+zone The Barrens
+next completionist-alliance/dungeon-wailing-caverns
+pitch On along the line: The Barrens, quests of level 14 to 25.
+# Generated from the reference data: change the planner, not this file.
+# Routed 20 quests; estimated level at the end 16.6 (heuristic XP, class quests not counted).
+# Skipped: 1 prerequisite N not in this route.
+
+step Gerrig Bonegrip
+  when complete 971
+  zone map 1455
+  turnin 971
+
+step Argent Guard Manados
+  when complete 1199
+  zone map 1457
+  turnin 1199
+
+step Dawnwatcher Selgorm
+  when complete 1200
+  zone map 1457
+  turnin 1200
+
+step Sputtervalve
+  zone map 1413
+  sethome "Ratchet"
+  getfp "Ratchet"
+  accept 894
+  accept 895
+  accept 865
+  accept 896
+
+step Trouble at the Docks
+  tip For Wailing Caverns: taken here because the route passes its giver. Leave it if you will not run the dungeon.
+  accept 959 optional
+
+step Root Samples
+  when skill Herbalism 1
+  tip The arrow leads to one of the places where what this quest asks for is found.
+  zone map 1413
+  accept 866 optional
+  complete 866 @48.0,36.2 optional
+
+step Baron Longshore
+  zone map 1413
+  collect 5084 x1 quest 895.1
+
+step Sunscale Scytheclaw
+  collect 5055 x5 quest 865.1
+
+step Venture Co. Enforcer
+  zone map 1440
+  collect 5097 x1 quest 896.1
+
+step Wizzlecrank's Shredder
+  zone map 1413
+  accept 858
+
+step Supervisor Lugwizzle
+  collect 5050 x1 quest 858.1
+
+step Wizzlecrank's Shredder
+  turnin 858
+  accept 863
+
+step Control Console
+  turnin 894
+  accept 900
+
+step Main Control Valve, Fuel Control Valve and Regulator Valve
+  interact 4072 quest 900.1
+  interact 61936 quest 900.2
+  interact 61935 quest 900.3
+
+step Control Console
+  turnin 900
+  accept 901
+
+step Tinkerer Sniggles
+  collect 5089 x1 quest 901.1
+
+step Control Console
+  turnin 901
+  accept 902
+
+step Gazlowe
+  turnin 895
+  accept 887
+  accept 97253
+  complete 863 @55.4,7.7 map 1413
+  turnin 863
+  turnin 902
+  turnin 865
+
+step Root Samples
+  when skill Herbalism 1
+  zone map 1413
+  turnin 866 optional
+
+step Bainham
+  when group 97005
+  zone map 1413
+  accept 97005
+
+step Level 16
+  zone map 1413
+  level 16
+
+step Sputtervalve
+  accept 1483
+
+step WANTED
+  when group 92706
+  zone map 1413
+  accept 92706
+
+step Mebok Mizzyrix
+  zone map 1413
+  accept 1069
+
+step Deepmoss Eggs
+  zone map 1442
+  collect 5570 x15 quest 1069.1
+
+step Mebok Mizzyrix
+  turnin 1069
+
+step Southsea Brigand
+  kill 3381 x12 quest 887.1
+
+step Southsea Cannoneer
+  kill 3382 x6 quest 887.2
+
+step Pile of Complicated Parts
+  collect 277331 x5 quest 97253.1
+
+step Gazlowe
+  turnin 887
+  accept 890
+  turnin 97253
+  turnin 890
+  turnin 896
+  accept 892
+
+step Gazlowe
+  turnin 892
+  accept 888
+
+step Fragile - Do Not Drop
+  collect 5077 x1 quest 888.2
+
+step Drizzlik's Emporium
+  collect 5076 x1 quest 888.1
+
+step Chol'aruk
+  when group 97005
+  tip Chol'aruk the Ravener is group work: elites. Grouping up is advised.
+  zone map 1442
+  collect 276070 x1 quest 97005.1
+
+step Bainham
+  when group 97005
+  zone map 1442
+  turnin 97005
+
+step Bruuz
+  when group 92706
+  tip WANTED: Bruuz is group work: elites. Grouping up is advised.
+  zone map 1413
+  collect 253710 x1 quest 92706.1
+
+step Gazlowe
+  when group 92706
+  zone map 1442
+  turnin 92706
+
+step Gazlowe
+  zone map 1442
+  turnin 888
+
+step Nailed Plank
+  turnin 79008 object 417072
+  accept 79192 object 417072
+
+step The Glowing Shard
+  tip The reference data has no giver for this quest: it is handed in here once the game offers it.
+  zone map 1413
+  turnin 3366 direct @48.2,32.8 map 1413
+
+# Loose ends: quests taken in an earlier guide and handed in in this one, once more, for whoever skipped the step.
+
+step Knowledge in the Deeps
+  when onquest 971
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1455
+  turnin 971 optional
+
+step Twilight Falls
+  when onquest 1199
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1457
+  turnin 1199 optional
+
+step Blackfathom Villainy
+  when onquest 1200
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1457
+  turnin 1200 optional
+
+step ... and that note you found
+  when onquest 79008
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1413
+  turnin 79008 optional

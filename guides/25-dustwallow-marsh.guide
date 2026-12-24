@@ -1,24 +1,15 @@
 guide completionist-alliance/25-dustwallow-marsh
 title 25 Dustwallow Marsh
 faction Alliance
-levels 35-45
+levels 33-45
 category Leveling
 folder Completionist 21-30
 zone Dustwallow Marsh
-next completionist-alliance/26-desolace
-pitch On along the line: Dustwallow Marsh, quests of level 35 to 45.
+next completionist-alliance/26-swamp-of-sorrows
+pitch On along the line: Dustwallow Marsh, quests of level 33 to 45.
 # Generated from the reference data: change the planner, not this file.
-# Routed 27 quests; estimated level at the end 37.7 (heuristic XP, class quests not counted).
-# Skipped: 2 exclusive with N (done); 1 no turn-in in data.
-
-step Brohann Caskbelly
-  when onquest 1448
-  zone map 1453
-  turnin 1448
-
-step Angus Stern
-  zone map 1453
-  accept 1260
+# Routed 28 quests; estimated level at the end 36.0 (heuristic XP, class quests not counted).
+# Skipped: 2 exclusive with N (done); 1 exclusive with N; 1 prerequisite N not in this route.
 
 step I Got Nothin' Left!
   when skill Fishing 1
@@ -36,14 +27,9 @@ step Commander Samaul
   zone map 1445
   sethome "Theramore Isle"
   getfp "Theramore"
+  turnin 1264
   accept 1265
-  turnin 1252
-  turnin 1253
-  turnin 1284
-  accept 1259
-  accept 1319
-  turnin 1259
-  accept 1285
+  turnin 1302
 
 step They Call Him Smiling Jim
   when available 1282
@@ -51,67 +37,10 @@ step They Call Him Smiling Jim
   zone map 1445
   accept 1282 optional
 
-step Alliance Trauma
-  when skill "First Aid" 1
-  zone map 1455
-  turnin 6625 optional
-
-step Triage
-  when skill "First Aid" 1
-  tip The reference data does not place this objective: the arrow leads to where it is usually done.
-  zone map 1445
-  accept 6624 optional
-  complete 6624 @67.8,49.0 optional
-
-step Captain Garran Vimes
-  zone map 1445
-  turnin 1285
-  accept 1286
-
-step They Call Him Smiling Jim
-  when onquest 1282
-  zone map 1445
-  turnin 1282 optional
-
-step Triage
-  when skill "First Aid" 1
-  zone map 1445
-  turnin 6624 optional
-
-step Balos Jacken
+step Black Shield
   zone map 1413
-  turnin 1286
-  accept 1287
-
-step Craftsman's Writ: Lesser Stoneshield Potion
-  tip A repeatable quest: hand it in once, with what it asks for.
-  collect 264058 x1 anywhere optional
-  collect 4623 x1 anywhere optional
-  turnin 94258 direct optional
-
-step Caz Twosprocket
-  turnin 1319
-  accept 1320
-  complete 1265 @59.9,40.9 map 1445
-  turnin 1265
-  accept 1266
-
-step I Got Nothin' Left!
-  when skill Fishing 1
-  zone map 1455
-  turnin 6609 optional
-
-step Nat Pagle, Angler Extreme
-  when skill Fishing 1
-  tip The reference data does not place this objective: the arrow leads to where it is usually done.
-  zone map 1444
-  accept 6607 optional
-  complete 6607 @62.4,52.5 optional
-
-step Nat Pagle, Angler Extreme
-  when skill Fishing 1
-  zone map 1444
-  turnin 6607 optional
+  accept 1253
+  accept 1252
 
 step Level 36
   zone map 1445
@@ -121,6 +50,7 @@ step Guard Jameson
   accept 98233
 
 step Corrosive Swamp Ooze
+  tip On the way back east, the Corrosive Swamp Oozes (38-40) creep through the marsh south of the road, between the middle of the marsh and Theramore: one of them carries Jameson's training sword. Careful: Elder Daggermaws (48-49) lurk in the water among them, and the larger Bubbling Swamp Oozes (39-40) are elite: leave both alone.
   collect 280203 x1 quest 98233.1
 
 step Level 39
@@ -145,12 +75,23 @@ step Firemane Ash Tail
   zone map 1413
   collect 279934 x20 quest 98215.1
 
+step Alliance Trauma
+  when skill "First Aid" 1
+  zone map 1455
+  turnin 6625 optional
+
+step Triage
+  when skill "First Aid" 1
+  tip The reference data does not place this objective: the arrow leads to where it is usually done.
+  zone map 1445
+  accept 6624 optional
+  complete 6624 @67.8,49.0 optional
+
 step Drazzit Dripvalve
   zone map 1445
   turnin 98215
 
 step Gizzix Grimegurgle
-  zone map 1413
   accept 98231
 
 step Wyrmtail
@@ -159,50 +100,84 @@ step Wyrmtail
 step Gizzix Grimegurgle
   turnin 98231
 
-step Captain Garran Vimes
-  turnin 1287
-  turnin 1320
-  accept 1288
-  turnin 1288
+step "Stinky" Ignatz
+  accept 1222
 
-step Guard Jameson
-  turnin 98233
-
-step "Swamp Eye" Jarl
-  accept 1218
+step Loose Dirt
   accept 1219
+  accept 1218
 
-step Jarl Needs a Blade
-  when available 81570
-  tip One of several exclusive quests; the route takes Jarl Needs a Blade (1203). This one shows for a character the game offers it to instead.
+step Theramore Lieutenant
+  turnin 1219
+  accept 1220
+  complete 1265 @59.9,40.9 map 1445
+  turnin 1265
+  accept 1266
+
+step They Call Him Smiling Jim
+  when onquest 1282
   zone map 1445
-  accept 81570 optional
+  turnin 1282 optional
+
+step Triage
+  when skill "First Aid" 1
+  zone map 1445
+  turnin 6624 optional
 
 step Buy Soothing Spices
-  tip Sold in 34 places: the arrow leads to the nearest vendor.
-  zone map 1453
+  zone map 1445
   buy 3713 x3 nearest -- for Soothing Spices
 
+step Captain Garran Vimes
+  turnin 1220
+  turnin 1252
+  turnin 1253
+  accept 1259
+  accept 1319
+  turnin 1259
+  accept 1285
+
+step Captain Garran Vimes
+  turnin 1285
+  accept 1286
+
+step Morgan Stern
+  complete 1222 @48.9,24.6 map 1445
+  turnin 1222
+  turnin 98233
+
+step Caz Twosprocket
+  turnin 1319
+  accept 1320
+
+step I Got Nothin' Left!
+  when skill Fishing 1
+  zone map 1455
+  turnin 6609 optional
+
+step Nat Pagle, Angler Extreme
+  when skill Fishing 1
+  tip The reference data does not place this objective: the arrow leads to where it is usually done.
+  zone map 1444
+  accept 6607 optional
+  complete 6607 @62.4,52.5 optional
+
+step Nat Pagle, Angler Extreme
+  when skill Fishing 1
+  zone map 1444
+  turnin 6607 optional
+
+step Captain Garran Vimes
+  zone map 1444
+  turnin 1320
+
 step "Swamp Eye" Jarl
-  zone map 1445
   turnin 1218
   accept 1206
 
-step Jarl Needs a Blade
-  when onquest 81570
-  zone map 1445
-  turnin 81570 optional
-
 step Private Hendel
-  zone map 1445
   turnin 1266
   accept 1324
-
-step Craftsman's Writ: Steel Weapon Chain
-  tip A repeatable quest: hand it in once, with what it asks for.
-  collect 264070 x1 anywhere optional
-  collect 6041 x1 anywhere optional
-  turnin 94270 direct optional
 
 step Private Hendel
   kill 4966 x1 quest 1324.1
@@ -211,67 +186,63 @@ step Darkmist Silkspinner
   zone map 1413
   collect 5884 x40 quest 1206.1
 
-step "Stinky" Ignatz
-  zone map 1445
-  accept 1222
+step Balos Jacken
+  turnin 1286
+  accept 1287
+
+step Suspicious Hoofprints
+  when turnedin 1282
+  zone map 1413
+  accept 1284
 
 step "Swamp Eye" Jarl
+  zone map 1445
   turnin 1206
 
-step Theramore Lieutenant
-  turnin 1219
-  accept 1220
-  complete 1222 @48.9,24.6 map 1445
-  turnin 1222
-  turnin 1260
-  accept 1204
-
-step Mudrock Spikeshell
-  zone map 1413
-  collect 5883 x8 quest 1204.1
-
-step Morgan Stern
+step Jarl Needs a Blade
+  when available 81570
+  tip One of several exclusive quests; the route takes Jarl Needs a Blade (1203). This one shows for a character the game offers it to instead.
   zone map 1445
-  turnin 1204
-  accept 1258
+  accept 81570 optional
 
-step Silt Crawler
-  zone map 1435
-  collect 5938 x12 quest 1258.1
-
-step Morgan Stern
+step Jarl Needs a Blade
+  when onquest 81570
   zone map 1445
-  turnin 1258
+  turnin 81570 optional
 
 step Archmage Tervosh
+  zone map 1445
   turnin 1324
   accept 1267
   turnin 1267
+  turnin 1287
+  accept 1288
+  turnin 1288
 
-# Written in: quests the drafter could not route and the route does not pass. Each is taken once what it follows is handed in.
+step Suspicious Hoofprints
+  when onquest 1284
+  zone map 1445
+  turnin 1284
 
-step Captain Garran Vimes
-  turnin 1220
+step Your First Horse
+  only Human
+  when available 98166
+  tip One of several exclusive quests; the route takes Your First Horse (97045). This one shows for a character the game offers it to instead.
+  zone map 1445
+  accept 98166 optional
 
-step Craftsman's Writ: Craftsman's Monocle
-  tip A repeatable quest: hand it in once, with what it asks for.
-  collect 264082 x1 anywhere optional
-  collect 4393 x1 anywhere optional
-  turnin 94282 direct optional
+step Your First Horse
+  only Human
+  when onquest 98166
+  tip The arrow leads to one of the places where this can be done.
+  zone map 1445
+  complete 98166 @65.2,51.9 optional
 
-step Craftsman's Writ: Crimson Silk Robe
-  tip A repeatable quest: hand it in once, with what it asks for.
-  collect 264106 x1 anywhere optional
-  collect 7063 x1 anywhere optional
-  turnin 94306 direct optional
-
-step Craftsman's Writ: Dusky Bracers
-  tip A repeatable quest: hand it in once, with what it asks for.
-  collect 264094 x1 anywhere optional
-  collect 7378 x1 anywhere optional
-  turnin 94294 direct optional
-
-# Written in: quests the drafter could not route. Each is taken once what it follows is handed in.
+step Your First Horse
+  only Human
+  when onquest 98166
+  zone map 1445
+  turnin 98166 optional
 
 step Jarl Needs a Blade
   when available 1203
@@ -279,28 +250,29 @@ step Jarl Needs a Blade
   zone map 1445
   accept 1203 optional
 
+step Jarl Needs a Blade
+  when onquest 1203
+  tip The reference data does not place this quest's objective: follow the quest text.
+  zone map 1445
+  complete 1203 @55.4,26.3 optional
+
+# Written in: quests the drafter could not route and the route does not pass. Each is taken once what it follows is handed in.
+
+step Jarl Needs a Blade
+  when onquest 1203
+  zone map 1445
+  turnin 1203 optional
+
 # Loose ends: quests taken in an earlier guide and handed in in this one, once more, for whoever skipped the step.
 
-step Lieutenant Paval Reethe
-  when onquest 1252
+step The Missing Diplomat
+  when onquest 1264
   tip Still in your log from an earlier guide: hand it in now.
   zone map 1445
-  turnin 1252 optional
+  turnin 1264 optional
 
-step The Black Shield
-  when onquest 1253
+step James Hyal
+  when onquest 1302
   tip Still in your log from an earlier guide: hand it in now.
   zone map 1445
-  turnin 1253 optional
-
-step Suspicious Hoofprints
-  when onquest 1284
-  tip Still in your log from an earlier guide: hand it in now.
-  zone map 1445
-  turnin 1284 optional
-
-step In Search of The Temple
-  when onquest 1448
-  tip Still in your log from an earlier guide: hand it in now.
-  zone map 1453
-  turnin 1448 optional
+  turnin 1302 optional

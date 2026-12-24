@@ -5,7 +5,7 @@ category Dungeons
 folder Completionist dungeons and raids
 levels 18-27
 zone Ashenvale
-next completionist-alliance/17-hillsbrad-foothills-and-alterac-mountains
+next completionist-alliance/12-the-barrens
 pitch Blackfathom Deeps, in Ashenvale.
 why Every Alliance quest of Blackfathom Deeps: the chains that lead to it, the pick-ups before the run and the hand-ins after it.
 
@@ -24,16 +24,20 @@ step The Heart of the Void
 step Argent Guard Manados
   accept 1199
 
-step Getting there
+step Without a group
   zone map 1440
-  note The entrance is in Ashenvale: the arrow leads to it.
+  note No group for this dungeon yet? Open "12 The Barrens" from the guide menu: the route goes on there, and this guide keeps your place.
 
 step Gershala Nightwhisper
   zone map 1439
   accept 1275
 
-step Inside Blackfathom Deeps
+step Enter Blackfathom Deeps
+  tip The entrance is in Ashenvale: the arrow leads to it.
   zone map 1440
+  enter "Blackfathom Deeps" @15.1,13.2
+
+step Inside Blackfathom Deeps
   complete 971 @15.1,13.2
   turnin 1198 @15.1,13.2
   complete 1275 @15.1,13.2

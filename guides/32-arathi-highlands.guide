@@ -1,58 +1,42 @@
 guide completionist-alliance/32-arathi-highlands
 title 32 Arathi Highlands
 faction Alliance
-levels 25-42
+levels 25-44
 category Leveling
 folder Completionist 31-40
 zone Arathi Highlands
-next completionist-alliance/33-stranglethorn-vale
-pitch On along the line: Arathi Highlands, quests of level 25 to 42.
+next completionist-alliance/33-badlands
+pitch On along the line: Arathi Highlands, quests of level 25 to 44.
 # Generated from the reference data: change the planner, not this file.
-# Routed 33 quests; estimated level at the end 28.2 (heuristic XP, class quests not counted).
+# Routed 38 quests; estimated level at the end 28.6 (heuristic XP, class quests not counted).
 # Skipped: 1 exploration objective has no location in data.
 
-step Prospector Stormpike
-  when onquest 514
+step Ingredients for the Forge
+  when skill Mining 1
+  tip The reference data does not place this objective: the arrow leads to one of the places where what it asks for is found.
   zone map 1455
-  turnin 514
-  turnin 554
-  accept 525
-
-step Milton Sheaf
-  when onquest 542
-  zone map 1453
-  turnin 542
-
-step Count Remington Ridgewell
-  when onquest 543
-  when group 543
-  zone map 1453
-  turnin 543
+  complete 86776 @24.9,71 optional
 
 step Archmage Malin
   zone map 1453
   accept 690
 
-step Magistrate Henry Maleb
-  when onquest 525
-  zone map 1424
-  turnin 525
-  accept 537
+step Bring the Light
+  tip For Razorfen Downs: taken here because the route passes its giver. Leave it if you will not run the dungeon.
+  accept 3636 optional
 
-step Argus Shadow Mage
-  zone map 1416
-  kill 2318 x4 quest 537.1
+step Ingredients for the Forge
+  when onquest 86776
+  when skill Mining 1
+  zone map 1455
+  turnin 86776 optional
 
-step Nagaz
-  collect 3672 x1 quest 537.2
-
-step Magistrate Henry Maleb
-  when onquest 537
-  zone map 1424
-  turnin 537
+step Messenger Bag
+  zone map 1417
+  turnin 79975
+  accept 79976
 
 step Level 30
-  zone map 1417
   level 30
 
 step Captain Nials
@@ -108,6 +92,7 @@ step Arathi Basin Resources!
   complete 8156 @45.9,45.3
 
 step Arathi Basin Resources!
+  tip Not seen on Forever yet: the data keeps this quest, but no player's recording or report shows it offered. Move on if nobody offers it.
   tip The reference data does not place this quest's objective: follow the quest text.
   accept 8155
   complete 8155 @45.9,45.3
@@ -171,6 +156,20 @@ step Groundskeeper Lomar
   zone map 1417
   accept 92867
 
+step Syndicate Highwayman
+  zone map 1417
+  kill 2586 x10 quest 681.1
+
+step Hastily Rolled-Up Satchel
+  turnin 79976
+
+step Caretaker Alaric
+  accept 92872
+
+step Caretaker Alaric
+  complete 92872 @15.0,67.7 map 1417
+  turnin 92872
+
 step Syndicate Conjuror and Syndicate Prowler
   when group 92867
   tip Ground to Keep is group work: elites. Grouping up is advised.
@@ -190,29 +189,13 @@ step Boulderfist Mauler
   zone map 1417
   kill 2569 x1 quest 92867.1
 
-step Syndicate Highwayman
-  zone map 1417
-  kill 2586 x10 quest 681.1
-
-step Captain Nials
-  turnin 681
-
-step Captain Nials
-  when group 682
-  zone map 1417
-  accept 682
-
-step Caretaker Alaric
-  zone map 1417
-  accept 92872
-  turnin 92872
-
 step Groundskeeper Lomar
   when group 92867
   zone map 1417
   turnin 92867
 
 step Lolo the Lookout
+  tip Escort the professor up the hill to the cave above the cove and guard him while he works. Two level 40 water elementals ambush him there, and they are immune to frost. Hold them at the cave mouth, away from him: if the fight happens inside the cave, he joins in instead of working and more elementals keep coming.
   zone map 1417
   accept 663
   turnin 663
@@ -225,6 +208,7 @@ step Doctor Draxlegauge
   accept 666
 
 step Maiden's Folly Log and Calcified Elven Gem
+  tip Careful: the charts and logs lie deep inside the wrecks: watch your breath bar and come up between them; a water breathing potion makes it easy.
   collect 4489 x1 quest 662.2
   collect 4492 x10 quest 666.1
 
@@ -246,6 +230,7 @@ step First Mate Nilzlix
   accept 669
 
 step Foggy MacKreel
+  tip South-west from Kor'gresh's cave to the Thandol Span: Foggy MacKreel stands on a broken section of the bridge. The jump down to him from its north end needs a speed boost: Sprint, Travel Form, Aspect of the Cheetah, Ghost Wolf, or a Swiftness Potion for any class. Without one, skip this step: a missed jump costs 5 to 10 minutes. MacKreel's Moonshine must reach Brewmeister Bilger in Southshore within 15 minutes: go straight back to Refuge Pointe and fly to Southshore.
   accept 647
   accept 632
 
@@ -255,6 +240,7 @@ step Rhag Garmason
   accept 633
 
 step Cache of Explosives
+  tip Careful: Dark Iron Shadowcasters (31-32) and Bombardiers (30-31), who fight from range, and a Supplier (31-32) stand within 15-25 yards of the cache: pull them one at a time to the bridge before you touch it.
   zone map 1417
   interact 2704 quest 633.1
 
@@ -281,12 +267,14 @@ step Quae
   accept 661
 
 step Shards of Myzrael
+  tip East from Northfold Manor across the north of the Highlands; the shards glitter on the hill by the Circle of East Binding, north of Go'Shek Farm.
   accept 642
 
 step Drywhisker Kobold
   collect 4435 x12 quest 642.1
 
 step Iridescent Shards
+  tip Stones of Binding is a group quest at this level: three Cresting Exiles (38-39) guard the Stone of East Binding and attack together. Grouping up is encouraged, look for people to do it with. Skip it if you are alone.
   turnin 642
   accept 651
 
@@ -298,8 +286,15 @@ step Stone of Outer Binding
 
 step Captain Nials
   turnin 634
+  turnin 681
+
+step Captain Nials
+  when group 682
+  zone map 1417
+  accept 682
 
 step Stone of West Binding
+  zone map 1417
   collect 4483 x1 quest 651.1
 
 step Stone of Inner Binding
@@ -330,28 +325,50 @@ step Brewmeister Bilger
   turnin 647
   turnin 661
 
+step In the Name of the Light
+  tip For Scarlet Monastery: taken here because the route passes its giver. Leave it if you will not run the dungeon.
+  accept 1053 optional
+
+step Illari Duskfeather
+  zone map 1455
+  kill 215655 x1 quest 79242.1
+
+step Illari's Loot Cache
+  turnin 79242
+
 step Demar Brant
   zone map 2548
   turnin 95315
 
-step Skuerto
+step Fleet Master Seahorn
+  zone map 1434
+  turnin 669 -- Fleet Master Seahorn, top floor: Sunken Treasure, if you did Faldir's Cove with a group
+  accept 670
+
+step Crystal in the Mountains
+  tip Pendant of Myzrael drops from Gluggle, Singer, Achellios the Banished: it starts this quest. The data gives it a low drop rate: take it if it comes, and move on if it does not.
+  collect 4614 x1 optional
+  accept 635 item 4614 optional
+
+step Crystal in the Mountains
+  when onquest 635
   zone map 1417
+  turnin 635
+
+step Shakes O'Breen
+  zone map 1417
+  turnin 670
+  accept 667
+
+step Shakes O'Breen
+  turnin 667
+
+step Skuerto
   turnin 690
   accept 691
 
-step Craftsman's Writ: Elixir of Wisdom
-  tip A repeatable quest: hand it in once, with what it asks for.
-  collect 264012 x1 anywhere optional
-  collect 3383 x1 anywhere optional
-  turnin 94212 direct optional
-
-step Craftsman's Writ: Golden Rod
-  tip A repeatable quest: hand it in once, with what it asks for.
-  collect 264021 x1 anywhere optional
-  collect 11128 x1 anywhere optional
-  turnin 94221 direct optional
-
 step Witherbark Axe Thrower
+  tip South from Drywhisker Gorge, past Go'Shek Farm, through Witherbark Village to the far end of the valley: the Shadow Hunters there drop the knife, and the trolls packed around them give most of the tusks. Then the Witch Doctors among the huts for the pouches, on the way back out towards Quae. Careful: Witherbark Goliaths (35, elite) walk the far end with the Shadow Hunters: pull the Hunters out to you one at a time, away from the Goliaths.
   collect 4503 x10 quest 691.1
 
 step Witherbark Shadow Hunter
@@ -365,6 +382,7 @@ step Apprentice Kryten
   accept 693
 
 step Kor'gresh Coldrage
+  tip Careful: Kor'gresh is level 39, a caster, one or two over you here: clear the cave mouth first, then pull him alone at full health.
   collect 4525 x1 quest 693.1
 
 step Skuerto
@@ -381,24 +399,6 @@ step Anyone Can Cook
   collect 213422 x1 optional
   accept 79624 item 213422 optional
   complete 79624 @57.7,74.7
-
-step Craftsman's Writ: Explosive Sheep
-  tip A repeatable quest: hand it in once, with what it asks for.
-  collect 264030 x1 anywhere optional
-  collect 4384 x1 anywhere optional
-  turnin 94230 direct optional
-
-step Craftsman's Writ: Blue Overalls
-  tip A repeatable quest: hand it in once, with what it asks for.
-  collect 264048 x1 anywhere optional
-  collect 6263 x1 anywhere optional
-  turnin 94248 direct optional
-
-step Craftsman's Writ: Fine Leather Pants
-  tip A repeatable quest: hand it in once, with what it asks for.
-  collect 264039 x1 anywhere optional
-  collect 5958 x1 anywhere optional
-  turnin 94239 direct optional
 
 step Anyone Can Cook
   when onquest 79624
@@ -426,17 +426,6 @@ step Taste Testing
   zone map 1417
   turnin 79678
 
-step Crystal in the Mountains
-  tip Pendant of Myzrael drops from Gluggle, Singer, Achellios the Banished: it starts this quest. The data gives it a low drop rate: take it if it comes, and move on if it does not.
-  zone map 1434
-  collect 4614 x1 optional
-  accept 635 item 4614 optional
-
-step Crystal in the Mountains
-  when onquest 635
-  zone map 1417
-  turnin 635
-
 step The Battle for Arathi Basin!
   when available 8167
   tip One of several exclusive quests; the route takes The Battle for Arathi Basin! (8105). This one shows for a character the game offers it to instead.
@@ -460,8 +449,6 @@ step Apprentice Kryten
   zone map 1417
   turnin 694
 
-# Written in: quests the drafter could not route and the route does not pass. Each is taken once what it follows is handed in.
-
 step Apprentice Kryten
   zone map 1417
   accept 695
@@ -472,8 +459,6 @@ step Trelane's Footlocker, Trelane's Chest and Trelane's Lockbox
   collect 4530 x1 quest 696.1
   collect 4531 x1 quest 696.2
   collect 4532 x1 quest 696.3
-
-# Written in: quests the drafter could not route. Each is taken once what it follows is handed in.
 
 step Skuerto
   turnin 696
@@ -490,16 +475,7 @@ step Captain Nials
   zone map 1417
   turnin 682
 
-step Marez Cowl
-  when group 684
-  tip WANTED: Marez Cowl is group work: elites. Grouping up is advised.
-  zone map 1417
-  collect 4515 x1 quest 684.1
-
-step Captain Nials
-  when group 684
-  zone map 1417
-  turnin 684
+# Written in: quests the drafter could not route. Each is taken once what it follows is handed in.
 
 step Otto and Lord Falconcrest
   when group 685
@@ -513,6 +489,17 @@ step Captain Nials
   zone map 1417
   turnin 685
 
+step Marez Cowl
+  when group 684
+  tip WANTED: Marez Cowl is group work: elites. Grouping up is advised.
+  zone map 1417
+  collect 4515 x1 quest 684.1
+
+step Captain Nials
+  when group 684
+  zone map 1417
+  turnin 684
+
 step The Battle for Arathi Basin!
   when onquest 8167
   zone map 1417
@@ -520,26 +507,20 @@ step The Battle for Arathi Basin!
 
 # Loose ends: quests taken in an earlier guide and handed in in this one, once more, for whoever skipped the step.
 
-step Letter to Stormpike
-  when onquest 514
+step No Honor Among Thieves
+  when onquest 79242
   tip Still in your log from an earlier guide: hand it in now.
-  zone map 1455
-  turnin 514 optional
+  zone map 1417
+  turnin 79242 optional
 
-step Return to Milton
-  when onquest 542
+step Eagle's Fist
+  when onquest 79975
   tip Still in your log from an earlier guide: hand it in now.
-  zone map 1453
-  turnin 542 optional
+  zone map 1417
+  turnin 79975 optional
 
-step The Perenolde Tiara
-  when onquest 543
+step Ingredients for the Forge
+  when onquest 86776
   tip Still in your log from an earlier guide: hand it in now.
-  zone map 1453
-  turnin 543 optional
-
-step Stormpike's Deciphering
-  when onquest 554
-  tip Still in your log from an earlier guide: hand it in now.
-  zone map 1455
-  turnin 554 optional
+  zone map 1432
+  turnin 86776 optional

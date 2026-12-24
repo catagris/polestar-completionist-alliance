@@ -1,0 +1,768 @@
+guide completionist-alliance/30-stranglethorn-vale
+title 30 Stranglethorn Vale
+faction Alliance
+levels 30-46
+category Leveling
+folder Completionist 21-30
+zone Stranglethorn Vale
+next completionist-alliance/dungeon-the-drowned-city
+pitch On along the line: Stranglethorn Vale, quests of level 30 to 46.
+# Generated from the reference data: change the planner, not this file.
+# Routed 83 quests; estimated level at the end 36.3 (heuristic XP, class quests not counted).
+# Skipped: 1 exclusive with N (done).
+
+step Roetten Stonehammer
+  when onquest 1457
+  zone map 1455
+  turnin 1457
+  turnin 1467
+
+step Angus Stern
+  zone map 1453
+  accept 212
+
+step Crank Fizzlebub
+  zone map 1434
+  sethome "Booty Bay"
+  getfp "Booty Bay"
+  accept 605
+  accept 198
+  accept 201
+  accept 1116
+  turnin 79235
+  accept 79236
+  accept 189
+
+step The Saltseer Captain
+  tip For The Drowned City: taken here because the route passes its giver. Leave it if you will not run the dungeon.
+  accept 95791 optional
+
+step Shady Saltseers
+  tip For The Drowned City: taken here because the route passes its giver. Leave it if you will not run the dungeon.
+  accept 95789 optional
+
+step Buy Cherry Grog
+  buy 4600 x1 nearest -- for Cherry for Your Thoughts?
+
+step Tokal
+  turnin 79236
+  accept 79242
+
+step Dreaming Whelp
+  zone map 1435
+  collect 5803 x10 quest 1116.1
+
+step Stone Maw Basilisk
+  zone map 1431
+  collect 3918 x10 quest 605.1
+
+step Barnil Stonepot
+  accept 583
+  turnin 583
+  accept 194
+  accept 185
+
+step Barnil Stonepot
+  when onquest 338
+  zone map 1431
+  accept 339
+
+step Barnil Stonepot
+  when onquest 338
+  zone map 1431
+  accept 340
+
+step Barnil Stonepot
+  when onquest 338
+  zone map 1431
+  accept 341
+
+step Barnil Stonepot
+  when onquest 338
+  zone map 1431
+  accept 342
+
+step Terror of the Desert Skies
+  tip Primitive Drawing drops from Dustbelcher Ogre, Dustbelcher Brute, Dustbelcher Wyrmhunter: it starts this quest. The data gives it a low drop rate: take it if it comes, and move on if it does not.
+  zone map 1418
+  collect 211269 x1 optional
+  accept 78823 item 211269 optional
+  complete 78823 @35.7,10.8
+
+step Terror of the Desert Skies
+  when onquest 78823
+  zone map 1434
+  turnin 78823
+
+step Terror of the Desert Skies
+  when turnedin 78823
+  zone map 1434
+  accept 78830
+  complete 78830 @35.7,10.8
+
+step The Green Hills of Stranglethorn
+  tip The reference data does not place this quest's objective: follow the quest text.
+  zone map 1434
+  accept 338
+  complete 338 @35.7,10.5
+
+step Terror of the Desert Skies
+  when onquest 78830
+  zone map 1434
+  turnin 78830
+
+step Sir S. J. Erlgadin
+  zone map 1434
+  accept 190
+
+step The Green Hills of Stranglethorn
+  turnin 338
+
+step Young Stranglethorn Tiger
+  kill 681 x10 quest 185.1
+
+step Thoroughly Scavenged Supplies
+  accept 97328
+
+step Stolen Shipment
+  collect 277953 x8 quest 97328.1
+
+step Zimmix Sputterspark
+  tip Careful: the Bloodscalp Berserkers, Headhunters and Witch Doctors (36-37) hold the ruins' core: pull them one at a time.
+  accept 97329
+
+step Bloodscalp Scout
+  collect 277957 x1 quest 97329.1
+
+step Stranglethorn Raptor
+  kill 685 x10 quest 194.1
+
+step Level 32
+  level 32
+
+step Krazek
+  accept 616
+
+step Baron Revilgaz
+  turnin 616
+
+step Baron Revilgaz
+  accept 578
+
+step Kebok
+  accept 213
+
+step Venture Co. Geologist
+  tip Head south from the compound to Lake Nazferiti. The Venture Co. Geologists in the shore camps carry the Tumbled Crystals; Venture Co. Agents (39) walk among them. Stay on the shore: stealthed Shadowmaw Panthers prowl the jungle south and east of the lake.
+  collect 4106 x8 quest 213.1
+
+step Lord Sakrasis
+  when onquest 338
+  zone map 1434
+  collect 2732 x1 quest 339.4
+
+step Level 37
+  zone map 1434
+  level 37
+
+step First Mate Crazz
+  accept 595
+
+step Negolash
+  when onquest 338
+  zone map 1434
+  collect 2738 x1 quest 340.3
+
+step Negolash
+  when onquest 338
+  zone map 1434
+  collect 2749 x1 quest 342.1
+
+step Roloch
+  when onquest 338
+  zone map 1434
+  collect 2742 x1 quest 341.1
+  collect 2748 x1 quest 341.4
+
+step Roloch
+  when onquest 338
+  zone map 1434
+  collect 2750 x1 quest 342.2
+  collect 2751 x1 quest 342.3
+
+step Gluggle
+  when onquest 338
+  zone map 1434
+  collect 2725 x1 quest 339.1
+  collect 2728 x1 quest 339.2
+
+step Bloodscalp Axe Thrower
+  zone map 1434
+  collect 1519 x15 quest 189.1
+
+step Young Panther
+  kill 683 x10 quest 190.1
+
+step Bookie Herod
+  when onquest 338
+  zone map 1434
+  collect 2730 x1 quest 339.3
+
+step Bookie Herod
+  when onquest 338
+  zone map 1434
+  collect 2734 x1 quest 340.1
+  collect 2735 x1 quest 340.2
+  collect 2740 x1 quest 340.4
+
+step Bookie Herod
+  when onquest 338
+  zone map 1434
+  collect 2744 x1 quest 341.2
+  collect 2745 x1 quest 341.3
+
+step Wendel Mathers
+  zone map 1434
+  accept 97047
+
+step Kurzen Subchief
+  tip Careful: Colonel Kurzen, an elite of 39-40, stands at the compound's north end beside three of the Subchiefs: take the key from the Subchiefs and Elites further south and leave him be.
+  collect 216616 x1 quest 97047.1
+
+step Kurzen Supply Crate
+  collect 216617 x1 quest 97047.2
+
+step Wendel Mathers
+  turnin 97047
+  accept 97048
+
+step Private Thorsen
+  turnin 198
+  accept 215
+  accept 203
+  accept 204
+  turnin 215
+  accept 200
+
+step Lost Shipping Crate
+  when available 93443
+  tip One of several exclusive quests; the route takes Lost Shipping Crate (94841). This one shows for a character the game offers it to instead.
+  zone map 1434
+  accept 93443 optional
+
+step Kurzen Witch Doctor
+  zone map 1434
+  collect 2633 x7 quest 204.1
+
+step Kurzen Jungle Fighter
+  tip The Kurzen rebels hold the camp east of the Rebel Camp; work its outer edge, where Jungle Fighters and Medicine Men stand, and loot the supply crates by the tents. Bookie Herod's records lie in a hut on the compound's west side. Careful: Kurzen Elites and Witch Doctors (36) hold the compound's eastern half, by the cave: stay on its west side.
+  kill 937 x15 quest 203.1
+
+step Kurzen Supplies
+  collect 2634 x1 quest 204.2
+
+step Bookie Herod's Records
+  tip East to Kurzen's Compound: Herod's records lie in a hut on its west side.
+  turnin 200
+  accept 328
+
+step Bookie Herod's Strongbox
+  turnin 328
+  accept 329
+
+step Sergeant Yohwa
+  tip East to the Rebel Camp, on the way back to Nesingwary's camp.
+  turnin 203
+  turnin 204
+  accept 574
+  turnin 329
+  accept 330
+  accept 210
+  turnin 330
+  accept 331
+
+step Lieutenant Doren
+  turnin 331
+  accept 207
+
+step Kurzen Headshrinker
+  kill 941 x6 quest 574.2
+
+step Kurzen Commando
+  kill 938 x10 quest 574.1
+
+step Moon Over the Vale
+  tip North along the coast to the ruins on the hill: the last two tablets lie there. Pick up Green Hills pages as they drop.
+  tip West across the jungle to the troll ruins: each holds one stone tablet of the troll legends, the first two in the ruins south-west of Nesingwary's camp, the last two on the hill in the north-west.
+  collect 2005 x1 quest 207.1
+
+step Gri'lek the Wanderer
+  collect 2006 x1 quest 207.2
+
+step Zimmix Sputterspark
+  turnin 97329
+  accept 97331
+
+step Fall of Gurubashi
+  collect 2007 x1 quest 207.3
+
+step The Emperor's Tomb
+  collect 2008 x1 quest 207.4
+
+step Ajeck Rouack
+  turnin 185
+  accept 186
+  turnin 190
+  accept 191
+
+step Ajeck Rouack
+  when onquest 338
+  zone map 1434
+  turnin 339
+
+step Ajeck Rouack
+  when onquest 338
+  zone map 1434
+  turnin 340
+
+step Ajeck Rouack
+  when onquest 338
+  zone map 1434
+  turnin 341
+
+step Ajeck Rouack
+  when onquest 338
+  zone map 1434
+  turnin 342
+
+step Hemet Nesingwary
+  zone map 1434
+  turnin 194
+  accept 195
+
+step Stranglethorn Tiger
+  tip The adult tigers prowl the hills on both sides of the camp: west of it, and east of it toward the lake. The arrow takes the eastern group.
+  kill 682 x10 quest 186.1
+
+step Panther
+  kill 736 x10 quest 191.1
+
+step Lashtail Raptor
+  tip East from the ruins, hunt Lashtail Raptors around the hill south-west of Nesingwary's camp. If you have Tiger Mastery, are at least 36 and see Sin'Dall (37) alone, you can take her paw here or leave the hunt for your next visit.
+  kill 686 x10 quest 195.1
+
+step Hemet Nesingwary
+  turnin 195
+  accept 196
+  turnin 186
+  accept 187
+  turnin 191
+  accept 192
+
+step Elder Stranglethorn Tiger
+  kill 1085 x10 quest 187.1
+
+step Jungle Stalker
+  kill 687 x10 quest 196.1
+
+step Shadowmaw Panther
+  kill 684 x10 quest 192.1
+
+step Gnaz Blunderflame
+  accept 97420
+
+step Partial Mystical Notes
+  tip Partial Mystical Notes drops from Skullsplitter Mystic: it starts this quest. The data gives it a low drop rate: take it if it comes, and move on if it does not.
+  collect 213127 x1 optional
+  accept 95384 item 213127 optional
+  complete 95384 @28.4,76.2
+
+step Drum of Crude Oil
+  collect 277986 x4 quest 97420.1
+
+step Hemet Nesingwary
+  turnin 196
+
+step Hemet Nesingwary
+  when group 197
+  zone map 1434
+  accept 197
+
+step Ajeck Rouack
+  tip South along the road: the hunters' tents stand just west of it.
+  zone map 1434
+  turnin 187
+  accept 188
+  turnin 192
+
+step Sir S. J. Erlgadin
+  when group 193
+  zone map 1434
+  accept 193
+
+step Sin'Dall
+  zone map 1434
+  collect 3879 x1 quest 188.1
+
+step Tethis
+  when group 197
+  tip Raptor Mastery is group work: elites. Grouping up is advised.
+  zone map 1434
+  collect 3877 x1 quest 197.1
+
+step Bhag'thera
+  when group 193
+  tip Panther Mastery is group work: elites. Grouping up is advised.
+  zone map 1434
+  collect 3876 x1 quest 193.1
+
+step Gnaz Blunderflame
+  zone map 1434
+  turnin 97420
+
+step Hemet Nesingwary
+  when group 197
+  zone map 1434
+  turnin 197
+
+step Ajeck Rouack
+  zone map 1434
+  turnin 188
+
+step Sir S. J. Erlgadin
+  when group 193
+  zone map 1434
+  turnin 193
+
+step Hemet Nesingwary
+  when group 208
+  zone map 1434
+  accept 208
+
+step King Bangalash
+  when group 208
+  tip Big Game Hunter is group work: elites. Grouping up is advised.
+  zone map 1434
+  collect 3880 x1 quest 208.1
+
+step Hemet Nesingwary
+  when group 208
+  zone map 1434
+  turnin 208
+
+step Brother Nimetz
+  zone map 1434
+  turnin 207
+  accept 205
+  turnin 574
+
+step Lieutenant Doren
+  when group 202
+  zone map 1434
+  accept 202
+
+step Skullsplitter Witch Doctor
+  zone map 1434
+  collect 2466 x4 quest 205.1
+
+step Kurzen Elite
+  when group 202
+  tip Colonel Kurzen is group work: elites. Grouping up is advised.
+  zone map 1434
+  kill 939 x6 quest 202.1
+
+step Colonel Kurzen
+  when group 202
+  tip Colonel Kurzen is group work: elites. Grouping up is advised.
+  zone map 1434
+  collect 3615 x1 quest 202.3
+
+step Kurzen Subchief
+  when group 202
+  tip Colonel Kurzen is group work: elites. Grouping up is advised.
+  zone map 1434
+  kill 978 x4 quest 202.2
+
+step Bloodsail Correspondence
+  zone map 1434
+  turnin 595
+  accept 597
+
+step Wharfmaster Lozgil
+  turnin 97328
+  complete 97331 @26.8,11.4 map 1434
+  turnin 97331
+  accept 1181
+  accept 1041
+  turnin 95295
+  accept 95322
+
+step Partial Mystical Notes
+  when onquest 95384
+  zone map 1434
+  turnin 95384
+
+step Bloodsail Trunk
+  zone map 1434
+  interact 639870 quest 95322.1
+
+step Caravaneer Ruzzgot
+  turnin 95322
+  accept 95325
+  turnin 597
+  accept 599
+  turnin 97048
+  accept 576
+
+step Drizzlik
+  tip Bind your hearthstone at the inn: it is your way back here from the north of the jungle at the end of this loop, and again at the end of the second loop, after Desolace.
+  accept 575
+
+step Bloodsail Swashbuckler
+  collect 3897 x1 quest 576.1
+
+step Deeg
+  accept 587
+  complete 201 @35.6,10.6 map 1434
+  turnin 201
+  turnin 210
+  turnin 1116
+  accept 627 -- Krazek, upstairs: this optional quest needs four Lesser Bloodstone Ore. Mine Lesser Bloodstone Deposits in Arathi Highlands with Mining 75, or buy the ore at the Auction House or ask a miner friend. The kobolds do not drop it; skip this quest if you cannot get the ore.
+  accept 1117
+
+step Kebok
+  turnin 189
+  turnin 213
+  accept 209
+  turnin 605
+  accept 600
+  turnin 599
+  accept 604
+
+step Baron Revilgaz
+  complete 578 @20.8,23.1 map 1434
+  turnin 578
+  turnin 1181
+  accept 601
+  accept 1182
+
+step Bloodsail Swashbuckler, Bloodsail Charts and Bloodsail Orders
+  tip Every Bloodsail drops Snuff and one of them carries Dizzy's eye: take them from the Raiders and Mages (39-41) at the Bloodsail camp on the beach just north of town, where you found the letter. Leave the Wild Shore camp south of town (Warlocks and Swashbucklers 41-43) for the level-48 visit.
+  tip Careful: the Wild Shore camp's Warlocks and Swashbucklers are level 41-43, a level or more above you, and stand close together: pull them singly from the edge.
+  collect 3910 x15 quest 587.1
+  kill 1563 x10 quest 604.1
+  collect 3920 x1 quest 604.2
+  collect 3921 x1 quest 604.3
+
+step Dizzy One-Eye
+  turnin 576
+
+step Venture Co. Surveyor
+  collect 3917 x10 quest 600.1
+
+step Skullsplitter Spiritchaser
+  collect 1524 x18 quest 209.1
+
+step Cozzle's Footlocker
+  collect 5852 x1 quest 1182.1
+
+step Venture Co. Ledger
+  turnin 95325
+  accept 95326
+
+step Venture Co. Agent
+  collect 268810 x1 quest 95326.1
+
+step Lesser Bloodstone Deposit
+  tip The Drywhisker kobolds dig in the gorge east of Hammerfall (Horde); skirt the town to the north. They drop the Motes of Myzrael, not Krazek's ore. Lesser Bloodstone Deposits need Mining 75: mine four ore, buy them at the Auction House, or ask a miner friend. The ore goal is optional; continue with Myzrael if you cannot get it. Careful: Every kobold type runs off for help when low on health (Kobolds at 30%, Surveyors and Diggers at 15%), which can pull more of them.
+  zone map 1417
+  collect 4278 x4 quest 627.1
+
+step River Crocolisk
+  zone map 1434
+  collect 4053 x2 quest 575.1
+
+step Lesser Water Elemental
+  tip The haunted island lies just off the shore west of the second tablet: the Lesser Water Elementals rise from the water around it.
+  collect 3923 x6 quest 601.1
+
+step Brother Nimetz
+  turnin 205
+  accept 95786
+
+step Lieutenant Doren
+  when group 202
+  zone map 1434
+  turnin 202
+
+step Brother Nimetz
+  when group 206
+  zone map 1434
+  accept 206
+
+step Mai'Zoth
+  when group 206
+  tip Mai'Zoth is group work: elites. Grouping up is advised.
+  zone map 1434
+  collect 3616 x1 quest 206.1
+
+step Brother Nimetz
+  when group 206
+  zone map 1434
+  turnin 206
+
+step Clerk Daltry
+  zone map 1431
+  turnin 1041
+  accept 1042
+
+step Jonathan Carevin
+  turnin 1042
+  accept 1043
+
+step Mound of Dirt
+  interact 19030 quest 1043.1
+
+step Jonathan Carevin
+  turnin 1043
+  accept 1044
+
+step Cold Eye Basilisk
+  zone map 1434
+  collect 2476 x1 quest 212.1
+
+step Caravaneer Ruzzgot
+  turnin 95326
+  accept 95327
+  turnin 601
+  turnin 1182
+  accept 602
+  accept 1183
+  turnin 604
+  accept 608
+
+step Crank Fizzlebub
+  turnin 600
+  turnin 627
+  accept 622
+  turnin 209
+  turnin 587
+
+step Captain Keelhaul
+  kill 2548 x1 quest 608.2
+
+step Fleet Master Firallon
+  kill 2546 x1 quest 608.3
+
+step Captain Stillwater
+  kill 2550 x1 quest 608.1
+
+step Drizzlik
+  turnin 575
+  accept 577
+
+step Snapjaw Crocolisk
+  tip Then hearth back to Booty Bay: the hearthstone is still bound there from the first loop.
+  collect 4104 x5 quest 577.1
+
+step Corporal Kaleb
+  turnin 622
+
+step Fleet Master Seahorn
+  turnin 608
+  turnin 577
+
+step Drizzlik
+  when group 628
+  zone map 1434
+  accept 628
+
+step Friz Frazzlespark
+  zone map 2548
+  turnin 95327
+
+step Lost Shipping Crate
+  when onquest 93443
+  zone map 2548
+  turnin 93443 optional
+
+step Loremaster Dibbs
+  zone map 1424
+  turnin 95786
+
+step Magics of the Drowned City
+  tip For The Drowned City: taken here because the route passes its giver. Leave it if you will not run the dungeon.
+  accept 95788 optional
+
+step Take Two With Water
+  tip For The Drowned City: taken here because the route passes its giver. Leave it if you will not run the dungeon.
+  accept 95787 optional
+
+step Archmage Ansirem Runeweaver
+  zone map 1416
+  turnin 602
+  accept 603
+
+step Catelyn the Blade
+  zone map 1434
+  turnin 603
+  accept 610
+
+step "Pretty Boy" Duncan
+  tip Careful: the Bloodsail Mages and Warlocks here are level 40-43 and cast from range: pull one at a time and fight with your back to the open beach.
+  collect 4027 x1 quest 610.1
+
+step Catelyn the Blade
+  turnin 610
+  accept 611
+
+step Gazban
+  collect 4034 x1 quest 611.1
+
+step Elder Saltwater Crocolisk
+  when group 628
+  tip Excelsior is group work: elites. Grouping up is advised.
+  zone map 1434
+  collect 4105 x1 quest 628.1
+
+# Written in: quests the drafter could not route and the route does not pass. Each is taken once what it follows is handed in.
+
+step Drizzlik
+  when group 628
+  zone map 1434
+  turnin 628
+
+step Baron Revilgaz
+  zone map 1434
+  turnin 611
+
+step Kravel Koalbeard
+  zone map 1441
+  turnin 1117
+  turnin 1183
+
+# Loose ends: quests taken in an earlier guide and handed in in this one, once more, for whoever skipped the step.
+
+step The Karnitol Shipwreck
+  when onquest 1457
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1455
+  turnin 1457 optional
+
+step Reagents for Reclaimers Inc.
+  when onquest 1467
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1455
+  turnin 1467 optional
+
+step On the Lam
+  when onquest 79235
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1434
+  turnin 79235 optional
+
+step I Know a Guy
+  when onquest 95295
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1434
+  turnin 95295 optional

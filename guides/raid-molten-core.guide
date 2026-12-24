@@ -8,9 +8,6 @@ zone Searing Gorge
 pitch Molten Core, in Searing Gorge. A raid.
 why Every Alliance quest of Molten Core: the chains that lead to it, the pick-ups before the run and the hand-ins after it.
 
-step Getting there
-  note The entrance is in Searing Gorge: the arrow leads to it. This is a raid: it needs a raid group.
-
 step Level 60
   level 60
 
@@ -21,9 +18,9 @@ step Only One May Rise
 
 step Only One May Rise
   when turnedin 8286
-  tip The reference data does not place this quest's objective: follow the quest text.
-  zone Silithus
-  complete 8288 @49.45,36.45
+  tip The reference data does not place this objective: it is inside Blackwing Lair, and the arrow leads to the entrance.
+  zone Burning Steppes
+  complete 8288 @29.4,38.3
 
 step Only One May Rise
   when turnedin 8286
@@ -76,9 +73,9 @@ step A Pawn on the Eternal Board
   accept 8519
 
 step A Pawn on the Eternal Board
-  tip The reference data does not place this quest's objective: follow the quest text.
+  tip The arrow leads to one of the places where this can be done.
   zone Silithus
-  complete 8519 @28.68,89.14
+  complete 8519 @29.0,92.1
 
 step A Pawn on the Eternal Board
   zone Tanaris
@@ -136,11 +133,11 @@ step Level 60
 
 step Lokhtos Darkbargainer
   zone Searing Gorge
-  accept 6642 @34.8,85.3
-  accept 6643 @34.8,85.3
-  accept 6644 @34.8,85.3
-  accept 6645 @34.8,85.3
-  accept 6646 @34.8,85.3
+  accept 6642 @32.1,94.7
+  accept 6643 @32.1,94.7
+  accept 6644 @32.1,94.7
+  accept 6645 @32.1,94.7
+  accept 6646 @32.1,94.7
 
 step Level 60
   level 60
@@ -157,19 +154,24 @@ step Highlord Demitrian
   zone Feralas
   accept 7786
 
+step Enter Molten Core
+  tip The entrance is in Searing Gorge: the arrow leads to it. This is a raid: it needs a raid group.
+  zone Searing Gorge
+  enter "Molten Core" @32.1,94.7
+
 step Inside Molten Core
   zone Searing Gorge
-  complete 6642 @34.8,85.3
-  complete 6643 @34.8,85.3
-  complete 6644 @34.8,85.3
-  complete 6645 @34.8,85.3
-  complete 6646 @34.8,85.3
-  complete 8578 @34.8,85.3
+  complete 6642 @32.1,94.7
+  complete 6643 @32.1,94.7
+  complete 6644 @32.1,94.7
+  complete 6645 @32.1,94.7
+  complete 6646 @32.1,94.7
+  complete 8578 @32.1,94.7
 
 step Inside Molten Core
   when turnedin 7785
   zone Searing Gorge
-  complete 7786 @34.8,85.3
+  complete 7786 @32.1,94.7
 
 step Level 60
   level 60
@@ -177,16 +179,16 @@ step Level 60
 step Inside Molten Core
   only Hunter
   zone Searing Gorge
-  collect 18703 @34.8,85.3
+  collect 18703 @32.1,94.7
   accept 7632 item 18703
 
 step Lokhtos Darkbargainer
   zone Searing Gorge
-  turnin 6642 @34.8,85.3
-  turnin 6643 @34.8,85.3
-  turnin 6644 @34.8,85.3
-  turnin 6645 @34.8,85.3
-  turnin 6646 @34.8,85.3
+  turnin 6642 @32.1,94.7
+  turnin 6643 @32.1,94.7
+  turnin 6644 @32.1,94.7
+  turnin 6645 @32.1,94.7
+  turnin 6646 @32.1,94.7
 
 step Highlord Demitrian
   when turnedin 7785

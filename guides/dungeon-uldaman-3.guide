@@ -22,6 +22,11 @@ step Advisor Belgrum
 step Talvash del Kissel
   accept 2200
 
+step The Star, the Hand and the Heart
+  when onquest 735
+  zone map 1455
+  turnin 735
+
 step Inside Uldaman, again
   zone map 1418
   turnin 2200 @67.8,44.4
@@ -35,7 +40,23 @@ step Talvash's Scrying Bowl
   zone map 1455
   turnin 2201 @67.8,44.4 map 1418
 
+step Forbidden Knowledge
+  when turnedin 735
+  zone map 1455
+  accept 737
+
+step Forbidden Knowledge
+  when onquest 737
+  zone map 1418
+  turnin 737
+
 # Loose ends: quests taken in an earlier guide and handed in in this one, once more, for whoever skipped the step.
+
+step The Star, the Hand and the Heart
+  when onquest 735
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1455
+  turnin 735 optional
 
 step An Ambassador of Evil
   when onquest 762

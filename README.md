@@ -5,8 +5,8 @@ WoW: Forever, by catagris. It is not one of Polestar's own addons and it needs P
 
 The aim: when every guide in the pack is finished, an Alliance character has done every quest
 the reference data knows how to guide, in every zone, dungeons and raids included. It is not a fast
-leveling route: it is every quest, in an order that keeps walking back to a minimum. 4,151 of the
-4,383 quests the data lists for the Alliance are handed in by a guide.
+leveling route: it is every quest, in an order that keeps walking back to a minimum. 4,209 of the
+4,412 quests the data lists for the Alliance are handed in by a guide.
 
 The guides are generated: a custom route planner decides which quests go in which guide and in what
 order, and Polestar's own drafter writes each guide. If a step sends you to the wrong spot or a route
@@ -14,13 +14,13 @@ feels awkward, please report it.
 
 ## What is in it
 
-149 guides, 101 of them on one line that leads from guide to guide.
+155 guides, 109 of them on one line that leads from guide to guide.
 
 | Guides | What they are |
 |---|---|
 | The first four | The starting zones: Elwynn Forest and Stormwind, Dun Morogh and Ironforge, Teldrassil and Darnassus, Zephras Isle. Start in your own; the others follow. Each ends in its capital. |
-| The numbered guides after them | One guide per zone visit, ordered by level and by distance: the nearest guide among those of about the same level comes next. A zone whose quests span many levels is visited more than once. "Odd jobs" guides collect the few quests of zones too small for a guide of their own. |
-| `dungeon-*` | One per dungeon: the pick-ups, the run, the hand-ins. They stand on the line behind the zone guides that lead to them; the next zone guide is always offered as the way round. A dungeon that takes more than one trip is split into numbered parts. A dungeon in a Horde city, or with fewer than three Alliance quests, stands off the line. |
+| The numbered guides after them | One guide per zone visit, ordered by level and by travel time: among the guides of about the same level, the next is the one Polestar's travel planner reaches soonest (flights, boats and ships counted). A zone whose quests span many levels is visited more than once. "Odd jobs" guides collect the few quests of zones too small for a guide of their own. |
+| `dungeon-*` | One per dungeon: the pick-ups, the run, the hand-ins. They stand on the line behind the zone guides that lead to them, and each begins by naming the guide the route goes on with, for when you have no group yet. The way in is an "Enter" step at the entrance. A dungeon that takes more than one trip is split into numbered parts. A dungeon in a Horde city, or with fewer than three Alliance quests, stands off the line. |
 | `raid-*`, `attune-*`, `class-*` | Raids, attunements and keys, and each class's quests from level 10 on. Off the line: pick them from the guide list. |
 | `event-*`, `pvp-battlegrounds`, `craftsmans-writs` | Seasonal events, battleground quests and Craftsman's Writs. Every step optional; off the line. |
 | `unplaced-quests` | A checklist of the quests the reference data names but cannot lead to. |
@@ -35,6 +35,8 @@ How the route works:
 - The first quests of a dungeon are offered as optional pick-ups where the route passes their giver.
 - Group and elite work is behind a choice (do it with a group, or skip it) and comes after the solo
   work of the same hub.
+- Tips, where an NPC stands and what to use or click come from Polestar's own guide fixes (players' reports
+  and recordings), where they are about the quest and not about Polestar's route.
 - The guides are written to be played in order. Starting in the middle works, but hand-ins of quests
   you never took stay hidden.
 
@@ -42,8 +44,10 @@ How the route works:
 
 Install Polestar first. Then unzip the release into the game's `Interface/AddOns` folder; it shows in
 the AddOns list as "Polestar Community: Completionist Guides (Alliance)" and its guides appear in
-Polestar's guide list. It needs Polestar 0.3.0 or newer (the build says so in its TOC) and is built
-with the tools and data of Polestar 0.4.3.1.
+Polestar's guide list. It needs Polestar 0.4.1 or newer (the build says so in its TOC) and is built
+with the tools and data of Polestar 0.5.1 and QuestieDB 1.1.16. The release holds two folders, the pack and
+its guides (`..._Alliance`): Polestar loads the guides for an Alliance character, and a guide's steps when you
+open it. Unzip both.
 
 ## Problems
 

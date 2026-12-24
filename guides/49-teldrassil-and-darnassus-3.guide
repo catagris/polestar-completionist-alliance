@@ -1,0 +1,297 @@
+guide completionist-alliance/49-teldrassil-and-darnassus-3
+title 49 Teldrassil and Darnassus, visit 3
+faction Alliance
+levels 47-60
+category Leveling
+folder Completionist 41-50
+zone Teldrassil
+next completionist-alliance/50-felwood
+pitch On along the line: Teldrassil and Darnassus, quests of level 47 to 60.
+# Generated from the reference data: change the planner, not this file.
+# Routed 12 quests; estimated level at the end 47.3 (heuristic XP, class quests not counted).
+# Skipped: 2 exclusive with N (done); 2 prerequisite N not in this route; 1 exclusive with N.
+
+step Arch Druid Fandral Staghelm
+  zone map 1457
+  accept 3781
+  turnin 3781
+
+step Nightsaber Replacement
+  tip A repeatable quest: hand it in once, with what it asks for.
+  collect 12303 x1 anywhere optional
+  turnin 7672 direct optional
+
+step Frostsaber Replacement
+  tip A repeatable quest: hand it in once, with what it asks for.
+  collect 12302 x1 anywhere optional
+  turnin 7671 direct optional
+
+step Morrowgrain Research
+  tip The reference data does not place this quest's objective: follow the quest text.
+  accept 3785
+  complete 3785 @35.4,8.4
+
+step Gracina Spiritmight
+  accept 4510
+
+step Idriana
+  turnin 4510
+
+step Level 54
+  level 54
+
+step Arch Druid Fandral Staghelm
+  accept 6761
+
+step Level 60
+  level 60
+
+step Swift as the Wind
+  tip The arrow leads to one of the places where this can be done.
+  accept 99205 only NightElf
+  complete 99205 @38.7,15.8 only NightElf
+
+step Swift as the Wind
+  turnin 99205 only NightElf
+
+step Morrowgrain Research
+  turnin 3785
+
+step Morrowgrain to Darnassus
+  tip A repeatable quest: hand it in once, with what it asks for.
+  collect 11040 x10 anywhere optional
+  turnin 3803 direct optional
+
+step An Epic Ride
+  tip The reference data does not place this objective: the arrow leads to one of the places where what it asks for is found.
+  accept 99214 only NightElf
+  complete 99214 @38.2,15.4 only NightElf
+
+step An Epic Ride
+  turnin 99214 only NightElf
+
+step The New Frontier
+  when available 1047
+  tip One of several exclusive quests; the route takes The New Frontier (1015). This one shows for a character the game offers it to instead.
+  zone map 1457
+  accept 1047 optional
+
+step The New Frontier
+  when onquest 1047
+  zone map 1457
+  turnin 1047 optional
+
+step Mathrengyl Bearwalker
+  zone map 1457
+  turnin 6761
+
+step Additional Runecloth
+  when turnedin 7800
+  tip A repeatable quest: hand it in once, with what it asks for.
+  zone map 1457
+  collect 14047 x20 anywhere optional
+  turnin 7801 direct optional
+
+step Assisting Arch Druid Staghelm
+  when available 3763
+  tip One of several exclusive quests; the route takes Assisting Arch Druid Staghelm (3789). This one shows for a character the game offers it to instead.
+  zone map 1457
+  accept 3763 optional
+
+step Assisting Arch Druid Staghelm
+  when onquest 3763
+  zone map 1457
+  turnin 3763 optional
+
+step Tannysa
+  zone map 1453
+  accept 3787
+
+step Dolanaar
+  zone map 1438
+  sethome "Dolanaar"
+
+step Erelas Ambersky
+  accept 3661
+  accept 2940
+  turnin 2940
+  accept 2941
+
+step Wildkin Feather
+  zone map 1425
+  collect 10819 x15 quest 3661.1
+
+step Erelas Ambersky
+  zone map 1438
+  turnin 3661
+
+step Curgle Cranklehop
+  zone map 1446
+  turnin 2941
+
+step The Super Snapper FX
+  tip Gammerita need not die: target her and use the Super Snapper FX. She is a level 48 elite, so keep your distance.
+  tip Gammerita walks the Hinterlands shore below the Overlook Cliffs, from the arrow south to about 75,66 and north to about 82,52: if she isn't at the arrow, follow the shore.
+  tip The reference data does not place this objective: the arrow leads to where it is usually done.
+  zone map 1425
+  accept 2944
+  complete 2944 @81.4,47.2
+
+step Level 53
+  zone map 1438
+  level 53
+
+step Daryn Lightwind
+  accept 5250
+
+step The Super Snapper FX
+  tip Daryn Lightwind stands upstairs, above Erelas Ambersky: go up inside, the arrow cannot tell the floors apart.
+  turnin 2944
+
+step Daryn Lightwind
+  accept 2943
+
+step Wynd Nightchaser
+  zone map 1452
+  turnin 5250
+
+step Erelas Ambersky
+  zone map 1438
+  accept 978
+
+step Moontouched Feather
+  zone map 1452
+  collect 12383 x10 quest 978.1
+
+step Erelas Ambersky
+  zone map 1438
+  turnin 978
+
+step Erelas Ambersky
+  accept 979
+
+step Ranshalla
+  zone map 1452
+  turnin 979
+
+step Quintis Jonespyre
+  zone map 1444
+  turnin 3787
+
+step Jonespyre's Request
+  when available 3788
+  tip One of several exclusive quests; the route takes Jonespyre's Request (3787). This one shows for a character the game offers it to instead.
+  zone map 1444
+  accept 3788 optional
+
+step The Mystery of Morrowgrain
+  tip The reference data does not place this quest's objective: follow the quest text.
+  zone map 1444
+  accept 3791
+  complete 3791 @32.5,43.8
+
+step Jonespyre's Request
+  when onquest 3788
+  zone map 1444
+  turnin 3788 optional
+
+step Troyas Moonbreeze
+  zone map 1444
+  turnin 2943
+
+step The Mystery of Morrowgrain
+  turnin 3791
+
+step Troyas Moonbreeze
+  accept 2879
+
+step Stave of Equinex
+  collect 9306 x1 quest 2879.1
+
+step Equinex Monolith
+  turnin 2879
+
+step The Morrow Stone
+  tip The reference data does not place this quest's objective: follow the quest text.
+  accept 2942
+  complete 2942 @38.8,13.2
+
+# Written in: quests the drafter could not route and the route does not pass. Each is taken once what it follows is handed in.
+
+step The Morrow Stone
+  turnin 2942
+
+step Stealing Orgrimmar's Flame
+  tip Flame of Orgrimmar is looted from Flame of Orgrimmar: it starts this quest. The data gives it a low drop rate: take it if it comes, and move on if it does not.
+  zone map 1454
+  collect 23179 x1 optional
+  accept 9324 item 23179 optional
+
+step Stealing Orgrimmar's Flame
+  when onquest 9324
+  zone map 1438
+  turnin 9324
+
+step Stealing Thunder Bluff's Flame
+  tip Flame of Thunder Bluff is looted from Flame of Thunder Bluff: it starts this quest. The data gives it a low drop rate: take it if it comes, and move on if it does not.
+  zone map 1456
+  collect 23180 x1 optional
+  accept 9325 item 23180 optional
+
+step Stealing Thunder Bluff's Flame
+  when onquest 9325
+  zone map 1438
+  turnin 9325
+
+step Stealing the Undercity's Flame
+  tip Flame of the Undercity is looted from Flame of the Undercity: it starts this quest. The data gives it a low drop rate: take it if it comes, and move on if it does not.
+  zone map 1458
+  collect 23181 x1 optional
+  accept 9326 item 23181 optional
+
+step Stealing the Undercity's Flame
+  when onquest 9326
+  zone map 1438
+  turnin 9326
+
+step Corruptor's Scourgestones
+  when turnedin 5401
+  tip A repeatable quest: hand it in once, with what it asks for.
+  zone map 1420
+  collect 12843 x1 anywhere optional
+  turnin 5406 direct optional
+
+step Invader's Scourgestones
+  when turnedin 5401
+  tip A repeatable quest: hand it in once, with what it asks for.
+  zone map 1420
+  collect 12841 x10 anywhere optional
+  turnin 5407 direct optional
+
+step Minion's Scourgestones
+  when turnedin 5401
+  tip A repeatable quest: hand it in once, with what it asks for.
+  zone map 1420
+  collect 12840 x20 anywhere optional
+  turnin 5408 direct optional
+
+step Darkmoon Beast Deck
+  tip A repeatable quest: hand it in once, with what it asks for.
+  zone map 1412
+  collect 19228 x1 anywhere optional
+  turnin 7907 direct optional
+
+step Darkmoon Portals Deck
+  tip A repeatable quest: hand it in once, with what it asks for.
+  collect 19277 x1 anywhere optional
+  turnin 7927 direct optional
+
+step Darkmoon Warlords Deck
+  tip A repeatable quest: hand it in once, with what it asks for.
+  collect 19257 x1 anywhere optional
+  turnin 7928 direct optional
+
+step Darkmoon Elementals Deck
+  tip A repeatable quest: hand it in once, with what it asks for.
+  collect 19267 x1 anywhere optional
+  turnin 7929 direct optional

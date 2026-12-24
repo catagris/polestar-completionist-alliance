@@ -54,21 +54,19 @@ step High Explorer Magellas
 step Dinita Stonemantle
   turnin 2439
 
+step Level 45
+  level 45
+
+step Portents of Uldum
+  accept 2963
+
 step The Star, the Hand and the Heart
-  when turnedin 727
-  zone map 1455
   accept 735
 
-step The Star, the Hand and the Heart
-  when onquest 735
-  tip The reference data does not place this quest's objective: follow the quest text.
+step Portents of Uldum
+  when onquest 2963
   zone map 1455
-  complete 735 @50.8,5.6
-
-step The Star, the Hand and the Heart
-  when onquest 735
-  zone map 1455
-  turnin 735
+  turnin 2963
 
 step Inside Uldaman, again
   zone map 1418
@@ -78,15 +76,11 @@ step An Ambassador of Evil
   tip The reference data does not place this objective: the arrow leads to where it is usually done.
   complete 762 @42.1,28.9
 
-step Forbidden Knowledge
-  when turnedin 735
-  zone map 1455
-  accept 737
-
-step Forbidden Knowledge
-  when onquest 737
-  zone map 1418
-  turnin 737
+step The Star, the Hand and the Heart
+  when onquest 735
+  tip The reference data does not place this objective: the arrow leads to one of the places where what it asks for is found.
+  zone map 1416
+  complete 735 @37.4,52.4
 
 # Loose ends: quests taken in an earlier guide and handed in in this one, once more, for whoever skipped the step.
 

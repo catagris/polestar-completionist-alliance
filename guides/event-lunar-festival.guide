@@ -1,8 +1,8 @@
 guide completionist-alliance/event-lunar-festival
 title Lunar Festival
 faction Alliance
-category Miscellaneous
-folder Completionist events and extras
+category Events
+folder Completionist: Lunar Festival
 levels 1-60
 zone Stormwind City
 pitch The quests of Lunar Festival, as far as the reference data places them.
@@ -11,28 +11,6 @@ step About this guide
   note Each quest here is offered only while the event runs. Every step is optional: do what the calendar offers now, and come back for the rest.
 
 # Written in: quests the drafter could not route. Each is taken once what it follows is handed in.
-
-step Morndeep the Elder
-  tip The giver stands inside the instance: the arrow leads to its entrance.
-  zone map 1427
-  accept 8619 @34.8,85.3 optional
-
-step Morndeep the Elder
-  when onquest 8619
-  tip The hand-in is inside the instance: the arrow leads to its entrance.
-  zone map 1427
-  turnin 8619 @34.8,85.3 optional
-
-step Splitrock the Elder
-  tip The giver stands inside the instance: the arrow leads to its entrance.
-  zone map 1443
-  accept 8635 @31,60.8 optional
-
-step Splitrock the Elder
-  when onquest 8635
-  tip The hand-in is inside the instance: the arrow leads to its entrance.
-  zone map 1443
-  turnin 8635 @31,60.8 optional
 
 step Rumblerock the Elder
   zone map 1428
@@ -60,17 +38,6 @@ step Highpeak the Elder
   when onquest 8643
   zone map 1425
   turnin 8643 optional
-
-step Stonefort the Elder
-  tip The giver stands inside the instance: the arrow leads to its entrance.
-  zone map 1427
-  accept 8644 @34.8,85.3 optional
-
-step Stonefort the Elder
-  when onquest 8644
-  tip The hand-in is inside the instance: the arrow leads to its entrance.
-  zone map 1427
-  turnin 8644 @34.8,85.3 optional
 
 step Obsidian the Elder
   zone map 1421
@@ -216,17 +183,6 @@ step Skychaser the Elder
   zone map 1436
   turnin 8675 optional
 
-step Wildmane the Elder
-  tip The giver stands inside the instance: the arrow leads to its entrance.
-  zone map 1446
-  accept 8676 @39.8,21.8 optional
-
-step Wildmane the Elder
-  when onquest 8676
-  tip The hand-in is inside the instance: the arrow leads to its entrance.
-  zone map 1446
-  turnin 8676 @39.8,21.8 optional
-
 step Darkhorn the Elder
   zone map 1454
   accept 8677 optional
@@ -325,17 +281,6 @@ step Windrun the Elder
   when onquest 8688
   zone map 1423
   turnin 8688 optional
-
-step Starsong the Elder
-  tip The giver stands inside the instance: the arrow leads to its entrance.
-  zone map 1435
-  accept 8713 @69.9,53.5 optional
-
-step Starsong the Elder
-  when onquest 8713
-  tip The hand-in is inside the instance: the arrow leads to its entrance.
-  zone map 1435
-  turnin 8713 @69.9,53.5 optional
 
 step Moonstrike the Elder
   zone map 1422
@@ -453,17 +398,6 @@ step Brightspear the Elder
   when onquest 8726
   zone map 1452
   turnin 8726 optional
-
-step Farwhisper the Elder
-  tip The giver stands inside the instance: the arrow leads to its entrance.
-  zone map 1423
-  accept 8727 @26.3,18.3 optional
-
-step Farwhisper the Elder
-  when onquest 8727
-  tip The hand-in is inside the instance: the arrow leads to its entrance.
-  zone map 1423
-  turnin 8727 @26.3,18.3 optional
 
 step Festival Dumplings
   tip A repeatable quest: hand it in once, with what it asks for.
@@ -588,6 +522,7 @@ step Elune's Blessing
 
 step Elune's Blessing
   when onquest 8868
+  tip The arrow leads to one of the places where this can be done.
   zone map 1450
   complete 8868 @63.9,62.5 optional
 

@@ -20,10 +20,6 @@ step Gnoarn
   zone map 1455
   accept 2927
 
-step The Mad King
-  tip The reference data has no giver for this quest: it is handed in here once the game offers it.
-  turnin 80324 direct @68.8,49.0 map 1455
-
 step High Tinker Mekkatorque
   accept 2929
 
@@ -33,20 +29,28 @@ step Tinkmaster Overspark
 step Tinkmaster Overspark
   accept 2922
 
+step The Mad King
+  tip The reference data has no giver for this quest: it is handed in here once the game offers it.
+  turnin 80324 direct @68.8,49.0 map 1455
+
 step Mathiel
   zone map 1457
   accept 2925
 
-step Getting there
+step Without a group
   zone map 1426
-  note The entrance is in Dun Morogh: the arrow leads to it.
+  note No group for this dungeon yet? Open "23 Wetlands, visit 2" from the guide menu: the route goes on there, and this guide keeps your place.
 
 step Gaxim Rustfizzle
   zone map 1442
   accept 2931
 
-step Inside Gnomeregan
+step Enter Gnomeregan
+  tip The entrance is in Dun Morogh: the arrow leads to it.
   zone map 1426
+  enter "Gnomeregan" @22,38.7
+
+step Inside Gnomeregan
   accept 2904 @22,38.7
   collect 9326 @22,38.7
   complete 2904 @22,38.7
@@ -70,7 +74,7 @@ step The Sparklematic 5200!
 
 step The Sparklematic 5200!
   when onquest 2951
-  tip The reference data does not place this quest's objective: follow the quest text.
+  tip The reference data does not place this objective: it is inside Gnomeregan, and the arrow leads to the entrance.
   zone map 1426
   complete 2951 @22,38.7
 
@@ -85,6 +89,17 @@ step The Sparklematic 5200!
   tip The giver stands inside the instance: the arrow leads to its entrance.
   zone map 1426
   accept 2952 @22,38.7
+
+step Level 28
+  zone map 1426
+  level 28
+
+step Inside Gnomeregan
+  accept 2945 item 9326
+  turnin 2945 @22,38.7
+
+step Inside Gnomeregan, again
+  accept 2947 @22,38.7
 
 step The Sparklematic 5200!
   when onquest 2952
@@ -108,7 +123,7 @@ step The Sparklematic 5200!
 
 step The Sparklematic 5200!
   when onquest 4601
-  tip The reference data does not place this quest's objective: follow the quest text.
+  tip The reference data does not place this objective: it is inside Gnomeregan, and the arrow leads to the entrance.
   zone map 1426
   complete 4601 @22,38.7 optional
 
@@ -117,17 +132,6 @@ step The Sparklematic 5200!
   tip The hand-in is inside the instance: the arrow leads to its entrance.
   zone map 1426
   turnin 4601 @22,38.7 optional
-
-step Level 28
-  zone map 1426
-  level 28
-
-step Inside Gnomeregan
-  accept 2945 item 9326
-  turnin 2945 @22,38.7
-
-step Inside Gnomeregan, again
-  accept 2947 @22,38.7
 
 step The Sparklematic 5200!
   when available 4602
@@ -138,11 +142,9 @@ step The Sparklematic 5200!
 
 step The Sparklematic 5200!
   when onquest 4602
-  tip The reference data does not place this quest's objective: follow the quest text.
+  tip The reference data does not place this objective: it is inside Gnomeregan, and the arrow leads to the entrance.
   zone map 1426
   complete 4602 @22,38.7 optional
-
-# Written in: quests the drafter could not route and the route does not pass. Each is taken once what it follows is handed in.
 
 step The Sparklematic 5200!
   when onquest 4602
@@ -185,3 +187,9 @@ step Tinkmaster Overspark
   tip Still in your log from an earlier guide: hand it in now.
   zone map 1455
   turnin 2923 optional
+
+step The Day After
+  when onquest 2927
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1426
+  turnin 2927 optional

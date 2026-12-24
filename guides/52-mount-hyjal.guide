@@ -1,0 +1,891 @@
+guide completionist-alliance/52-mount-hyjal
+title 52 Mount Hyjal
+faction Alliance
+levels 55-60
+category Leveling
+folder Completionist 51-60
+zone Mount Hyjal
+next completionist-alliance/53-western-plaguelands
+pitch On along the line: Mount Hyjal, quests of level 55 to 60.
+# Generated from the reference data: change the planner, not this file.
+# Routed 98 quests; estimated level at the end 60.0 (heuristic XP, class quests not counted).
+
+step Mathrengyl Bearwalker
+  when onquest 92345
+  zone map 1457
+  turnin 92345
+
+step Mathrengyl Bearwalker
+  when complete 92344
+  zone map 1457
+  turnin 92344
+
+step Tymor
+  when onquest 3461
+  zone map 1455
+  turnin 3461
+
+step Thylaen
+  when group 91923
+  zone map 2482
+  accept 91923
+
+step Hyacinth
+  zone map 2482
+  getfp "Tainted Foothills"
+  accept 91754
+  accept 91755
+
+step Untainted Soil
+  collect 247889 x6 quest 91754.1
+
+step Loose Cog
+  accept 94479
+
+step Tainted Shrubbery
+  collect 247892 x12 quest 91755.1
+
+step Hyacinth
+  turnin 91754
+  turnin 91755
+  accept 91770
+
+step Fraxinus
+  kill 248366 x1 quest 91770.1
+
+step Celastrus the Bitter
+  when group 91923
+  tip Celastrus the Bitter is group work: elites. Grouping up is advised.
+  zone map 2482
+  collect 282028 x1 quest 91923.1
+
+step Thylaen
+  when group 91923
+  zone map 2482
+  turnin 91923
+
+step Fraxinus
+  tip Fraxinus offers this only once Celastrus the Bitter is handed in to Thylaen.
+  zone map 2482
+  turnin 91770
+  accept 95766
+
+step Fraxinus
+  when group 92959
+  zone map 2482
+  accept 92959
+
+step Sunderbark
+  when group 92959
+  tip The Dying Ancients is group work: elites. Grouping up is advised.
+  zone map 2482
+  kill 248709 x1 quest 92959.1
+
+step Kaylaena Springwhisper
+  zone map 2482
+  accept 92008
+  accept 92594
+
+step Tainted Shrubbery
+  kill 248395 x15 quest 92594.1
+
+step Fraxinus
+  when group 92959
+  zone map 2482
+  turnin 92959
+
+step Curious Crow
+  zone map 2482
+  turnin 95766
+  accept 95317
+  accept 95320
+
+step Ashen Acolyte
+  collect 274396 x12 quest 95317.1
+
+step Felflick
+  turnin 95320
+  accept 95318
+
+step Ashen Acolyte
+  kill 260422 x12 quest 95318.1
+
+step Felflick
+  turnin 95318
+  accept 95319
+
+step Pristine Crystallized Fel-Slime
+  collect 268990 x1 quest 95319.2
+
+step Crystallized Fel-Slime
+  collect 274412 x8 quest 95319.1
+
+step Curious Crow
+  turnin 95317
+  accept 95380
+  accept 96262
+
+step Prickly Pinecone
+  collect 273304 x10 quest 96262.1
+
+step Curious Crow
+  turnin 96262
+
+step Noxious Slime
+  collect 273008 x8 quest 95380.1
+
+step Velician
+  accept 96321
+
+step Fenwick Togglespring
+  accept 92702
+
+step Sturdy Tree Branch
+  collect 274617 x1 quest 92702.1
+
+step Fenwick Togglespring
+  turnin 92702
+  accept 92064
+
+step Tree Branch
+  kill 254501 x1 quest 92064.1
+
+step Fenwick Togglespring
+  turnin 92064
+  accept 96559
+  turnin 96559
+  accept 93383
+
+step Personal Survival Pack
+  turnin 93383
+
+step Elder Mistpaw
+  accept 93832
+  accept 95107
+  accept 95108
+  turnin 95108
+
+step Brerufa
+  accept 93952
+
+step Sefira Everbright
+  accept 92449
+  accept 96674
+
+step Mirt
+  turnin 96674
+
+step Forgotten Soldier
+  kill 249247 x3 quest 92449.1
+
+step Veteran of the Third War
+  accept 92100
+
+step Deadwood Den Guardian
+  kill 252063 x9 quest 93952.1
+
+step Corrupted Growth
+  accept 96296
+
+step Corrupted Growth
+  interact 651409 quest 96296.1
+
+step Barkskin Matriarch
+  accept 91698
+
+step Level 59
+  level 59
+
+step Dala Fairmaw
+  accept 93834
+
+step Burrow Beetle
+  collect 262803 x10 quest 93834.1
+
+step Dala Fairmaw
+  turnin 93834
+
+step Deadwood Warden
+  collect 272936 x1 quest 91698.1
+
+step Barkskin Matriarch
+  turnin 91698
+  accept 91696
+
+step Fennar Mossmane
+  accept 93828
+  turnin 93828
+
+step Fleshflay Ravener, Scourge Reanimator and Chieftain Deeproar
+  kill 249228 x12 quest 92449.2
+  kill 259875 x1 quest 95107.1
+  collect 268507 x1 quest 95107.2
+
+step Eternal Sentry
+  kill 249237 x6 quest 93832.1
+
+step Unmarked Grave
+  accept 90702
+
+step Fleshflay Ravener
+  collect 273642 x1 quest 90702.1
+
+step Sefira Everbright
+  accept 92591
+
+step Fleshflay Ravener, Scourge Reanimator and Chieftain Deeproar
+  collect 268573 x1 quest 92591.1
+
+step Brerufa
+  turnin 91696
+  turnin 93952
+  accept 92111
+
+step Beads for Brerufa
+  tip A repeatable quest: hand it in once, with what it asks for.
+  turnin 93925 direct optional
+
+step Osi Mistpaw
+  turnin 92111
+  accept 93831
+  turnin 95107
+  turnin 93832
+  accept 94504
+  turnin 94504
+
+step Eluneth
+  accept 90865
+
+step Eternal Sentry
+  collect 273322 x8 quest 90865.1
+
+step Sefira Everbright
+  turnin 90702
+  turnin 92449
+  turnin 92591
+  accept 91688
+
+step Bear Berries
+  collect 262818 x30 quest 93831.1
+
+step Embroidered Scabbard
+  turnin 92100
+  accept 96550
+
+step Veteran of the Third War
+  turnin 96550
+  accept 92101 only NightElf
+  accept 93510 only Human,Dwarf,Gnome,Skyborne
+
+step Weathered Anchor
+  zone map 1433
+  complete 93510 @30.3,56.3 map 1433 only Human,Dwarf,Gnome,Skyborne
+  turnin 93510 only Human,Dwarf,Gnome,Skyborne
+
+step Carving
+  zone map 1441
+  turnin 92101 only NightElf
+
+step Curious Crow
+  zone map 2482
+  turnin 95380
+  turnin 96321
+  accept 96131
+
+step Curious Crow
+  accept 95316
+  turnin 95316
+
+step Curious Crow
+  accept 91881
+
+step Sefira Everbright
+  turnin 91881
+
+step Felflick
+  turnin 95319
+  accept 95378
+  accept 95379
+
+step Brashann Grimdark
+  kill 260440 x1 quest 95379.1
+
+step Tyaeha Darkoath
+  collect 273291 x1 quest 95378.1
+
+step Dazka Shadowsleep
+  collect 273292 x1 quest 95378.2
+
+step Frezzlie Popwhiz
+  collect 273290 x1 quest 95378.3
+
+step Felflick
+  turnin 95378
+  turnin 95379
+  accept 96435
+
+step Bone Pile
+  interact 652449 quest 96435.1
+
+step Bone Pile
+  turnin 96435
+
+step Bone Pile
+  when group 96255
+  zone map 2482
+  accept 96255
+
+step Awakened Fel Ash Slime
+  when group 96255
+  tip Amalgamated Marrow is group work: elites. Grouping up is advised.
+  zone map 2482
+  kill 264306 x1 quest 96255.1
+
+step Felflick
+  when group 96255
+  zone map 2482
+  turnin 96255
+
+step Skylord Omnuron
+  zone map 2482
+  accept 91883
+  turnin 96296
+  accept 92147
+  accept 96252
+
+step Tarnished Highfeather Bangle
+  collect 273164 x8 quest 96252.1
+
+step Zarrat Wormwing
+  collect 268998 x1 quest 91883.1
+
+step Wormwing Fledgling
+  collect 268997 x1 quest 92147.1
+
+step Phoebe Highfeather
+  turnin 92147
+  turnin 96252
+  turnin 91883
+
+step Kaylaena Springwhisper
+  turnin 92594
+
+step Tiala Whitemane
+  sethome "Summit of Eternity"
+  getfp "Summit of Eternity"
+  accept 93407
+  turnin 91688
+  accept 93584
+
+step Toron Rockhoof
+  accept 92533
+  accept 92017
+
+step Mountain Squallclimber
+  collect 274287 x5 quest 92017.1
+
+step Blackthorne Priest
+  collect 273828 x1 quest 92533.2
+
+step Blackthorne Outrunner
+  collect 273832 x1 quest 92533.1
+
+step Thorn Bush
+  collect 263227 x1 quest 93407.1
+
+step Blackthorne Adept
+  kill 264570 x10 quest 93584.2
+
+step Blackthorne Cultist
+  kill 249551 x1 quest 93584.1
+
+step Maerion Thaelemaches
+  accept 97009
+  turnin 91877
+
+step Yashiro
+  accept 96959
+
+step Defiling Hound
+  collect 276100 x12 quest 97009.1
+
+step Johun "Punchy" Dillas
+  accept 92015
+
+step Johun "Punchy" Dillas
+  complete 92015 @43.6,36.7 map 2482
+  turnin 92015
+  accept 92014
+
+step South Bonfire
+  interact 656668 quest 96959.1
+
+step Southeast Bonfire
+  interact 656669 quest 96959.2
+
+step Quintus Wainworth
+  accept 96833
+
+step Rustleaf Fox
+  zone map 1452
+  collect 274586 x9 quest 92014.1
+
+step Eluneth
+  zone map 2482
+  turnin 90865
+
+step Wildbreath Chimaerok
+  collect 274288 x3 quest 92017.2
+
+step Hnaz Blunderflame
+  accept 95027
+
+step Hyjal Owl Nest
+  collect 253341 x1 quest 95027.1
+
+step Osi Mistpaw
+  turnin 93831
+
+step Hnaz Blunderflame
+  turnin 95027
+
+step Galvinquam Leafsyre
+  accept 96979
+
+step Lisbael Highfeather
+  accept 96145
+
+step Galvinquam Leafsyre
+  complete 96979 @41.5,45.0 map 2482
+  turnin 96979
+  accept 96991
+
+step Johun "Punchy" Dillas
+  turnin 92014
+  accept 96992
+
+step Pile of Nails and Bracket
+  collect 276087 x30 quest 96992.1
+  collect 276088 x6 quest 96992.2
+
+step Johun "Punchy" Dillas
+  turnin 96992
+  accept 92593
+
+step Yashiro
+  turnin 96959
+
+step Yashiro
+  when group 96983
+  zone map 2482
+  accept 96983
+
+step Doomguard Xarkul
+  when group 96983
+  tip Yashiro's Windwalk is group work: elites. Grouping up is advised.
+  zone map 2482
+  kill 267439 x1 quest 96983.1
+
+step Yashiro
+  when group 96983
+  zone map 2482
+  turnin 96983
+
+step Maerion Thaelemaches
+  zone map 2482
+  turnin 97009
+  accept 97010
+
+step Elaena Moonwhisper
+  accept 92960
+  accept 95793
+
+step Felguard Sentinel
+  kill 249229 x12 quest 95793.1
+
+step Witherbeard
+  turnin 95793
+
+step Defiling Hound
+  collect 271220 x6 quest 92960.1
+
+step Elaena Moonwhisper
+  turnin 92960
+
+step Elaena Moonwhisper
+  when group 96003
+  zone map 2482
+  accept 96003
+
+step Maerion Thaelemaches
+  zone map 2482
+  complete 97010 @53.5,33.4 map 2482
+  turnin 97010
+
+step Marn Euhorn
+  turnin 92017
+  turnin 96991
+  accept 92016
+  accept 96302
+  turnin 92533
+
+step Marn Euhorn
+  complete 92016 @74.1,36.3 map 2482
+  turnin 92016
+  complete 96302 @70.6,40.4 map 2482
+  turnin 96302
+
+step Thisalee Crow
+  turnin 93584
+  accept 96303
+  turnin 93407
+  accept 93127
+  accept 93547
+  turnin 93127
+  turnin 93547
+
+step Nightsaber Guardian
+  kill 249493 x1 quest 96303.1
+
+step Thisalee Crow
+  turnin 96303
+
+step Rhylin Stonethorn
+  when group 93422
+  zone map 2482
+  accept 93422
+
+step Sebelia
+  zone map 2482
+  accept 93197
+
+step Blackthorne Courier
+  when group 93422
+  tip Blackthorne Blackout is group work: elites. Grouping up is advised.
+  zone map 2482
+  kill 264508 x1 quest 93422.1
+  collect 273772 x1 quest 93422.2
+
+step Rhylin Stonethorn
+  when group 93422
+  zone map 2482
+  turnin 93422
+
+step Phoebe Highfeather
+  zone map 2482
+  turnin 96145
+
+step Johun "Punchy" Dillas
+  complete 92593 @53.7,33.5 map 2482
+  turnin 92593
+
+step Mazzogore
+  when group 96003
+  tip Drawing Down the Malevolent is group work: elites. Grouping up is advised.
+  zone map 2482
+  kill 252457 x1 quest 96003.2
+
+step Bethra'zel the Feeble
+  when group 96003
+  tip Drawing Down the Malevolent is group work: elites. Grouping up is advised.
+  zone map 2482
+  kill 263394 x1 quest 96003.1
+
+step Elaena Moonwhisper
+  when group 96003
+  zone map 2482
+  turnin 96003
+
+step Elaena Moonwhisper
+  zone map 2482
+  accept 96025
+
+step Thisalee Crow
+  turnin 96025
+
+step Ketharas
+  turnin 94479
+  turnin 96131
+  turnin 96833
+  accept 92612
+  accept 95568
+  accept 95569
+  accept 96796
+  turnin 91952
+
+step Untainted Flower
+  collect 260176 x10 quest 95568.1
+
+step Hyjal Owl Egg
+  collect 269920 x12 quest 95569.1
+
+step Kaylaena Springwhisper
+  turnin 96796
+
+step Ketharas
+  turnin 95568
+  turnin 95569
+
+step Ketharas
+  accept 93759
+
+step Scarlet Dart Tuber
+  collect 267289 x6 quest 93759.2
+
+step Predatory Hyjal Stag
+  collect 251641 x2 quest 93759.1
+
+step Ketharas
+  turnin 93759
+
+step Ketharas
+  accept 95611
+
+step Ketharas
+  complete 95611 @66.6,84.1 map 2482
+  turnin 95611
+
+step Innkeeper Vizzie
+  zone map 1452
+  turnin 93197
+  turnin 92008
+
+step Dendrite Starblaze
+  zone map 1450
+  turnin 92612
+
+step Itching for a Fixing
+  when skill Engineering 1
+  tip The reference data does not place this quest's objective: follow the quest text.
+  zone map 2482
+  accept 91564 optional
+  complete 91564 @15.6,50.0 optional
+
+step Itching for a Fixing
+  when skill Engineering 1
+  zone map 2482
+  turnin 91564 optional
+
+step Back to the Grind
+  when skill Blacksmithing 1
+  tip The reference data does not place this quest's objective: follow the quest text.
+  zone map 2482
+  accept 92189 optional
+  complete 92189 @15.8,50.7 optional
+
+step Back to the Grind
+  when skill Blacksmithing 1
+  zone map 2482
+  turnin 92189 optional
+
+step More Work?
+  tip The reference data does not place this objective: the arrow leads to where it is usually done.
+  zone map 2482
+  accept 90750
+  complete 90750 @15.5,52.8
+
+step More Work?
+  turnin 90750
+
+step Daythor Brellan
+  accept 95218
+
+step Sefira Everbright
+  turnin 95218
+
+step Sefira Everbright
+  accept 94832
+
+step Daythor Brellan
+  turnin 94832
+
+step Daythor Brellan
+  accept 96077
+
+step Michelle Belle
+  zone map 1429
+  turnin 96077
+
+step Meet the Elders
+  tip The reference data does not place this objective: the arrow leads to where it is usually done.
+  zone map 2482
+  accept 91697
+  complete 91697 @21.8,79.4
+
+step Meet the Elders
+  turnin 91697
+
+step Thobon Sapclaw
+  accept 93827
+
+step Zarrat Wormwing
+  collect 263028 x16 quest 93827.1
+
+step Thobon Sapclaw
+  turnin 93827
+
+step Suma Mossmane
+  accept 93825
+
+step Moonveil Moss
+  collect 262802 x12 quest 93825.1
+
+step Suma Mossmane
+  turnin 93825
+
+step Elder Mistpaw
+  accept 93826
+
+step Deadwood Totemic and Deadwood Fel-Tender
+  tip The Deadwood camps fill Malorne's Retreat, a sunken valley: there is no way down into it from Mourning's Rest. Go round to the valley's mouth in the south-east (36.1, 75.4) and follow it west, then north up into the camps.
+  kill 252116 x8 quest 93826.1
+  kill 252096 x8 quest 93826.2
+
+step Elder Pinespeaker
+  turnin 93826
+
+step Elder Pinespeaker
+  accept 93833
+
+step Hyjal Owl
+  collect 262816 x5 quest 93833.1
+
+step Elder Pinespeaker
+  turnin 93833
+
+step Elder Pinespeaker
+  accept 96666
+  turnin 96666
+
+step Now We're Cooking
+  tip The reference data does not place this quest's objective: follow the quest text.
+  accept 92433
+  complete 92433 @15.6,50.0
+
+step Now We're Cooking
+  turnin 92433
+
+step Kits and Cats
+  tip The reference data does not place this objective: the arrow leads to where it is usually done.
+  accept 93615
+  complete 93615 @38.5,47.3
+
+step Kits and Cats
+  turnin 93615
+
+step Violence Into Verdure
+  tip The three wrecks Ketharas named lie at the east end of the fields: use the Bag of Enchanted Seeds beside each, the catapult and the flying machine first, then the ballista a little north of them.
+  tip The place is where players were recorded finishing it.
+  accept 93747
+  complete 93747 @66.3,79.2
+
+step Violence Into Verdure
+  turnin 93747
+
+step Ketharas
+  accept 90487
+
+step Fraxinus
+  turnin 90487
+
+step Water of Hyjal
+  tip The reference data does not place this quest's objective: follow the quest text.
+  accept 93830
+  complete 93830 @20.2,78.0
+
+step Water of Hyjal
+  turnin 93830
+
+step Fennar Mossmane
+  accept 95273
+
+step Fennar Mossmane
+  complete 95273 @32.1,60.8 map 2482
+  turnin 95273
+
+step A Revenge Now Bitter
+  tip The arrow leads to one of the places where this can be done.
+  accept 96322
+  complete 96322 @48.6,73.5
+
+step A Revenge Now Bitter
+  turnin 96322
+
+step The Gods of the Summit
+  tip Jereman stands inside Hyjal Summit, a raid: the arrow leads to its entrance. For a raid group; skip it without one.
+  accept 93314 @89.6,32.7 map 2482 optional
+
+step The Gods of the Summit
+  when onquest 93314
+  tip The reference data does not place this objective: it is inside Hyjal Summit, and the arrow leads to the entrance.
+  zone map 2482
+  complete 93314 @89.6,32.7 optional
+
+step The Gods of the Summit
+  when onquest 93314
+  zone map 2482
+  turnin 93314 @89.6,32.7 map 2482 optional
+
+step The Darkness Below
+  when turnedin 93314
+  zone map 2482
+  accept 99600 @89.6,32.7 map 2482 optional
+
+step The Darkness Below
+  when onquest 99600
+  tip The reference data does not place this objective: it is inside Hyjal Summit, and the arrow leads to the entrance.
+  zone map 2482
+  complete 99600 @89.6,32.7 optional
+
+step The Darkness Below
+  when onquest 99600
+  zone map 2482
+  turnin 99600 @89.6,32.7 map 2482 optional
+
+step The Wild King Must Die
+  when turnedin 99600
+  zone map 2482
+  accept 99602 @89.6,32.7 map 2482 optional
+
+step The Wild King Must Die
+  when onquest 99602
+  tip The reference data does not place this objective: it is inside Hyjal Summit, and the arrow leads to the entrance.
+  zone map 2482
+  complete 99602 @89.6,32.7 optional
+
+step The Wild King Must Die
+  when onquest 99602
+  zone map 2482
+  turnin 99602 @89.6,32.7 map 2482 optional
+
+# Loose ends: quests taken in an earlier guide and handed in in this one, once more, for whoever skipped the step.
+
+step Return to Tymor
+  when onquest 3461
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1455
+  turnin 3461 optional
+
+step Demon Hunter's Hunter
+  when onquest 91877
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 2482
+  turnin 91877 optional
+
+step The Source of the Corruption
+  when onquest 91952
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 2482
+  turnin 91952 optional
+
+step Get to the Roots of It
+  when onquest 92344
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1457
+  turnin 92344 optional
+
+step Beneath Nordrassil
+  when onquest 92345
+  tip Still in your log from an earlier guide: hand it in now.
+  zone map 1457
+  turnin 92345 optional
