@@ -42,12 +42,20 @@ How the route works:
 
 ## Installing
 
-Install Polestar first. Then unzip the release into the game's `Interface/AddOns` folder; it shows in
-the AddOns list as "Polestar Community: Completionist Guides (Alliance)" and its guides appear in
-Polestar's guide list. It needs Polestar 0.4.1 or newer (the build says so in its TOC) and is built
-with the tools and data of Polestar 0.5.1 and QuestieDB 1.1.16. The release holds two folders, the pack and
-its guides (`..._Alliance`): Polestar loads the guides for an Alliance character, and a guide's steps when you
-open it. Unzip both.
+Current releases install only through the [Polestar Client](https://polestar.guide/client), a desktop
+app for Windows, macOS and Linux:
+
+1. Install the Polestar Client and let it find the game.
+2. Install Polestar from the client, if you do not have it. This pack needs Polestar 0.4.1 or newer.
+3. On the client's Community page, search for "Completionist Guides (Alliance)" and install it.
+4. Restart the game. The guides appear in the guide menu (`/polestar guides`) under **Community guides**.
+
+Do not unzip a download from GitHub into `Interface/AddOns`: it does not work. That zip holds the guide
+source, not a built addon. polestar.guide takes the source, then builds and tests the addon that the
+client installs.
+
+The guides are generated with the tools and data of Polestar 0.5.1 and QuestieDB 1.1.16. Polestar loads the
+guides for an Alliance character, and a guide's steps when you open it.
 
 ## Problems
 
